@@ -1,0 +1,7 @@
+Metric,Best_Model,Score
+Precision,Logistic Regression - Baseline,0.7615894039735099
+Recall,Logistic Regression - Balanced,0.8391787852865698
+F1,Logistic Regression - Baseline,0.4254007398273736
+F2,Logistic Regression - RUS,0.48663766314481044
+ROC_AUC,Logistic Regression - Baseline,0.938452185748866
+Average_Precision,Logistic Regression - Baseline,0.48890723756091015
