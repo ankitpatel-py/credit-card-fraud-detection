@@ -6,9 +6,8 @@ from src.config import (
     DATA_DIR,
     REPORT_DIR,
     INPUT_FEATURES,
-    ENGINEERED_FEATURES
+    ENGINEERED_FEATURES,
 )
-
 from src.feature_engineering import create_features
 from src.predictor import FraudPredictor
 
