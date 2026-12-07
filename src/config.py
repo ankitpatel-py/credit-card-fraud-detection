@@ -5,10 +5,12 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # Directory paths
 MODEL_DIR = BASE_DIR / "models"
-DATA_DIR = BASE_DIR / "dataset"
+DATA_DIR = BASE_DIR / "data"
 REPORT_DIR = BASE_DIR / "reports"
 LOG_DIR = BASE_DIR / "logs"
-
+TRAIN_DATA_PATH = DATA_DIR / "train.csv"
+TEST_DATA_PATH = DATA_DIR / "test.csv"
+PROCESSED_DATA_DIR = DATA_DIR / "processed"
 # Model path
 MODEL_PATH = MODEL_DIR / "final_fraud_model.joblib"
 
