@@ -3,3 +3,5 @@ dataset/processed/
 .ipynb_checkpoints/
 __pycache__/
 fraud_env
+
+git-diagnostics-*.zip
