@@ -1,0 +1,29 @@
+{
+  "original": {
+    "total_transactions": 85,
+    "total_predictions": 85,
+    "legitimate_predictions": 45,
+    "fraud_predictions": 40,
+    "fraud_alert_rate_percent": 47.0588,
+    "average_fraud_score": 0.30051819226419435,
+    "total_transaction_amount_usd": 98410.89,
+    "open_alerts": 27,
+    "under_review_alerts": 4,
+    "confirmed_alerts": 8,
+    "dismissed_alerts": 1
+  },
+  "docker": {
+    "total_transactions": 8,
+    "total_predictions": 8,
+    "legitimate_predictions": 4,
+    "fraud_predictions": 4,
+    "fraud_alert_rate_percent": 50.0,
+    "average_fraud_score": 0.018998055459669844,
+    "total_transaction_amount_usd": 854.04,
+    "open_alerts": 4,
+    "under_review_alerts": 0,
+    "confirmed_alerts": 0,
+    "dismissed_alerts": 0
+  },
+  "created_at": "2026-12-09T19:11:00.825510+00:00"
+}

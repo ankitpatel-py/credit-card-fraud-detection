@@ -1,0 +1,19 @@
+{
+  "registered_model_name": "CreditCardFraudDetector",
+  "registered_version": "2",
+  "application_model_version": "1.0.0",
+  "model_uri": "models:/m-14d0f38914f54afba0f8b53c1f3db501",
+  "registered_uri": "models:/CreditCardFraudDetector/2",
+  "packaging_run_id": "cf38329e34a44552a0ba5b4e9879a169",
+  "production_run_id": "5262712ae3484adda5f62b23785b130c",
+  "model_sha256": "a300f237c3600f8eb1fb7ac82d3889ba7f0cad3368201b2f70479280b6c177df",
+  "verification_sample_size": 200,
+  "maximum_score_error": 0.0,
+  "code_sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "config.py": "fce5c1cb10e920cfa18f7bc6b562b507613dcd18201ecc9b2755a382aab0c61a",
+    "feature_engineering.py": "bd1261c9ddfa043ba32b7885a525638a49653b237aff8223a6ea40b130aaec46",
+    "preprocessing.py": "f32d30c694d6a0b971d86557d3bbbf0456881829e1459e42801ce6a90423661b",
+    "predictor.py": "4739351a7988cc1f09085f6a8f82f6dab02eb0f3285442b79b046c5ee445e53a"
+  }
+}

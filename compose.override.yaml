@@ -1,0 +1,8 @@
+services:
+
+  mlflow:
+
+    environment:
+
+      MLFLOW_SERVER_ENABLE_JOB_EXECUTION: "false"
+

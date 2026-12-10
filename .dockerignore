@@ -1,0 +1,87 @@
+# Version control
+.git
+.git/**
+.gitignore
+
+# Credentials and local configuration
+.env
+.env.*
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/*.p12
+.streamlit/secrets.toml
+
+# Python environments
+fraud_env/
+venv/
+.venv/
+env/
+mlflow_env/
+
+# Python caches
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Development files
+notebooks/
+**/.ipynb_checkpoints/
+.vscode/
+.idea/
+.coverage
+htmlcov/
+
+# Datasets
+data/
+dataset/
+datasets/
+
+# Trained model artifacts
+models/
+**/*.joblib
+**/*.pkl
+
+# MLflow local storage
+tracking/
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-*
+
+# Generated reports and logs
+reports/
+logs/
+**/*.log
+
+# Database backups
+**/*.sql.gz
+**/*.dump
+**/*.sqlite
+**/*.db
+backups/
+
+# Temporary files
+**/*.bak
+**/*.tmp
+**/*.swp
+
+# Development dependency snapshot
+requirements/development.txt
+
+# Local Docker credentials
+docker/local/
+
+*.dump
+
+*.sql.gz
+
+*.db-wal
+
+*.db-shm
+
+.audit_env/

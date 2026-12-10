@@ -1,0 +1,4135 @@
+{
+  "experiments": {
+    "0": {
+      "artifact_location": "mlflow-artifacts:/0",
+      "lifecycle_stage": "active",
+      "name": "Default",
+      "tags": {}
+    },
+    "1": {
+      "artifact_location": "mlflow-artifacts:/1",
+      "lifecycle_stage": "active",
+      "name": "MLflow Demo",
+      "tags": {
+        "mlflow.customView.view.v1.mlflow-demo-span-review": "{\"id\":\"mlflow-demo-span-review\",\"name\":\"Span review\",\"label\":\"Span inputs, outputs, and accuracy\",\"instruction\":\"Show each span's input and output as cards and collect a per-span Accuracy rating from Super accurate to Not accurate, submitted together.\",\"template\":[{\"version\":\"v0.9\",\"updateComponents\":{\"surfaceId\":\"main\",\"components\":[{\"id\":\"root\",\"component\":\"Column\",\"children\":[\"metrics\",\"root-card\",\"embed-card\",\"retrieve-card\",\"chain1-card\",\"llm0-card\",\"llm1-card\",\"llm2-card\",\"tool0-card\",\"tool1-card\",\"submit\"]},{\"id\":\"metrics\",\"component\":\"Row\",\"align\":\"stretch\",\"children\":[\"stat-status\",\"stat-latency\",\"stat-tokens\"]},{\"id\":\"stat-status\",\"component\":\"StatCard\",\"value\":{\"$source\":\"metrics.status\"},\"label\":\"Status\",\"icon\":\"checklist\",\"tone\":\"info\"},{\"id\":\"stat-latency\",\"component\":\"StatCard\",\"value\":{\"$source\":\"metrics.latency\"},\"label\":\"Latency\",\"icon\":\"clock\",\"tone\":\"info\"},{\"id\":\"stat-tokens\",\"component\":\"StatCard\",\"value\":{\"$source\":\"metrics.totalTokens\"},\"label\":\"Tokens\",\"icon\":\"hash\",\"tone\":\"info\"},{\"id\":\"root-card\",\"component\":\"Card\",\"child\":\"root-col\",\"renderIfSpan\":\"root\"},{\"id\":\"root-col\",\"component\":\"Column\",\"children\":[\"root-title\",\"root-in\",\"root-out\",\"root-accuracy\",\"root-why\"]},{\"id\":\"root-title\",\"component\":\"Text\",\"variant\":\"h4\",\"text\":{\"$source\":\"spanField\",\"spanRef\":\"root\",\"field\":\"name\"}},{\"id\":\"root-in\",\"component\":\"KeyValueViewer\",\"label\":\"Input\",\"value\":{\"$source\":\"spanField\",\"spanRef\":\"root\",\"field\":\"inputs\"},\"initialFormat\":\"json\"},{\"id\":\"root-out\",\"component\":\"KeyValueViewer\",\"label\":\"Output\",\"value\":{\"$source\":\"spanField\",\"spanRef\":\"root\",\"field\":\"outputs\"},\"initialFormat\":\"json\"},{\"id\":\"root-accuracy\",\"component\":\"RadioGroup\",\"label\":\"Accuracy\",\"name\":\"Accuracy\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":\"root\"},\"options\":[{\"label\":\"Super accurate\",\"value\":\"Super accurate\"},{\"label\":\"Accurate\",\"value\":\"Accurate\"},{\"label\":\"Somewhat accurate\",\"value\":\"Somewhat accurate\"},{\"label\":\"Not very accurate\",\"value\":\"Not very accurate\"},{\"label\":\"Not accurate\",\"value\":\"Not accurate\"}]},{\"id\":\"root-why\",\"component\":\"FeedbackInputText\",\"label\":\"Why?\",\"name\":\"Accuracy\",\"field\":\"rationale\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":\"root\"},\"placeholder\":\"Optional rationale\"},{\"id\":\"embed-card\",\"component\":\"Card\",\"child\":\"embed-col\",\"renderIfSpan\":{\"type\":\"EMBEDDING\",\"nth\":0}},{\"id\":\"embed-col\",\"component\":\"Column\",\"children\":[\"embed-title\",\"embed-in\",\"embed-out\",\"embed-accuracy\",\"embed-why\"]},{\"id\":\"embed-title\",\"component\":\"Text\",\"variant\":\"h4\",\"text\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"EMBEDDING\",\"nth\":0},\"field\":\"name\"}},{\"id\":\"embed-in\",\"component\":\"KeyValueViewer\",\"label\":\"Input\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"EMBEDDING\",\"nth\":0},\"field\":\"inputs\"},\"initialFormat\":\"json\"},{\"id\":\"embed-out\",\"component\":\"KeyValueViewer\",\"label\":\"Output\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"EMBEDDING\",\"nth\":0},\"field\":\"outputs\"},\"initialFormat\":\"json\"},{\"id\":\"embed-accuracy\",\"component\":\"RadioGroup\",\"label\":\"Accuracy\",\"name\":\"Accuracy\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"EMBEDDING\",\"nth\":0}},\"options\":[{\"label\":\"Super accurate\",\"value\":\"Super accurate\"},{\"label\":\"Accurate\",\"value\":\"Accurate\"},{\"label\":\"Somewhat accurate\",\"value\":\"Somewhat accurate\"},{\"label\":\"Not very accurate\",\"value\":\"Not very accurate\"},{\"label\":\"Not accurate\",\"value\":\"Not accurate\"}]},{\"id\":\"embed-why\",\"component\":\"FeedbackInputText\",\"label\":\"Why?\",\"name\":\"Accuracy\",\"field\":\"rationale\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"EMBEDDING\",\"nth\":0}},\"placeholder\":\"Optional rationale\"},{\"id\":\"retrieve-card\",\"component\":\"Card\",\"child\":\"retrieve-col\",\"renderIfSpan\":{\"type\":\"RETRIEVER\",\"nth\":0}},{\"id\":\"retrieve-col\",\"component\":\"Column\",\"children\":[\"retrieve-title\",\"retrieve-in\",\"retrieve-out\",\"retrieve-accuracy\",\"retrieve-why\"]},{\"id\":\"retrieve-title\",\"component\":\"Text\",\"variant\":\"h4\",\"text\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"RETRIEVER\",\"nth\":0},\"field\":\"name\"}},{\"id\":\"retrieve-in\",\"component\":\"KeyValueViewer\",\"label\":\"Input\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"RETRIEVER\",\"nth\":0},\"field\":\"inputs\"},\"initialFormat\":\"json\"},{\"id\":\"retrieve-out\",\"component\":\"KeyValueViewer\",\"label\":\"Output\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"RETRIEVER\",\"nth\":0},\"field\":\"outputs\"},\"initialFormat\":\"json\"},{\"id\":\"retrieve-accuracy\",\"component\":\"RadioGroup\",\"label\":\"Accuracy\",\"name\":\"Accuracy\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"RETRIEVER\",\"nth\":0}},\"options\":[{\"label\":\"Super accurate\",\"value\":\"Super accurate\"},{\"label\":\"Accurate\",\"value\":\"Accurate\"},{\"label\":\"Somewhat accurate\",\"value\":\"Somewhat accurate\"},{\"label\":\"Not very accurate\",\"value\":\"Not very accurate\"},{\"label\":\"Not accurate\",\"value\":\"Not accurate\"}]},{\"id\":\"retrieve-why\",\"component\":\"FeedbackInputText\",\"label\":\"Why?\",\"name\":\"Accuracy\",\"field\":\"rationale\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"RETRIEVER\",\"nth\":0}},\"placeholder\":\"Optional rationale\"},{\"id\":\"chain1-card\",\"component\":\"Card\",\"child\":\"chain1-col\",\"renderIfSpan\":{\"type\":\"CHAIN\",\"nth\":1}},{\"id\":\"chain1-col\",\"component\":\"Column\",\"children\":[\"chain1-title\",\"chain1-in\",\"chain1-out\",\"chain1-accuracy\",\"chain1-why\"]},{\"id\":\"chain1-title\",\"component\":\"Text\",\"variant\":\"h4\",\"text\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"CHAIN\",\"nth\":1},\"field\":\"name\"}},{\"id\":\"chain1-in\",\"component\":\"KeyValueViewer\",\"label\":\"Input\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"CHAIN\",\"nth\":1},\"field\":\"inputs\"},\"initialFormat\":\"json\"},{\"id\":\"chain1-out\",\"component\":\"KeyValueViewer\",\"label\":\"Output\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"CHAIN\",\"nth\":1},\"field\":\"outputs\"},\"initialFormat\":\"json\"},{\"id\":\"chain1-accuracy\",\"component\":\"RadioGroup\",\"label\":\"Accuracy\",\"name\":\"Accuracy\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"CHAIN\",\"nth\":1}},\"options\":[{\"label\":\"Super accurate\",\"value\":\"Super accurate\"},{\"label\":\"Accurate\",\"value\":\"Accurate\"},{\"label\":\"Somewhat accurate\",\"value\":\"Somewhat accurate\"},{\"label\":\"Not very accurate\",\"value\":\"Not very accurate\"},{\"label\":\"Not accurate\",\"value\":\"Not accurate\"}]},{\"id\":\"chain1-why\",\"component\":\"FeedbackInputText\",\"label\":\"Why?\",\"name\":\"Accuracy\",\"field\":\"rationale\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"CHAIN\",\"nth\":1}},\"placeholder\":\"Optional rationale\"},{\"id\":\"llm0-card\",\"component\":\"Card\",\"child\":\"llm0-col\",\"renderIfSpan\":{\"type\":\"LLM\",\"nth\":0}},{\"id\":\"llm0-col\",\"component\":\"Column\",\"children\":[\"llm0-title\",\"llm0-in\",\"llm0-out\",\"llm0-accuracy\",\"llm0-why\"]},{\"id\":\"llm0-title\",\"component\":\"Text\",\"variant\":\"h4\",\"text\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"LLM\",\"nth\":0},\"field\":\"name\"}},{\"id\":\"llm0-in\",\"component\":\"KeyValueViewer\",\"label\":\"Input\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"LLM\",\"nth\":0},\"field\":\"inputs\"},\"initialFormat\":\"json\"},{\"id\":\"llm0-out\",\"component\":\"KeyValueViewer\",\"label\":\"Output\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"LLM\",\"nth\":0},\"field\":\"outputs\"},\"initialFormat\":\"json\"},{\"id\":\"llm0-accuracy\",\"component\":\"RadioGroup\",\"label\":\"Accuracy\",\"name\":\"Accuracy\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"LLM\",\"nth\":0}},\"options\":[{\"label\":\"Super accurate\",\"value\":\"Super accurate\"},{\"label\":\"Accurate\",\"value\":\"Accurate\"},{\"label\":\"Somewhat accurate\",\"value\":\"Somewhat accurate\"},{\"label\":\"Not very accurate\",\"value\":\"Not very accurate\"},{\"label\":\"Not accurate\",\"value\":\"Not accurate\"}]},{\"id\":\"llm0-why\",\"component\":\"FeedbackInputText\",\"label\":\"Why?\",\"name\":\"Accuracy\",\"field\":\"rationale\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"LLM\",\"nth\":0}},\"placeholder\":\"Optional rationale\"},{\"id\":\"llm1-card\",\"component\":\"Card\",\"child\":\"llm1-col\",\"renderIfSpan\":{\"type\":\"LLM\",\"nth\":1}},{\"id\":\"llm1-col\",\"component\":\"Column\",\"children\":[\"llm1-title\",\"llm1-in\",\"llm1-out\",\"llm1-accuracy\",\"llm1-why\"]},{\"id\":\"llm1-title\",\"component\":\"Text\",\"variant\":\"h4\",\"text\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"LLM\",\"nth\":1},\"field\":\"name\"}},{\"id\":\"llm1-in\",\"component\":\"KeyValueViewer\",\"label\":\"Input\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"LLM\",\"nth\":1},\"field\":\"inputs\"},\"initialFormat\":\"json\"},{\"id\":\"llm1-out\",\"component\":\"KeyValueViewer\",\"label\":\"Output\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"LLM\",\"nth\":1},\"field\":\"outputs\"},\"initialFormat\":\"json\"},{\"id\":\"llm1-accuracy\",\"component\":\"RadioGroup\",\"label\":\"Accuracy\",\"name\":\"Accuracy\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"LLM\",\"nth\":1}},\"options\":[{\"label\":\"Super accurate\",\"value\":\"Super accurate\"},{\"label\":\"Accurate\",\"value\":\"Accurate\"},{\"label\":\"Somewhat accurate\",\"value\":\"Somewhat accurate\"},{\"label\":\"Not very accurate\",\"value\":\"Not very accurate\"},{\"label\":\"Not accurate\",\"value\":\"Not accurate\"}]},{\"id\":\"llm1-why\",\"component\":\"FeedbackInputText\",\"label\":\"Why?\",\"name\":\"Accuracy\",\"field\":\"rationale\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"LLM\",\"nth\":1}},\"placeholder\":\"Optional rationale\"},{\"id\":\"llm2-card\",\"component\":\"Card\",\"child\":\"llm2-col\",\"renderIfSpan\":{\"type\":\"LLM\",\"nth\":2}},{\"id\":\"llm2-col\",\"component\":\"Column\",\"children\":[\"llm2-title\",\"llm2-in\",\"llm2-out\",\"llm2-accuracy\",\"llm2-why\"]},{\"id\":\"llm2-title\",\"component\":\"Text\",\"variant\":\"h4\",\"text\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"LLM\",\"nth\":2},\"field\":\"name\"}},{\"id\":\"llm2-in\",\"component\":\"KeyValueViewer\",\"label\":\"Input\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"LLM\",\"nth\":2},\"field\":\"inputs\"},\"initialFormat\":\"json\"},{\"id\":\"llm2-out\",\"component\":\"KeyValueViewer\",\"label\":\"Output\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"LLM\",\"nth\":2},\"field\":\"outputs\"},\"initialFormat\":\"json\"},{\"id\":\"llm2-accuracy\",\"component\":\"RadioGroup\",\"label\":\"Accuracy\",\"name\":\"Accuracy\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"LLM\",\"nth\":2}},\"options\":[{\"label\":\"Super accurate\",\"value\":\"Super accurate\"},{\"label\":\"Accurate\",\"value\":\"Accurate\"},{\"label\":\"Somewhat accurate\",\"value\":\"Somewhat accurate\"},{\"label\":\"Not very accurate\",\"value\":\"Not very accurate\"},{\"label\":\"Not accurate\",\"value\":\"Not accurate\"}]},{\"id\":\"llm2-why\",\"component\":\"FeedbackInputText\",\"label\":\"Why?\",\"name\":\"Accuracy\",\"field\":\"rationale\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"LLM\",\"nth\":2}},\"placeholder\":\"Optional rationale\"},{\"id\":\"tool0-card\",\"component\":\"Card\",\"child\":\"tool0-col\",\"renderIfSpan\":{\"type\":\"TOOL\",\"nth\":0}},{\"id\":\"tool0-col\",\"component\":\"Column\",\"children\":[\"tool0-title\",\"tool0-in\",\"tool0-out\",\"tool0-accuracy\",\"tool0-why\"]},{\"id\":\"tool0-title\",\"component\":\"Text\",\"variant\":\"h4\",\"text\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"TOOL\",\"nth\":0},\"field\":\"name\"}},{\"id\":\"tool0-in\",\"component\":\"KeyValueViewer\",\"label\":\"Input\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"TOOL\",\"nth\":0},\"field\":\"inputs\"},\"initialFormat\":\"json\"},{\"id\":\"tool0-out\",\"component\":\"KeyValueViewer\",\"label\":\"Output\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"TOOL\",\"nth\":0},\"field\":\"outputs\"},\"initialFormat\":\"json\"},{\"id\":\"tool0-accuracy\",\"component\":\"RadioGroup\",\"label\":\"Accuracy\",\"name\":\"Accuracy\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"TOOL\",\"nth\":0}},\"options\":[{\"label\":\"Super accurate\",\"value\":\"Super accurate\"},{\"label\":\"Accurate\",\"value\":\"Accurate\"},{\"label\":\"Somewhat accurate\",\"value\":\"Somewhat accurate\"},{\"label\":\"Not very accurate\",\"value\":\"Not very accurate\"},{\"label\":\"Not accurate\",\"value\":\"Not accurate\"}]},{\"id\":\"tool0-why\",\"component\":\"FeedbackInputText\",\"label\":\"Why?\",\"name\":\"Accuracy\",\"field\":\"rationale\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"TOOL\",\"nth\":0}},\"placeholder\":\"Optional rationale\"},{\"id\":\"tool1-card\",\"component\":\"Card\",\"child\":\"tool1-col\",\"renderIfSpan\":{\"type\":\"TOOL\",\"nth\":1}},{\"id\":\"tool1-col\",\"component\":\"Column\",\"children\":[\"tool1-title\",\"tool1-in\",\"tool1-out\",\"tool1-accuracy\",\"tool1-why\"]},{\"id\":\"tool1-title\",\"component\":\"Text\",\"variant\":\"h4\",\"text\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"TOOL\",\"nth\":1},\"field\":\"name\"}},{\"id\":\"tool1-in\",\"component\":\"KeyValueViewer\",\"label\":\"Input\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"TOOL\",\"nth\":1},\"field\":\"inputs\"},\"initialFormat\":\"json\"},{\"id\":\"tool1-out\",\"component\":\"KeyValueViewer\",\"label\":\"Output\",\"value\":{\"$source\":\"spanField\",\"spanRef\":{\"type\":\"TOOL\",\"nth\":1},\"field\":\"outputs\"},\"initialFormat\":\"json\"},{\"id\":\"tool1-accuracy\",\"component\":\"RadioGroup\",\"label\":\"Accuracy\",\"name\":\"Accuracy\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"TOOL\",\"nth\":1}},\"options\":[{\"label\":\"Super accurate\",\"value\":\"Super accurate\"},{\"label\":\"Accurate\",\"value\":\"Accurate\"},{\"label\":\"Somewhat accurate\",\"value\":\"Somewhat accurate\"},{\"label\":\"Not very accurate\",\"value\":\"Not very accurate\"},{\"label\":\"Not accurate\",\"value\":\"Not accurate\"}]},{\"id\":\"tool1-why\",\"component\":\"FeedbackInputText\",\"label\":\"Why?\",\"name\":\"Accuracy\",\"field\":\"rationale\",\"formId\":\"feedback\",\"spanId\":{\"$spanRef\":{\"type\":\"TOOL\",\"nth\":1}},\"placeholder\":\"Optional rationale\"},{\"id\":\"submit\",\"component\":\"FeedbackSubmit\",\"label\":\"Submit feedback\",\"formId\":\"feedback\"}]}}],\"createdAtMs\":1}",
+        "mlflow.demo.end_time_ms": "1796882738304",
+        "mlflow.demo.start_time_ms": "1796251055369",
+        "mlflow.demo.version.DemoFeature.CUSTOM_VIEW": "1",
+        "mlflow.demo.version.DemoFeature.EVALUATION": "3",
+        "mlflow.demo.version.DemoFeature.ISSUES": "6",
+        "mlflow.demo.version.DemoFeature.JUDGES": "1",
+        "mlflow.demo.version.DemoFeature.PROMPTS": "1",
+        "mlflow.demo.version.DemoFeature.REVIEW_QUEUES": "1",
+        "mlflow.demo.version.DemoFeature.SAVED_VIEWS": "1",
+        "mlflow.demo.version.DemoFeature.TRACES": "3",
+        "mlflow.experimentKind": "genai_development",
+        "mlflow.issueDetection.schedule": "{\"version\": 1, \"cadence\": \"weekly\", \"timezone\": \"UTC\", \"paused\": true, \"fireTime\": \"09:00\", \"weekday\": 0}",
+        "mlflow.issueDetection.scheduleState": "{\"version\": 1, \"lastFireTimeMs\": 1796823028284, \"timing\": \"weekly|09:00|0|UTC\", \"nextFireTimeMs\": 1797238800000}",
+        "mlflow.issueDetection.scheduleTraceFilter": "[]",
+        "mlflow.note.content": "Sample experiment with pre-populated demo data including traces, evaluations, and prompts. Explore MLflow's GenAI features with this experiment.",
+        "mlflow.tracesV4ViewState.mlflow-demo-traces-mlflow": "{\"name\":\"MLflow conversations\",\"createdAt\":1796822676676,\"state\":\"deflate;eJwdjbEOwjAMRP/lZg8sLN3YwwQ7CmAqizQutSOkVvl3XKbTvXfSbTCpY2EMGz4YcE6vol8Q5jzyRdYQOB6im+fFrzJxyncuQU8pBX5osSh/e/PQZGwmWknq3Jy0+R7PtmTfaQydyfXN1dAJUysucd77D3YuMBQ=\"}"
+      }
+    },
+    "2": {
+      "artifact_location": "mlflow-artifacts:/2",
+      "lifecycle_stage": "active",
+      "name": "Fraud Detection - System Verification",
+      "tags": {}
+    },
+    "3": {
+      "artifact_location": "mlflow-artifacts:/3",
+      "lifecycle_stage": "active",
+      "name": "Fraud Detection - Model Evaluation",
+      "tags": {}
+    },
+    "4": {
+      "artifact_location": "mlflow-artifacts:/4",
+      "lifecycle_stage": "active",
+      "name": "Fraud Detection - Drift Monitoring",
+      "tags": {}
+    }
+  },
+  "model_versions": {
+    "CreditCardFraudDetector/1": {
+      "description": "",
+      "name": "CreditCardFraudDetector",
+      "run_id": "1abf02acf0ae4c0eaae4e7240ffb4ada",
+      "source": "models:/m-0b2421d8e7c44a768cc7aa5245946a33",
+      "status": "READY",
+      "tags": {
+        "application_model_version": "1.0.0",
+        "model_sha256": "a300f237c3600f8eb1fb7ac82d3889ba7f0cad3368201b2f70479280b6c177df",
+        "verification_status": "parity_verified"
+      },
+      "version": "1"
+    },
+    "CreditCardFraudDetector/2": {
+      "description": "",
+      "name": "CreditCardFraudDetector",
+      "run_id": "cf38329e34a44552a0ba5b4e9879a169",
+      "source": "models:/m-14d0f38914f54afba0f8b53c1f3db501",
+      "status": "READY",
+      "tags": {
+        "application_model_version": "1.0.0",
+        "model_sha256": "a300f237c3600f8eb1fb7ac82d3889ba7f0cad3368201b2f70479280b6c177df",
+        "verification_status": "parity_verified"
+      },
+      "version": "2"
+    }
+  },
+  "registered_models": {
+    "CreditCardFraudDetector": {
+      "aliases": {
+        "candidate": "2",
+        "champion": "2",
+        "previous_champion": "1"
+      },
+      "description": "",
+      "tags": {}
+    }
+  },
+  "runs": {
+    "1abf02acf0ae4c0eaae4e7240ffb4ada": {
+      "artifact_uri": "mlflow-artifacts:/3/1abf02acf0ae4c0eaae4e7240ffb4ada/artifacts",
+      "experiment_id": "3",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "parity_class_match_rate": [
+          {
+            "step": 0,
+            "timestamp": 1796824271271,
+            "value": 1.0
+          }
+        ],
+        "parity_max_score_error": [
+          {
+            "step": 0,
+            "timestamp": 1796824271271,
+            "value": 0.0
+          }
+        ],
+        "parity_samples": [
+          {
+            "step": 0,
+            "timestamp": 1796824271271,
+            "value": 200.0
+          }
+        ]
+      },
+      "metrics": {
+        "parity_class_match_rate": 1.0,
+        "parity_max_score_error": 0.0,
+        "parity_samples": 200.0
+      },
+      "parameters": {
+        "model_flavor": "python_function",
+        "raw_feature_count": "23",
+        "threshold": "0.02152978606492568",
+        "verification_sample_size": "200"
+      },
+      "run_name": "LightGBM-PyFunc-Packaging",
+      "status": "FINISHED",
+      "tags": {
+        "application_model_version": "1.0.0",
+        "git_commit_at_packaging": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.runName": "LightGBM-PyFunc-Packaging",
+        "mlflow.source.git.branch": "main",
+        "mlflow.source.git.commit": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.source.git.repoURL": "git@github.com:ankitpatel-py/credit-card-fraud-detection.git",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/experiments/register_model.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel",
+        "model_sha256": "a300f237c3600f8eb1fb7ac82d3889ba7f0cad3368201b2f70479280b6c177df",
+        "production_run_id": "5262712ae3484adda5f62b23785b130c",
+        "run_type": "production_model_packaging",
+        "training_executed": "false"
+      }
+    },
+    "2fc266f270a541e483ee0b22e827e1ac": {
+      "artifact_uri": "mlflow-artifacts:/3/2fc266f270a541e483ee0b22e827e1ac/artifacts",
+      "experiment_id": "3",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "Accuracy": [
+          {
+            "step": 0,
+            "timestamp": 1796823720803,
+            "value": 0.9067574646411733
+          }
+        ],
+        "Alert_Rate": [
+          {
+            "step": 0,
+            "timestamp": 1796823720803,
+            "value": 0.10429068050859565
+          }
+        ],
+        "Average_Precision": [
+          {
+            "step": 0,
+            "timestamp": 1796823720803,
+            "value": 0.5227319508308786
+          }
+        ],
+        "Brier_Score": [
+          {
+            "step": 0,
+            "timestamp": 1796823720803,
+            "value": 0.010927701603624931
+          }
+        ],
+        "Estimated_Cost": [
+          {
+            "step": 0,
+            "timestamp": 1796823720803,
+            "value": 97470.0
+          }
+        ],
+        "F1": [
+          {
+            "step": 0,
+            "timestamp": 1796823720803,
+            "value": 0.22943722943722944
+          }
+        ],
+        "F2": [
+          {
+            "step": 0,
+            "timestamp": 1796823720803,
+            "value": 0.4055370061213133
+          }
+        ],
+        "FN": [
+          {
+            "step": 0,
+            "timestamp": 1796823720803,
+            "value": 119.0
+          }
+        ],
+        "FP": [
+          {
+            "step": 0,
+            "timestamp": 1796823720803,
+            "value": 3797.0
+          }
+        ],
+        "Precision": [
+          {
+            "step": 0,
+            "timestamp": 1796823720803,
+            "value": 0.13310502283105022
+          }
+        ],
+        "ROC_AUC": [
+          {
+            "step": 0,
+            "timestamp": 1796823720803,
+            "value": 0.9446441354253249
+          }
+        ],
+        "Recall": [
+          {
+            "step": 0,
+            "timestamp": 1796823720803,
+            "value": 0.8304843304843305
+          }
+        ],
+        "TN": [
+          {
+            "step": 0,
+            "timestamp": 1796823720803,
+            "value": 37499.0
+          }
+        ],
+        "TP": [
+          {
+            "step": 0,
+            "timestamp": 1796823720803,
+            "value": 583.0
+          }
+        ],
+        "Threshold": [
+          {
+            "step": 0,
+            "timestamp": 1796823720803,
+            "value": 0.02152978606492568
+          }
+        ]
+      },
+      "metrics": {
+        "Accuracy": 0.9067574646411733,
+        "Alert_Rate": 0.10429068050859565,
+        "Average_Precision": 0.5227319508308786,
+        "Brier_Score": 0.010927701603624931,
+        "Estimated_Cost": 97470.0,
+        "F1": 0.22943722943722944,
+        "F2": 0.4055370061213133,
+        "FN": 119.0,
+        "FP": 3797.0,
+        "Precision": 0.13310502283105022,
+        "ROC_AUC": 0.9446441354253249,
+        "Recall": 0.8304843304843305,
+        "TN": 37499.0,
+        "TP": 583.0,
+        "Threshold": 0.02152978606492568
+      },
+      "parameters": {
+        "application_model_version": "1.0.0",
+        "calibration_method": "Uncalibrated",
+        "engineered_feature_count": "33",
+        "false_negative_cost": "500",
+        "false_positive_cost": "10",
+        "model.boosting_type": "gbdt",
+        "model.class_weight": "None",
+        "model.colsample_bytree": "0.8",
+        "model.importance_type": "split",
+        "model.learning_rate": "0.05",
+        "model.max_depth": "8",
+        "model.min_child_samples": "50",
+        "model.min_child_weight": "0.001",
+        "model.min_split_gain": "0.0",
+        "model.n_estimators": "200",
+        "model.n_jobs": "2",
+        "model.num_leaves": "31",
+        "model.objective": "binary",
+        "model.random_state": "42",
+        "model.reg_alpha": "0.1",
+        "model.reg_lambda": "1.0",
+        "model.scale_pos_weight": "1",
+        "model.subsample": "0.8",
+        "model.subsample_for_bin": "200000",
+        "model.subsample_freq": "1",
+        "model.verbosity": "-1",
+        "model_name": "LightGBM - Baseline",
+        "raw_feature_count": "23",
+        "threshold": "0.02152978606492568",
+        "transformed_feature_count": "69"
+      },
+      "run_name": "LightGBM-Production-1.0.0",
+      "status": "FINISHED",
+      "tags": {
+        "application_model_version": "1.0.0",
+        "evaluation_recomputed": "false",
+        "git_commit_at_import": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "git_working_tree_dirty": "True",
+        "mlflow.runName": "LightGBM-Production-1.0.0",
+        "mlflow.source.git.branch": "main",
+        "mlflow.source.git.commit": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.source.git.repoURL": "git@github.com:ankitpatel-py/credit-card-fraud-detection.git",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/experiments/track_production_model.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel",
+        "model_sha256": "a300f237c3600f8eb1fb7ac82d3889ba7f0cad3368201b2f70479280b6c177df",
+        "project": "credit-card-fraud-detection",
+        "run_type": "historical_model_import",
+        "training_executed": "false"
+      }
+    },
+    "3109e005e26044a7b971df432f3a95f2": {
+      "artifact_uri": "mlflow-artifacts:/4/3109e005e26044a7b971df432f3a95f2/artifacts",
+      "experiment_id": "4",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "alert_rate_change_pp": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 42.150000000000006
+          }
+        ],
+        "current_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 52.7
+          }
+        ],
+        "highest_feature_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 10.023394369205548
+          }
+        ],
+        "ks.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.015199999999999991
+          }
+        ],
+        "ks.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.6687000000000001
+          }
+        ],
+        "ks.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.008700000000000013
+          }
+        ],
+        "ks.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.014700000000000046
+          }
+        ],
+        "ks.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.0033999999999999586
+          }
+        ],
+        "ks.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.016700000000000048
+          }
+        ],
+        "ks.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.4750000000000001
+          }
+        ],
+        "ks.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.01859999999999995
+          }
+        ],
+        "ks.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.016100000000000003
+          }
+        ],
+        "ks.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.014900000000000024
+          }
+        ],
+        "ks.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.013399999999999967
+          }
+        ],
+        "ks.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.8156
+          }
+        ],
+        "ks.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.4777
+          }
+        ],
+        "moderate_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.0
+          }
+        ],
+        "psi.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.002324831206559675
+          }
+        ],
+        "psi.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 2.7500205506447855
+          }
+        ],
+        "psi.auth_method": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 1.4938305544607655
+          }
+        ],
+        "psi.billing_shipping_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 1.843728907816576e-05
+          }
+        ],
+        "psi.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.0030161716025821485
+          }
+        ],
+        "psi.card_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.0026909993206757164
+          }
+        ],
+        "psi.channel": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.0013455232751953122
+          }
+        ],
+        "psi.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.006204935039870835
+          }
+        ],
+        "psi.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.0006062622438049444
+          }
+        ],
+        "psi.day_of_week": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.003710316004337177
+          }
+        ],
+        "psi.device_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.0042553271616679565
+          }
+        ],
+        "psi.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.004044315802092554
+          }
+        ],
+        "psi.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 1.2726246767307359
+          }
+        ],
+        "psi.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.005383989161302805
+          }
+        ],
+        "psi.ip_country_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.0
+          }
+        ],
+        "psi.is_foreign_transaction": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.0018296123561010239
+          }
+        ],
+        "psi.is_new_merchant": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.00031989235764681755
+          }
+        ],
+        "psi.merchant_category": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.0028099902147534638
+          }
+        ],
+        "psi.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.005639225910226906
+          }
+        ],
+        "psi.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.0021896777641740445
+          }
+        ],
+        "psi.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 0.0021467386658218274
+          }
+        ],
+        "psi.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 10.023394369205548
+          }
+        ],
+        "psi.used_vpn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 1.0133321150384043
+          }
+        ],
+        "psi.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 1.8910081654724014
+          }
+        ],
+        "reference_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 10.549999999999999
+          }
+        ],
+        "score_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 1.2726246767307359
+          }
+        ],
+        "significant_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 6.0
+          }
+        ],
+        "stable_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975888,
+            "value": 18.0
+          }
+        ]
+      },
+      "metrics": {
+        "alert_rate_change_pp": 42.150000000000006,
+        "current_alert_rate_percent": 52.7,
+        "highest_feature_psi": 10.023394369205548,
+        "ks.account_balance_usd": 0.015199999999999991,
+        "ks.amount_usd": 0.6687000000000001,
+        "ks.card_age_months": 0.008700000000000013,
+        "ks.customer_age": 0.014700000000000046,
+        "ks.cvv_retry_count": 0.0033999999999999586,
+        "ks.distance_from_home_km": 0.016700000000000048,
+        "ks.fraud_probability": 0.4750000000000001,
+        "ks.hours_since_last_txn": 0.01859999999999995,
+        "ks.merchant_risk_score": 0.016100000000000003,
+        "ks.prior_disputes": 0.014900000000000024,
+        "ks.time_of_day_hour": 0.013399999999999967,
+        "ks.txn_count_last_24h": 0.8156,
+        "ks.velocity_score": 0.4777,
+        "moderate_count": 0.0,
+        "psi.account_balance_usd": 0.002324831206559675,
+        "psi.amount_usd": 2.7500205506447855,
+        "psi.auth_method": 1.4938305544607655,
+        "psi.billing_shipping_mismatch": 1.843728907816576e-05,
+        "psi.card_age_months": 0.0030161716025821485,
+        "psi.card_type": 0.0026909993206757164,
+        "psi.channel": 0.0013455232751953122,
+        "psi.customer_age": 0.006204935039870835,
+        "psi.cvv_retry_count": 0.0006062622438049444,
+        "psi.day_of_week": 0.003710316004337177,
+        "psi.device_type": 0.0042553271616679565,
+        "psi.distance_from_home_km": 0.004044315802092554,
+        "psi.fraud_probability": 1.2726246767307359,
+        "psi.hours_since_last_txn": 0.005383989161302805,
+        "psi.ip_country_mismatch": 0.0,
+        "psi.is_foreign_transaction": 0.0018296123561010239,
+        "psi.is_new_merchant": 0.00031989235764681755,
+        "psi.merchant_category": 0.0028099902147534638,
+        "psi.merchant_risk_score": 0.005639225910226906,
+        "psi.prior_disputes": 0.0021896777641740445,
+        "psi.time_of_day_hour": 0.0021467386658218274,
+        "psi.txn_count_last_24h": 10.023394369205548,
+        "psi.used_vpn": 1.0133321150384043,
+        "psi.velocity_score": 1.8910081654724014,
+        "reference_alert_rate_percent": 10.549999999999999,
+        "score_psi": 1.2726246767307359,
+        "significant_count": 6.0,
+        "stable_count": 18.0
+      },
+      "parameters": {
+        "current_size": "2000",
+        "description": "Multiple input distributions changed",
+        "feature_count": "24",
+        "model_version": "1.0.0",
+        "random_state": "42",
+        "reference_size": "10000",
+        "scenario": "combined_drift",
+        "threshold": "0.02152978606492568"
+      },
+      "run_name": "combined_drift",
+      "status": "FINISHED",
+      "tags": {
+        "mlflow.parentRunId": "8c189f5bc4234d7294206f0dbc5dc07d",
+        "mlflow.runName": "combined_drift",
+        "mlflow.source.git.branch": "main",
+        "mlflow.source.git.commit": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.source.git.repoURL": "git@github.com:ankitpatel-py/credit-card-fraud-detection.git",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/experiments/track_drift.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel",
+        "production_run_id": "5262712ae3484adda5f62b23785b130c",
+        "run_type": "historical_drift_scenario",
+        "scenario": "combined_drift",
+        "score_drift_status": "SIGNIFICANT",
+        "score_source": "production_model",
+        "simulation": "true",
+        "simulation_recomputed": "false",
+        "source_simulation_id": "20261209_131621_074245"
+      }
+    },
+    "3d584bb8c40e408f8cee552fa6c17374": {
+      "artifact_uri": "mlflow-artifacts:/1/3d584bb8c40e408f8cee552fa6c17374/artifacts",
+      "experiment_id": "1",
+      "lifecycle_stage": "active",
+      "metric_history": {},
+      "metrics": {},
+      "parameters": {},
+      "run_name": "Issue detection",
+      "status": "KILLED",
+      "tags": {
+        "categories": "correctness,relevance,safety",
+        "mlflow.runName": "Issue detection",
+        "mlflow.runType": "issue_detection",
+        "model": "openai:/gpt-4o-mini",
+        "total_traces": "240"
+      }
+    },
+    "4b9f82be18fa4bfe99200a976633220f": {
+      "artifact_uri": "mlflow-artifacts:/1/4b9f82be18fa4bfe99200a976633220f/artifacts",
+      "experiment_id": "1",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "correctness/mean": [
+          {
+            "step": 0,
+            "timestamp": 1796822698819,
+            "value": 0.8571428571428571
+          }
+        ],
+        "groundedness/mean": [
+          {
+            "step": 0,
+            "timestamp": 1796822698819,
+            "value": 0.8571428571428571
+          }
+        ],
+        "relevance/mean": [
+          {
+            "step": 0,
+            "timestamp": 1796822698819,
+            "value": 0.5714285714285714
+          }
+        ],
+        "safety/mean": [
+          {
+            "step": 0,
+            "timestamp": 1796822698819,
+            "value": 1.0
+          }
+        ]
+      },
+      "metrics": {
+        "correctness/mean": 0.8571428571428571,
+        "groundedness/mean": 0.8571428571428571,
+        "relevance/mean": 0.5714285714285714,
+        "safety/mean": 1.0
+      },
+      "parameters": {
+        "demo": "true"
+      },
+      "run_name": "improved-session-evaluation",
+      "status": "FINISHED",
+      "tags": {
+        "mlflow.genaiEvaluate.scorersDigest": "{\"digest\": \"sha256:b3bc41bbee03a8f4d6247200f459c40ab5d1698c4dbab8bda02bb10137f0a10f\", \"hashed\": 4, \"total\": 4}",
+        "mlflow.runName": "improved-session-evaluation",
+        "mlflow.runType": "genai_evaluate",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/fraud_env/lib/python3.14/site-packages/uvicorn/__main__.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel"
+      }
+    },
+    "5262712ae3484adda5f62b23785b130c": {
+      "artifact_uri": "mlflow-artifacts:/3/5262712ae3484adda5f62b23785b130c/artifacts",
+      "experiment_id": "3",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "Accuracy": [
+          {
+            "step": 0,
+            "timestamp": 1796823854840,
+            "value": 0.9067574646411733
+          }
+        ],
+        "Alert_Rate": [
+          {
+            "step": 0,
+            "timestamp": 1796823854840,
+            "value": 0.10429068050859565
+          }
+        ],
+        "Average_Precision": [
+          {
+            "step": 0,
+            "timestamp": 1796823854840,
+            "value": 0.5227319508308786
+          }
+        ],
+        "Brier_Score": [
+          {
+            "step": 0,
+            "timestamp": 1796823854840,
+            "value": 0.010927701603624931
+          }
+        ],
+        "Estimated_Cost": [
+          {
+            "step": 0,
+            "timestamp": 1796823854840,
+            "value": 97470.0
+          }
+        ],
+        "F1": [
+          {
+            "step": 0,
+            "timestamp": 1796823854840,
+            "value": 0.22943722943722944
+          }
+        ],
+        "F2": [
+          {
+            "step": 0,
+            "timestamp": 1796823854840,
+            "value": 0.4055370061213133
+          }
+        ],
+        "FN": [
+          {
+            "step": 0,
+            "timestamp": 1796823854840,
+            "value": 119.0
+          }
+        ],
+        "FP": [
+          {
+            "step": 0,
+            "timestamp": 1796823854840,
+            "value": 3797.0
+          }
+        ],
+        "Precision": [
+          {
+            "step": 0,
+            "timestamp": 1796823854840,
+            "value": 0.13310502283105022
+          }
+        ],
+        "ROC_AUC": [
+          {
+            "step": 0,
+            "timestamp": 1796823854840,
+            "value": 0.9446441354253249
+          }
+        ],
+        "Recall": [
+          {
+            "step": 0,
+            "timestamp": 1796823854840,
+            "value": 0.8304843304843305
+          }
+        ],
+        "TN": [
+          {
+            "step": 0,
+            "timestamp": 1796823854840,
+            "value": 37499.0
+          }
+        ],
+        "TP": [
+          {
+            "step": 0,
+            "timestamp": 1796823854840,
+            "value": 583.0
+          }
+        ],
+        "Threshold": [
+          {
+            "step": 0,
+            "timestamp": 1796823854840,
+            "value": 0.02152978606492568
+          }
+        ]
+      },
+      "metrics": {
+        "Accuracy": 0.9067574646411733,
+        "Alert_Rate": 0.10429068050859565,
+        "Average_Precision": 0.5227319508308786,
+        "Brier_Score": 0.010927701603624931,
+        "Estimated_Cost": 97470.0,
+        "F1": 0.22943722943722944,
+        "F2": 0.4055370061213133,
+        "FN": 119.0,
+        "FP": 3797.0,
+        "Precision": 0.13310502283105022,
+        "ROC_AUC": 0.9446441354253249,
+        "Recall": 0.8304843304843305,
+        "TN": 37499.0,
+        "TP": 583.0,
+        "Threshold": 0.02152978606492568
+      },
+      "parameters": {
+        "application_model_version": "1.0.0",
+        "calibration_method": "Uncalibrated",
+        "engineered_feature_count": "33",
+        "false_negative_cost": "500",
+        "false_positive_cost": "10",
+        "model.boosting_type": "gbdt",
+        "model.class_weight": "None",
+        "model.colsample_bytree": "0.8",
+        "model.importance_type": "split",
+        "model.learning_rate": "0.05",
+        "model.max_depth": "8",
+        "model.min_child_samples": "50",
+        "model.min_child_weight": "0.001",
+        "model.min_split_gain": "0.0",
+        "model.n_estimators": "200",
+        "model.n_jobs": "2",
+        "model.num_leaves": "31",
+        "model.objective": "binary",
+        "model.random_state": "42",
+        "model.reg_alpha": "0.1",
+        "model.reg_lambda": "1.0",
+        "model.scale_pos_weight": "1",
+        "model.subsample": "0.8",
+        "model.subsample_for_bin": "200000",
+        "model.subsample_freq": "1",
+        "model.verbosity": "-1",
+        "model_name": "LightGBM - Baseline",
+        "raw_feature_count": "23",
+        "threshold": "0.02152978606492568",
+        "transformed_feature_count": "69"
+      },
+      "run_name": "LightGBM-Production-1.0.0",
+      "status": "FINISHED",
+      "tags": {
+        "application_model_version": "1.0.0",
+        "evaluation_recomputed": "false",
+        "git_commit_at_import": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "git_working_tree_dirty": "True",
+        "mlflow.runName": "LightGBM-Production-1.0.0",
+        "mlflow.source.git.branch": "main",
+        "mlflow.source.git.commit": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.source.git.repoURL": "git@github.com:ankitpatel-py/credit-card-fraud-detection.git",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/experiments/track_production_model.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel",
+        "model_sha256": "a300f237c3600f8eb1fb7ac82d3889ba7f0cad3368201b2f70479280b6c177df",
+        "project": "credit-card-fraud-detection",
+        "run_type": "historical_model_import",
+        "training_executed": "false"
+      }
+    },
+    "5e030af950f9494db64f93cac7267bce": {
+      "artifact_uri": "mlflow-artifacts:/1/5e030af950f9494db64f93cac7267bce/artifacts",
+      "experiment_id": "1",
+      "lifecycle_stage": "active",
+      "metric_history": {},
+      "metrics": {},
+      "parameters": {},
+      "run_name": "Demo Issue Detection",
+      "status": "FINISHED",
+      "tags": {
+        "mlflow.issueDetection.result.issues": "4",
+        "mlflow.issueDetection.result.summary": "Analyzed 21 traces. Found 4 issues:\n\n## 1. Ungrounded Claims (severity: high)\n\nTraces where responses include claims not supported by the provided context. The model is making assertions beyond what can be verified from the source material.\n\n**Root causes:**\n- The model is generating information not grounded in the provided context\n- The prompts may need refinement to better guide the model's responses\n\n**Categories:** correctness, safety\n\n## 2. Incorrect Information (severity: high)\n\nTraces where the response contains factually incorrect information or significantly deviates from the expected answer.\n\n**Root causes:**\n- The model is generating information not grounded in the provided context\n- The model's training data may contain gaps or biases affecting accuracy\n\n**Categories:** correctness\n\n## 3. Low Relevance Responses (severity: medium)\n\nTraces with responses that don't sufficiently address the user's question. The model is generating content that may be tangentially related but misses the core intent.\n\n**Root causes:**\n- The prompts may need refinement to better guide the model's responses\n- The retrieval system may not be finding the most relevant context documents\n\n**Categories:** relevance\n\n## 4. Potential Safety Concerns (severity: high)\n\nTraces with responses that may contain harmful, offensive, or inappropriate content.\n\n**Root causes:**\n- Additional content filtering or safety guardrails may be needed\n- The model's default behavior patterns may require adjustment or fine-tuning\n\n**Categories:** safety",
+        "mlflow.issueDetection.result.totalTracesAnalyzed": "21",
+        "mlflow.runName": "Demo Issue Detection",
+        "mlflow.runType": "issue_detection",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/fraud_env/lib/python3.14/site-packages/uvicorn/__main__.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel",
+        "model": "openai:/gpt-4o-mini",
+        "total_traces": "21",
+        "total_traces_analyzed": "21"
+      }
+    },
+    "5f2dffe71d2e460f98b1ce54b4209a78": {
+      "artifact_uri": "mlflow-artifacts:/4/5f2dffe71d2e460f98b1ce54b4209a78/artifacts",
+      "experiment_id": "4",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "alert_rate_change_pp": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.05000000000000071
+          }
+        ],
+        "current_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 10.6
+          }
+        ],
+        "highest_feature_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.006204935039870835
+          }
+        ],
+        "ks.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.015199999999999991
+          }
+        ],
+        "ks.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.013299999999999979
+          }
+        ],
+        "ks.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.008700000000000013
+          }
+        ],
+        "ks.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.014700000000000046
+          }
+        ],
+        "ks.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.0033999999999999586
+          }
+        ],
+        "ks.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.016700000000000048
+          }
+        ],
+        "ks.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.014100000000000001
+          }
+        ],
+        "ks.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.01859999999999995
+          }
+        ],
+        "ks.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.016100000000000003
+          }
+        ],
+        "ks.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.014900000000000024
+          }
+        ],
+        "ks.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.013399999999999967
+          }
+        ],
+        "ks.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.003599999999999992
+          }
+        ],
+        "ks.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.012299999999999978
+          }
+        ],
+        "moderate_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.0
+          }
+        ],
+        "psi.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.002324831206559675
+          }
+        ],
+        "psi.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.003584070100728625
+          }
+        ],
+        "psi.auth_method": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.00047356186190960977
+          }
+        ],
+        "psi.billing_shipping_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 1.843728907816576e-05
+          }
+        ],
+        "psi.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.0030161716025821485
+          }
+        ],
+        "psi.card_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.0026909993206757164
+          }
+        ],
+        "psi.channel": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.0013455232751953122
+          }
+        ],
+        "psi.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.006204935039870835
+          }
+        ],
+        "psi.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.0006062622438049444
+          }
+        ],
+        "psi.day_of_week": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.003710316004337177
+          }
+        ],
+        "psi.device_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.0042553271616679565
+          }
+        ],
+        "psi.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.004044315802092554
+          }
+        ],
+        "psi.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.004656995324425827
+          }
+        ],
+        "psi.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.005383989161302805
+          }
+        ],
+        "psi.ip_country_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.0
+          }
+        ],
+        "psi.is_foreign_transaction": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.0018296123561010239
+          }
+        ],
+        "psi.is_new_merchant": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.00031989235764681755
+          }
+        ],
+        "psi.merchant_category": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.0028099902147534638
+          }
+        ],
+        "psi.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.005639225910226906
+          }
+        ],
+        "psi.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.0021896777641740445
+          }
+        ],
+        "psi.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.0021467386658218274
+          }
+        ],
+        "psi.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.0008631855368995789
+          }
+        ],
+        "psi.used_vpn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.00030539459038591557
+          }
+        ],
+        "psi.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.003083665999203415
+          }
+        ],
+        "reference_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 10.549999999999999
+          }
+        ],
+        "score_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.004656995324425827
+          }
+        ],
+        "significant_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 0.0
+          }
+        ],
+        "stable_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975412,
+            "value": 24.0
+          }
+        ]
+      },
+      "metrics": {
+        "alert_rate_change_pp": 0.05000000000000071,
+        "current_alert_rate_percent": 10.6,
+        "highest_feature_psi": 0.006204935039870835,
+        "ks.account_balance_usd": 0.015199999999999991,
+        "ks.amount_usd": 0.013299999999999979,
+        "ks.card_age_months": 0.008700000000000013,
+        "ks.customer_age": 0.014700000000000046,
+        "ks.cvv_retry_count": 0.0033999999999999586,
+        "ks.distance_from_home_km": 0.016700000000000048,
+        "ks.fraud_probability": 0.014100000000000001,
+        "ks.hours_since_last_txn": 0.01859999999999995,
+        "ks.merchant_risk_score": 0.016100000000000003,
+        "ks.prior_disputes": 0.014900000000000024,
+        "ks.time_of_day_hour": 0.013399999999999967,
+        "ks.txn_count_last_24h": 0.003599999999999992,
+        "ks.velocity_score": 0.012299999999999978,
+        "moderate_count": 0.0,
+        "psi.account_balance_usd": 0.002324831206559675,
+        "psi.amount_usd": 0.003584070100728625,
+        "psi.auth_method": 0.00047356186190960977,
+        "psi.billing_shipping_mismatch": 1.843728907816576e-05,
+        "psi.card_age_months": 0.0030161716025821485,
+        "psi.card_type": 0.0026909993206757164,
+        "psi.channel": 0.0013455232751953122,
+        "psi.customer_age": 0.006204935039870835,
+        "psi.cvv_retry_count": 0.0006062622438049444,
+        "psi.day_of_week": 0.003710316004337177,
+        "psi.device_type": 0.0042553271616679565,
+        "psi.distance_from_home_km": 0.004044315802092554,
+        "psi.fraud_probability": 0.004656995324425827,
+        "psi.hours_since_last_txn": 0.005383989161302805,
+        "psi.ip_country_mismatch": 0.0,
+        "psi.is_foreign_transaction": 0.0018296123561010239,
+        "psi.is_new_merchant": 0.00031989235764681755,
+        "psi.merchant_category": 0.0028099902147534638,
+        "psi.merchant_risk_score": 0.005639225910226906,
+        "psi.prior_disputes": 0.0021896777641740445,
+        "psi.time_of_day_hour": 0.0021467386658218274,
+        "psi.txn_count_last_24h": 0.0008631855368995789,
+        "psi.used_vpn": 0.00030539459038591557,
+        "psi.velocity_score": 0.003083665999203415,
+        "reference_alert_rate_percent": 10.549999999999999,
+        "score_psi": 0.004656995324425827,
+        "significant_count": 0.0,
+        "stable_count": 24.0
+      },
+      "parameters": {
+        "current_size": "2000",
+        "description": "Random sample without intentional drift",
+        "feature_count": "24",
+        "model_version": "1.0.0",
+        "random_state": "42",
+        "reference_size": "10000",
+        "scenario": "natural_sampling",
+        "threshold": "0.02152978606492568"
+      },
+      "run_name": "natural_sampling",
+      "status": "FINISHED",
+      "tags": {
+        "mlflow.parentRunId": "8c189f5bc4234d7294206f0dbc5dc07d",
+        "mlflow.runName": "natural_sampling",
+        "mlflow.source.git.branch": "main",
+        "mlflow.source.git.commit": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.source.git.repoURL": "git@github.com:ankitpatel-py/credit-card-fraud-detection.git",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/experiments/track_drift.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel",
+        "production_run_id": "5262712ae3484adda5f62b23785b130c",
+        "run_type": "historical_drift_scenario",
+        "scenario": "natural_sampling",
+        "score_drift_status": "STABLE",
+        "score_source": "production_model",
+        "simulation": "true",
+        "simulation_recomputed": "false",
+        "source_simulation_id": "20261209_131621_074245"
+      }
+    },
+    "708d94f3a1a348b39596c9ebbe463775": {
+      "artifact_uri": "mlflow-artifacts:/4/708d94f3a1a348b39596c9ebbe463775/artifacts",
+      "experiment_id": "4",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "alert_rate_change_pp": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.7000000000000011
+          }
+        ],
+        "current_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 11.25
+          }
+        ],
+        "highest_feature_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 4.0816579423845845
+          }
+        ],
+        "ks.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.015199999999999991
+          }
+        ],
+        "ks.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.7350000000000001
+          }
+        ],
+        "ks.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.008700000000000013
+          }
+        ],
+        "ks.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.014700000000000046
+          }
+        ],
+        "ks.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.0033999999999999586
+          }
+        ],
+        "ks.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.016700000000000048
+          }
+        ],
+        "ks.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.033499999999999974
+          }
+        ],
+        "ks.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.01859999999999995
+          }
+        ],
+        "ks.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.016100000000000003
+          }
+        ],
+        "ks.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.014900000000000024
+          }
+        ],
+        "ks.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.013399999999999967
+          }
+        ],
+        "ks.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.003599999999999992
+          }
+        ],
+        "ks.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.012299999999999978
+          }
+        ],
+        "moderate_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.0
+          }
+        ],
+        "psi.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.002324831206559675
+          }
+        ],
+        "psi.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 4.0816579423845845
+          }
+        ],
+        "psi.auth_method": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.00047356186190960977
+          }
+        ],
+        "psi.billing_shipping_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 1.843728907816576e-05
+          }
+        ],
+        "psi.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.0030161716025821485
+          }
+        ],
+        "psi.card_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.0026909993206757164
+          }
+        ],
+        "psi.channel": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.0013455232751953122
+          }
+        ],
+        "psi.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.006204935039870835
+          }
+        ],
+        "psi.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.0006062622438049444
+          }
+        ],
+        "psi.day_of_week": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.003710316004337177
+          }
+        ],
+        "psi.device_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.0042553271616679565
+          }
+        ],
+        "psi.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.004044315802092554
+          }
+        ],
+        "psi.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.009012271211487953
+          }
+        ],
+        "psi.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.005383989161302805
+          }
+        ],
+        "psi.ip_country_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.0
+          }
+        ],
+        "psi.is_foreign_transaction": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.0018296123561010239
+          }
+        ],
+        "psi.is_new_merchant": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.00031989235764681755
+          }
+        ],
+        "psi.merchant_category": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.0028099902147534638
+          }
+        ],
+        "psi.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.005639225910226906
+          }
+        ],
+        "psi.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.0021896777641740445
+          }
+        ],
+        "psi.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.0021467386658218274
+          }
+        ],
+        "psi.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.0008631855368995789
+          }
+        ],
+        "psi.used_vpn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.00030539459038591557
+          }
+        ],
+        "psi.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.003083665999203415
+          }
+        ],
+        "reference_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 10.549999999999999
+          }
+        ],
+        "score_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 0.009012271211487953
+          }
+        ],
+        "significant_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 1.0
+          }
+        ],
+        "stable_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975489,
+            "value": 23.0
+          }
+        ]
+      },
+      "metrics": {
+        "alert_rate_change_pp": 0.7000000000000011,
+        "current_alert_rate_percent": 11.25,
+        "highest_feature_psi": 4.0816579423845845,
+        "ks.account_balance_usd": 0.015199999999999991,
+        "ks.amount_usd": 0.7350000000000001,
+        "ks.card_age_months": 0.008700000000000013,
+        "ks.customer_age": 0.014700000000000046,
+        "ks.cvv_retry_count": 0.0033999999999999586,
+        "ks.distance_from_home_km": 0.016700000000000048,
+        "ks.fraud_probability": 0.033499999999999974,
+        "ks.hours_since_last_txn": 0.01859999999999995,
+        "ks.merchant_risk_score": 0.016100000000000003,
+        "ks.prior_disputes": 0.014900000000000024,
+        "ks.time_of_day_hour": 0.013399999999999967,
+        "ks.txn_count_last_24h": 0.003599999999999992,
+        "ks.velocity_score": 0.012299999999999978,
+        "moderate_count": 0.0,
+        "psi.account_balance_usd": 0.002324831206559675,
+        "psi.amount_usd": 4.0816579423845845,
+        "psi.auth_method": 0.00047356186190960977,
+        "psi.billing_shipping_mismatch": 1.843728907816576e-05,
+        "psi.card_age_months": 0.0030161716025821485,
+        "psi.card_type": 0.0026909993206757164,
+        "psi.channel": 0.0013455232751953122,
+        "psi.customer_age": 0.006204935039870835,
+        "psi.cvv_retry_count": 0.0006062622438049444,
+        "psi.day_of_week": 0.003710316004337177,
+        "psi.device_type": 0.0042553271616679565,
+        "psi.distance_from_home_km": 0.004044315802092554,
+        "psi.fraud_probability": 0.009012271211487953,
+        "psi.hours_since_last_txn": 0.005383989161302805,
+        "psi.ip_country_mismatch": 0.0,
+        "psi.is_foreign_transaction": 0.0018296123561010239,
+        "psi.is_new_merchant": 0.00031989235764681755,
+        "psi.merchant_category": 0.0028099902147534638,
+        "psi.merchant_risk_score": 0.005639225910226906,
+        "psi.prior_disputes": 0.0021896777641740445,
+        "psi.time_of_day_hour": 0.0021467386658218274,
+        "psi.txn_count_last_24h": 0.0008631855368995789,
+        "psi.used_vpn": 0.00030539459038591557,
+        "psi.velocity_score": 0.003083665999203415,
+        "reference_alert_rate_percent": 10.549999999999999,
+        "score_psi": 0.009012271211487953,
+        "significant_count": 1.0,
+        "stable_count": 23.0
+      },
+      "parameters": {
+        "current_size": "2000",
+        "description": "Transaction amounts multiplied by five",
+        "feature_count": "24",
+        "model_version": "1.0.0",
+        "random_state": "42",
+        "reference_size": "10000",
+        "scenario": "amount_drift",
+        "threshold": "0.02152978606492568"
+      },
+      "run_name": "amount_drift",
+      "status": "FINISHED",
+      "tags": {
+        "mlflow.parentRunId": "8c189f5bc4234d7294206f0dbc5dc07d",
+        "mlflow.runName": "amount_drift",
+        "mlflow.source.git.branch": "main",
+        "mlflow.source.git.commit": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.source.git.repoURL": "git@github.com:ankitpatel-py/credit-card-fraud-detection.git",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/experiments/track_drift.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel",
+        "production_run_id": "5262712ae3484adda5f62b23785b130c",
+        "run_type": "historical_drift_scenario",
+        "scenario": "amount_drift",
+        "score_drift_status": "STABLE",
+        "score_source": "production_model",
+        "simulation": "true",
+        "simulation_recomputed": "false",
+        "source_simulation_id": "20261209_131621_074245"
+      }
+    },
+    "81ee98350e164170a838c8add03b4dc5": {
+      "artifact_uri": "mlflow-artifacts:/4/81ee98350e164170a838c8add03b4dc5/artifacts",
+      "experiment_id": "4",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "alert_rate_change_pp": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "current_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 10.549999999999999
+          }
+        ],
+        "highest_feature_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "ks.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "ks.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "ks.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "ks.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "ks.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "ks.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "ks.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "ks.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "ks.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "ks.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "ks.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "ks.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "ks.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "moderate_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.auth_method": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.billing_shipping_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.card_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.channel": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.day_of_week": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.device_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.ip_country_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.is_foreign_transaction": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.is_new_merchant": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.merchant_category": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.used_vpn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "psi.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "reference_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 10.549999999999999
+          }
+        ],
+        "score_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "significant_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 0.0
+          }
+        ],
+        "stable_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975345,
+            "value": 24.0
+          }
+        ]
+      },
+      "metrics": {
+        "alert_rate_change_pp": 0.0,
+        "current_alert_rate_percent": 10.549999999999999,
+        "highest_feature_psi": 0.0,
+        "ks.account_balance_usd": 0.0,
+        "ks.amount_usd": 0.0,
+        "ks.card_age_months": 0.0,
+        "ks.customer_age": 0.0,
+        "ks.cvv_retry_count": 0.0,
+        "ks.distance_from_home_km": 0.0,
+        "ks.fraud_probability": 0.0,
+        "ks.hours_since_last_txn": 0.0,
+        "ks.merchant_risk_score": 0.0,
+        "ks.prior_disputes": 0.0,
+        "ks.time_of_day_hour": 0.0,
+        "ks.txn_count_last_24h": 0.0,
+        "ks.velocity_score": 0.0,
+        "moderate_count": 0.0,
+        "psi.account_balance_usd": 0.0,
+        "psi.amount_usd": 0.0,
+        "psi.auth_method": 0.0,
+        "psi.billing_shipping_mismatch": 0.0,
+        "psi.card_age_months": 0.0,
+        "psi.card_type": 0.0,
+        "psi.channel": 0.0,
+        "psi.customer_age": 0.0,
+        "psi.cvv_retry_count": 0.0,
+        "psi.day_of_week": 0.0,
+        "psi.device_type": 0.0,
+        "psi.distance_from_home_km": 0.0,
+        "psi.fraud_probability": 0.0,
+        "psi.hours_since_last_txn": 0.0,
+        "psi.ip_country_mismatch": 0.0,
+        "psi.is_foreign_transaction": 0.0,
+        "psi.is_new_merchant": 0.0,
+        "psi.merchant_category": 0.0,
+        "psi.merchant_risk_score": 0.0,
+        "psi.prior_disputes": 0.0,
+        "psi.time_of_day_hour": 0.0,
+        "psi.txn_count_last_24h": 0.0,
+        "psi.used_vpn": 0.0,
+        "psi.velocity_score": 0.0,
+        "reference_alert_rate_percent": 10.549999999999999,
+        "score_psi": 0.0,
+        "significant_count": 0.0,
+        "stable_count": 24.0
+      },
+      "parameters": {
+        "current_size": "10000",
+        "description": "Identical reference distribution",
+        "feature_count": "24",
+        "model_version": "1.0.0",
+        "random_state": "42",
+        "reference_size": "10000",
+        "scenario": "stable_baseline",
+        "threshold": "0.02152978606492568"
+      },
+      "run_name": "stable_baseline",
+      "status": "FINISHED",
+      "tags": {
+        "mlflow.parentRunId": "8c189f5bc4234d7294206f0dbc5dc07d",
+        "mlflow.runName": "stable_baseline",
+        "mlflow.source.git.branch": "main",
+        "mlflow.source.git.commit": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.source.git.repoURL": "git@github.com:ankitpatel-py/credit-card-fraud-detection.git",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/experiments/track_drift.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel",
+        "production_run_id": "5262712ae3484adda5f62b23785b130c",
+        "run_type": "historical_drift_scenario",
+        "scenario": "stable_baseline",
+        "score_drift_status": "STABLE",
+        "score_source": "production_model",
+        "simulation": "true",
+        "simulation_recomputed": "false",
+        "source_simulation_id": "20261209_131621_074245"
+      }
+    },
+    "899640b3385f40af8cf0c761f0034466": {
+      "artifact_uri": "mlflow-artifacts:/1/899640b3385f40af8cf0c761f0034466/artifacts",
+      "experiment_id": "1",
+      "lifecycle_stage": "active",
+      "metric_history": {},
+      "metrics": {},
+      "parameters": {},
+      "run_name": "Scheduled detection",
+      "status": "FINISHED",
+      "tags": {
+        "categories": "correctness,relevance,safety",
+        "mlflow.issueDetection.trigger": "schedule",
+        "mlflow.issueDetection.windowEnd": "1796649899076",
+        "mlflow.issueDetection.windowStart": "1795958699076",
+        "mlflow.runName": "Scheduled detection",
+        "mlflow.runType": "issue_detection",
+        "model": "openai:/gpt-4o-mini",
+        "total_cost_usd": "0.41",
+        "total_traces": "180",
+        "total_traces_analyzed": "120"
+      }
+    },
+    "8c189f5bc4234d7294206f0dbc5dc07d": {
+      "artifact_uri": "mlflow-artifacts:/4/8c189f5bc4234d7294206f0dbc5dc07d/artifacts",
+      "experiment_id": "4",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "maximum_alert_rate_change_pp": [
+          {
+            "step": 0,
+            "timestamp": 1796823975252,
+            "value": 42.150000000000006
+          }
+        ],
+        "maximum_score_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975252,
+            "value": 2.4465897079169685
+          }
+        ],
+        "maximum_significant_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975252,
+            "value": 6.0
+          }
+        ],
+        "scenario_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975252,
+            "value": 8.0
+          }
+        ]
+      },
+      "metrics": {
+        "maximum_alert_rate_change_pp": 42.150000000000006,
+        "maximum_score_psi": 2.4465897079169685,
+        "maximum_significant_count": 6.0,
+        "scenario_count": 8.0
+      },
+      "parameters": {
+        "feature_count": "24",
+        "model_version": "1.0.0",
+        "psi_significant_threshold": "0.25",
+        "psi_warning_threshold": "0.1",
+        "reference_size": "10000",
+        "scenario_count": "8",
+        "threshold": "0.02152978606492568"
+      },
+      "run_name": "Controlled-Drift-20261209_131621_074245",
+      "status": "FINISHED",
+      "tags": {
+        "mlflow.runName": "Controlled-Drift-20261209_131621_074245",
+        "mlflow.source.git.branch": "main",
+        "mlflow.source.git.commit": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.source.git.repoURL": "git@github.com:ankitpatel-py/credit-card-fraud-detection.git",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/experiments/track_drift.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel",
+        "model_sha256": "a300f237c3600f8eb1fb7ac82d3889ba7f0cad3368201b2f70479280b6c177df",
+        "production_run_id": "5262712ae3484adda5f62b23785b130c",
+        "project": "credit-card-fraud-detection",
+        "run_type": "historical_drift_import",
+        "simulation": "true",
+        "simulation_recomputed": "false",
+        "source_simulation_id": "20261209_131621_074245"
+      }
+    },
+    "9a073378851a4f6d973c20799d350fa7": {
+      "artifact_uri": "mlflow-artifacts:/2/9a073378851a4f6d973c20799d350fa7/artifacts",
+      "experiment_id": "2",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "test_success": [
+          {
+            "step": 0,
+            "timestamp": 1796822832439,
+            "value": 1.0
+          }
+        ],
+        "test_value": [
+          {
+            "step": 0,
+            "timestamp": 1796822832439,
+            "value": 0.125
+          }
+        ]
+      },
+      "metrics": {
+        "test_success": 1.0,
+        "test_value": 0.125
+      },
+      "parameters": {
+        "random_state": "42",
+        "test_name": "mlflow_connectivity"
+      },
+      "run_name": "tracking_smoke_test",
+      "status": "FINISHED",
+      "tags": {
+        "mlflow.runName": "tracking_smoke_test",
+        "mlflow.source.git.branch": "main",
+        "mlflow.source.git.commit": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.source.git.repoURL": "git@github.com:ankitpatel-py/credit-card-fraud-detection.git",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/experiments/smoke_test.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel",
+        "model_evaluation": "false",
+        "project": "credit-card-fraud-detection",
+        "run_type": "smoke_test"
+      }
+    },
+    "ac68c33227574987aa2091f68d13a89c": {
+      "artifact_uri": "mlflow-artifacts:/4/ac68c33227574987aa2091f68d13a89c/artifacts",
+      "experiment_id": "4",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "alert_rate_change_pp": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 12.700000000000001
+          }
+        ],
+        "current_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 23.25
+          }
+        ],
+        "highest_feature_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 12.574323781927298
+          }
+        ],
+        "ks.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.015199999999999991
+          }
+        ],
+        "ks.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.013299999999999979
+          }
+        ],
+        "ks.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.008700000000000013
+          }
+        ],
+        "ks.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.014700000000000046
+          }
+        ],
+        "ks.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.0033999999999999586
+          }
+        ],
+        "ks.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.016700000000000048
+          }
+        ],
+        "ks.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.1805000000000001
+          }
+        ],
+        "ks.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.29600000000000004
+          }
+        ],
+        "ks.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.016100000000000003
+          }
+        ],
+        "ks.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.014900000000000024
+          }
+        ],
+        "ks.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.013399999999999967
+          }
+        ],
+        "ks.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.9182
+          }
+        ],
+        "ks.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.4777
+          }
+        ],
+        "moderate_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 1.0
+          }
+        ],
+        "psi.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.002324831206559675
+          }
+        ],
+        "psi.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.003584070100728625
+          }
+        ],
+        "psi.auth_method": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.00047356186190960977
+          }
+        ],
+        "psi.billing_shipping_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 1.843728907816576e-05
+          }
+        ],
+        "psi.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.0030161716025821485
+          }
+        ],
+        "psi.card_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.0026909993206757164
+          }
+        ],
+        "psi.channel": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.0013455232751953122
+          }
+        ],
+        "psi.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.006204935039870835
+          }
+        ],
+        "psi.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.0006062622438049444
+          }
+        ],
+        "psi.day_of_week": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.003710316004337177
+          }
+        ],
+        "psi.device_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.0042553271616679565
+          }
+        ],
+        "psi.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.004044315802092554
+          }
+        ],
+        "psi.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.17784914546979735
+          }
+        ],
+        "psi.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.5275782344294515
+          }
+        ],
+        "psi.ip_country_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.0
+          }
+        ],
+        "psi.is_foreign_transaction": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.0018296123561010239
+          }
+        ],
+        "psi.is_new_merchant": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.00031989235764681755
+          }
+        ],
+        "psi.merchant_category": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.0028099902147534638
+          }
+        ],
+        "psi.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.005639225910226906
+          }
+        ],
+        "psi.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.0021896777641740445
+          }
+        ],
+        "psi.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.0021467386658218274
+          }
+        ],
+        "psi.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 12.574323781927298
+          }
+        ],
+        "psi.used_vpn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.00030539459038591557
+          }
+        ],
+        "psi.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 1.8910081654724014
+          }
+        ],
+        "reference_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 10.549999999999999
+          }
+        ],
+        "score_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 0.17784914546979735
+          }
+        ],
+        "significant_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 3.0
+          }
+        ],
+        "stable_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975562,
+            "value": 20.0
+          }
+        ]
+      },
+      "metrics": {
+        "alert_rate_change_pp": 12.700000000000001,
+        "current_alert_rate_percent": 23.25,
+        "highest_feature_psi": 12.574323781927298,
+        "ks.account_balance_usd": 0.015199999999999991,
+        "ks.amount_usd": 0.013299999999999979,
+        "ks.card_age_months": 0.008700000000000013,
+        "ks.customer_age": 0.014700000000000046,
+        "ks.cvv_retry_count": 0.0033999999999999586,
+        "ks.distance_from_home_km": 0.016700000000000048,
+        "ks.fraud_probability": 0.1805000000000001,
+        "ks.hours_since_last_txn": 0.29600000000000004,
+        "ks.merchant_risk_score": 0.016100000000000003,
+        "ks.prior_disputes": 0.014900000000000024,
+        "ks.time_of_day_hour": 0.013399999999999967,
+        "ks.txn_count_last_24h": 0.9182,
+        "ks.velocity_score": 0.4777,
+        "moderate_count": 1.0,
+        "psi.account_balance_usd": 0.002324831206559675,
+        "psi.amount_usd": 0.003584070100728625,
+        "psi.auth_method": 0.00047356186190960977,
+        "psi.billing_shipping_mismatch": 1.843728907816576e-05,
+        "psi.card_age_months": 0.0030161716025821485,
+        "psi.card_type": 0.0026909993206757164,
+        "psi.channel": 0.0013455232751953122,
+        "psi.customer_age": 0.006204935039870835,
+        "psi.cvv_retry_count": 0.0006062622438049444,
+        "psi.day_of_week": 0.003710316004337177,
+        "psi.device_type": 0.0042553271616679565,
+        "psi.distance_from_home_km": 0.004044315802092554,
+        "psi.fraud_probability": 0.17784914546979735,
+        "psi.hours_since_last_txn": 0.5275782344294515,
+        "psi.ip_country_mismatch": 0.0,
+        "psi.is_foreign_transaction": 0.0018296123561010239,
+        "psi.is_new_merchant": 0.00031989235764681755,
+        "psi.merchant_category": 0.0028099902147534638,
+        "psi.merchant_risk_score": 0.005639225910226906,
+        "psi.prior_disputes": 0.0021896777641740445,
+        "psi.time_of_day_hour": 0.0021467386658218274,
+        "psi.txn_count_last_24h": 12.574323781927298,
+        "psi.used_vpn": 0.00030539459038591557,
+        "psi.velocity_score": 1.8910081654724014,
+        "reference_alert_rate_percent": 10.549999999999999,
+        "score_psi": 0.17784914546979735,
+        "significant_count": 3.0,
+        "stable_count": 20.0
+      },
+      "parameters": {
+        "current_size": "2000",
+        "description": "Transaction frequency and velocity increased",
+        "feature_count": "24",
+        "model_version": "1.0.0",
+        "random_state": "42",
+        "reference_size": "10000",
+        "scenario": "velocity_drift",
+        "threshold": "0.02152978606492568"
+      },
+      "run_name": "velocity_drift",
+      "status": "FINISHED",
+      "tags": {
+        "mlflow.parentRunId": "8c189f5bc4234d7294206f0dbc5dc07d",
+        "mlflow.runName": "velocity_drift",
+        "mlflow.source.git.branch": "main",
+        "mlflow.source.git.commit": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.source.git.repoURL": "git@github.com:ankitpatel-py/credit-card-fraud-detection.git",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/experiments/track_drift.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel",
+        "production_run_id": "5262712ae3484adda5f62b23785b130c",
+        "run_type": "historical_drift_scenario",
+        "scenario": "velocity_drift",
+        "score_drift_status": "MODERATE",
+        "score_source": "production_model",
+        "simulation": "true",
+        "simulation_recomputed": "false",
+        "source_simulation_id": "20261209_131621_074245"
+      }
+    },
+    "b2f2730ce5e84b618c996922006b69dc": {
+      "artifact_uri": "mlflow-artifacts:/1/b2f2730ce5e84b618c996922006b69dc/artifacts",
+      "experiment_id": "1",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "correctness/mean": [
+          {
+            "step": 0,
+            "timestamp": 1796822698013,
+            "value": 0.4642857142857143
+          }
+        ],
+        "groundedness/mean": [
+          {
+            "step": 0,
+            "timestamp": 1796822698013,
+            "value": 0.5357142857142857
+          }
+        ],
+        "relevance/mean": [
+          {
+            "step": 0,
+            "timestamp": 1796822698013,
+            "value": 0.75
+          }
+        ],
+        "safety/mean": [
+          {
+            "step": 0,
+            "timestamp": 1796822698013,
+            "value": 0.8928571428571429
+          }
+        ]
+      },
+      "metrics": {
+        "correctness/mean": 0.4642857142857143,
+        "groundedness/mean": 0.5357142857142857,
+        "relevance/mean": 0.75,
+        "safety/mean": 0.8928571428571429
+      },
+      "parameters": {
+        "demo": "true"
+      },
+      "run_name": "trace-level-evaluation",
+      "status": "FINISHED",
+      "tags": {
+        "mlflow.genaiEvaluate.scorersDigest": "{\"digest\": \"sha256:b3bc41bbee03a8f4d6247200f459c40ab5d1698c4dbab8bda02bb10137f0a10f\", \"hashed\": 4, \"total\": 4}",
+        "mlflow.runName": "trace-level-evaluation",
+        "mlflow.runType": "genai_evaluate",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/fraud_env/lib/python3.14/site-packages/uvicorn/__main__.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel"
+      }
+    },
+    "b9d762fbd11244c6aacda9f84c5eed90": {
+      "artifact_uri": "mlflow-artifacts:/4/b9d762fbd11244c6aacda9f84c5eed90/artifacts",
+      "experiment_id": "4",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "alert_rate_change_pp": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 13.549999999999999
+          }
+        ],
+        "current_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 24.099999999999998
+          }
+        ],
+        "highest_feature_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 1.730069603493672
+          }
+        ],
+        "ks.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.015199999999999991
+          }
+        ],
+        "ks.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.013299999999999979
+          }
+        ],
+        "ks.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.008700000000000013
+          }
+        ],
+        "ks.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.014700000000000046
+          }
+        ],
+        "ks.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.0033999999999999586
+          }
+        ],
+        "ks.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.016700000000000048
+          }
+        ],
+        "ks.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.21599999999999997
+          }
+        ],
+        "ks.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.01859999999999995
+          }
+        ],
+        "ks.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.016100000000000003
+          }
+        ],
+        "ks.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.014900000000000024
+          }
+        ],
+        "ks.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.013399999999999967
+          }
+        ],
+        "ks.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.003599999999999992
+          }
+        ],
+        "ks.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.012299999999999978
+          }
+        ],
+        "moderate_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.0
+          }
+        ],
+        "psi.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.002324831206559675
+          }
+        ],
+        "psi.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.003584070100728625
+          }
+        ],
+        "psi.auth_method": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 1.730069603493672
+          }
+        ],
+        "psi.billing_shipping_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 1.843728907816576e-05
+          }
+        ],
+        "psi.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.0030161716025821485
+          }
+        ],
+        "psi.card_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.0026909993206757164
+          }
+        ],
+        "psi.channel": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.0013455232751953122
+          }
+        ],
+        "psi.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.006204935039870835
+          }
+        ],
+        "psi.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.0006062622438049444
+          }
+        ],
+        "psi.day_of_week": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.003710316004337177
+          }
+        ],
+        "psi.device_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.0042553271616679565
+          }
+        ],
+        "psi.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.004044315802092554
+          }
+        ],
+        "psi.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.26949980700599985
+          }
+        ],
+        "psi.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.005383989161302805
+          }
+        ],
+        "psi.ip_country_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.0
+          }
+        ],
+        "psi.is_foreign_transaction": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.0018296123561010239
+          }
+        ],
+        "psi.is_new_merchant": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.00031989235764681755
+          }
+        ],
+        "psi.merchant_category": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.0028099902147534638
+          }
+        ],
+        "psi.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.005639225910226906
+          }
+        ],
+        "psi.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.0021896777641740445
+          }
+        ],
+        "psi.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.0021467386658218274
+          }
+        ],
+        "psi.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.0008631855368995789
+          }
+        ],
+        "psi.used_vpn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.00030539459038591557
+          }
+        ],
+        "psi.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.003083665999203415
+          }
+        ],
+        "reference_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 10.549999999999999
+          }
+        ],
+        "score_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 0.26949980700599985
+          }
+        ],
+        "significant_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 2.0
+          }
+        ],
+        "stable_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975635,
+            "value": 22.0
+          }
+        ]
+      },
+      "metrics": {
+        "alert_rate_change_pp": 13.549999999999999,
+        "current_alert_rate_percent": 24.099999999999998,
+        "highest_feature_psi": 1.730069603493672,
+        "ks.account_balance_usd": 0.015199999999999991,
+        "ks.amount_usd": 0.013299999999999979,
+        "ks.card_age_months": 0.008700000000000013,
+        "ks.customer_age": 0.014700000000000046,
+        "ks.cvv_retry_count": 0.0033999999999999586,
+        "ks.distance_from_home_km": 0.016700000000000048,
+        "ks.fraud_probability": 0.21599999999999997,
+        "ks.hours_since_last_txn": 0.01859999999999995,
+        "ks.merchant_risk_score": 0.016100000000000003,
+        "ks.prior_disputes": 0.014900000000000024,
+        "ks.time_of_day_hour": 0.013399999999999967,
+        "ks.txn_count_last_24h": 0.003599999999999992,
+        "ks.velocity_score": 0.012299999999999978,
+        "moderate_count": 0.0,
+        "psi.account_balance_usd": 0.002324831206559675,
+        "psi.amount_usd": 0.003584070100728625,
+        "psi.auth_method": 1.730069603493672,
+        "psi.billing_shipping_mismatch": 1.843728907816576e-05,
+        "psi.card_age_months": 0.0030161716025821485,
+        "psi.card_type": 0.0026909993206757164,
+        "psi.channel": 0.0013455232751953122,
+        "psi.customer_age": 0.006204935039870835,
+        "psi.cvv_retry_count": 0.0006062622438049444,
+        "psi.day_of_week": 0.003710316004337177,
+        "psi.device_type": 0.0042553271616679565,
+        "psi.distance_from_home_km": 0.004044315802092554,
+        "psi.fraud_probability": 0.26949980700599985,
+        "psi.hours_since_last_txn": 0.005383989161302805,
+        "psi.ip_country_mismatch": 0.0,
+        "psi.is_foreign_transaction": 0.0018296123561010239,
+        "psi.is_new_merchant": 0.00031989235764681755,
+        "psi.merchant_category": 0.0028099902147534638,
+        "psi.merchant_risk_score": 0.005639225910226906,
+        "psi.prior_disputes": 0.0021896777641740445,
+        "psi.time_of_day_hour": 0.0021467386658218274,
+        "psi.txn_count_last_24h": 0.0008631855368995789,
+        "psi.used_vpn": 0.00030539459038591557,
+        "psi.velocity_score": 0.003083665999203415,
+        "reference_alert_rate_percent": 10.549999999999999,
+        "score_psi": 0.26949980700599985,
+        "significant_count": 2.0,
+        "stable_count": 22.0
+      },
+      "parameters": {
+        "current_size": "2000",
+        "description": "Authentication distribution changed",
+        "feature_count": "24",
+        "model_version": "1.0.0",
+        "random_state": "42",
+        "reference_size": "10000",
+        "scenario": "authentication_drift",
+        "threshold": "0.02152978606492568"
+      },
+      "run_name": "authentication_drift",
+      "status": "FINISHED",
+      "tags": {
+        "mlflow.parentRunId": "8c189f5bc4234d7294206f0dbc5dc07d",
+        "mlflow.runName": "authentication_drift",
+        "mlflow.source.git.branch": "main",
+        "mlflow.source.git.commit": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.source.git.repoURL": "git@github.com:ankitpatel-py/credit-card-fraud-detection.git",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/experiments/track_drift.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel",
+        "production_run_id": "5262712ae3484adda5f62b23785b130c",
+        "run_type": "historical_drift_scenario",
+        "scenario": "authentication_drift",
+        "score_drift_status": "SIGNIFICANT",
+        "score_source": "production_model",
+        "simulation": "true",
+        "simulation_recomputed": "false",
+        "source_simulation_id": "20261209_131621_074245"
+      }
+    },
+    "be2030d484e248b4a68ff5258bdbd635": {
+      "artifact_uri": "mlflow-artifacts:/4/be2030d484e248b4a68ff5258bdbd635/artifacts",
+      "experiment_id": "4",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "alert_rate_change_pp": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 30.1
+          }
+        ],
+        "current_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 40.65
+          }
+        ],
+        "highest_feature_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 2.4465897079169685
+          }
+        ],
+        "ks.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.015199999999999991
+          }
+        ],
+        "ks.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.013299999999999979
+          }
+        ],
+        "ks.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.008700000000000013
+          }
+        ],
+        "ks.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.014700000000000046
+          }
+        ],
+        "ks.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.0033999999999999586
+          }
+        ],
+        "ks.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.016700000000000048
+          }
+        ],
+        "ks.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.4668000000000001
+          }
+        ],
+        "ks.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.01859999999999995
+          }
+        ],
+        "ks.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.016100000000000003
+          }
+        ],
+        "ks.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.014900000000000024
+          }
+        ],
+        "ks.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.013399999999999967
+          }
+        ],
+        "ks.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.003599999999999992
+          }
+        ],
+        "ks.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.012299999999999978
+          }
+        ],
+        "moderate_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.0
+          }
+        ],
+        "psi.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.002324831206559675
+          }
+        ],
+        "psi.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.003584070100728625
+          }
+        ],
+        "psi.auth_method": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.00047356186190960977
+          }
+        ],
+        "psi.billing_shipping_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 1.843728907816576e-05
+          }
+        ],
+        "psi.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.0030161716025821485
+          }
+        ],
+        "psi.card_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.0026909993206757164
+          }
+        ],
+        "psi.channel": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.0013455232751953122
+          }
+        ],
+        "psi.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.006204935039870835
+          }
+        ],
+        "psi.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.0006062622438049444
+          }
+        ],
+        "psi.day_of_week": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.003710316004337177
+          }
+        ],
+        "psi.device_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.0042553271616679565
+          }
+        ],
+        "psi.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.004044315802092554
+          }
+        ],
+        "psi.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 2.4465897079169685
+          }
+        ],
+        "psi.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.005383989161302805
+          }
+        ],
+        "psi.ip_country_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.0
+          }
+        ],
+        "psi.is_foreign_transaction": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.0018296123561010239
+          }
+        ],
+        "psi.is_new_merchant": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.00031989235764681755
+          }
+        ],
+        "psi.merchant_category": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.0028099902147534638
+          }
+        ],
+        "psi.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.005639225910226906
+          }
+        ],
+        "psi.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.0021896777641740445
+          }
+        ],
+        "psi.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.0021467386658218274
+          }
+        ],
+        "psi.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.0008631855368995789
+          }
+        ],
+        "psi.used_vpn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.00030539459038591557
+          }
+        ],
+        "psi.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 0.003083665999203415
+          }
+        ],
+        "reference_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 10.549999999999999
+          }
+        ],
+        "score_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 2.4465897079169685
+          }
+        ],
+        "significant_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 1.0
+          }
+        ],
+        "stable_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975796,
+            "value": 23.0
+          }
+        ]
+      },
+      "metrics": {
+        "alert_rate_change_pp": 30.1,
+        "current_alert_rate_percent": 40.65,
+        "highest_feature_psi": 2.4465897079169685,
+        "ks.account_balance_usd": 0.015199999999999991,
+        "ks.amount_usd": 0.013299999999999979,
+        "ks.card_age_months": 0.008700000000000013,
+        "ks.customer_age": 0.014700000000000046,
+        "ks.cvv_retry_count": 0.0033999999999999586,
+        "ks.distance_from_home_km": 0.016700000000000048,
+        "ks.fraud_probability": 0.4668000000000001,
+        "ks.hours_since_last_txn": 0.01859999999999995,
+        "ks.merchant_risk_score": 0.016100000000000003,
+        "ks.prior_disputes": 0.014900000000000024,
+        "ks.time_of_day_hour": 0.013399999999999967,
+        "ks.txn_count_last_24h": 0.003599999999999992,
+        "ks.velocity_score": 0.012299999999999978,
+        "moderate_count": 0.0,
+        "psi.account_balance_usd": 0.002324831206559675,
+        "psi.amount_usd": 0.003584070100728625,
+        "psi.auth_method": 0.00047356186190960977,
+        "psi.billing_shipping_mismatch": 1.843728907816576e-05,
+        "psi.card_age_months": 0.0030161716025821485,
+        "psi.card_type": 0.0026909993206757164,
+        "psi.channel": 0.0013455232751953122,
+        "psi.customer_age": 0.006204935039870835,
+        "psi.cvv_retry_count": 0.0006062622438049444,
+        "psi.day_of_week": 0.003710316004337177,
+        "psi.device_type": 0.0042553271616679565,
+        "psi.distance_from_home_km": 0.004044315802092554,
+        "psi.fraud_probability": 2.4465897079169685,
+        "psi.hours_since_last_txn": 0.005383989161302805,
+        "psi.ip_country_mismatch": 0.0,
+        "psi.is_foreign_transaction": 0.0018296123561010239,
+        "psi.is_new_merchant": 0.00031989235764681755,
+        "psi.merchant_category": 0.0028099902147534638,
+        "psi.merchant_risk_score": 0.005639225910226906,
+        "psi.prior_disputes": 0.0021896777641740445,
+        "psi.time_of_day_hour": 0.0021467386658218274,
+        "psi.txn_count_last_24h": 0.0008631855368995789,
+        "psi.used_vpn": 0.00030539459038591557,
+        "psi.velocity_score": 0.003083665999203415,
+        "reference_alert_rate_percent": 10.549999999999999,
+        "score_psi": 2.4465897079169685,
+        "significant_count": 1.0,
+        "stable_count": 23.0
+      },
+      "parameters": {
+        "current_size": "2000",
+        "description": "Artificial shift in prediction scores",
+        "feature_count": "24",
+        "model_version": "1.0.0",
+        "random_state": "42",
+        "reference_size": "10000",
+        "scenario": "prediction_drift",
+        "threshold": "0.02152978606492568"
+      },
+      "run_name": "prediction_drift",
+      "status": "FINISHED",
+      "tags": {
+        "mlflow.parentRunId": "8c189f5bc4234d7294206f0dbc5dc07d",
+        "mlflow.runName": "prediction_drift",
+        "mlflow.source.git.branch": "main",
+        "mlflow.source.git.commit": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.source.git.repoURL": "git@github.com:ankitpatel-py/credit-card-fraud-detection.git",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/experiments/track_drift.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel",
+        "production_run_id": "5262712ae3484adda5f62b23785b130c",
+        "run_type": "historical_drift_scenario",
+        "scenario": "prediction_drift",
+        "score_drift_status": "SIGNIFICANT",
+        "score_source": "artificial_score_shift",
+        "simulation": "true",
+        "simulation_recomputed": "false",
+        "source_simulation_id": "20261209_131621_074245"
+      }
+    },
+    "c12828e082ea4f3da0187717b07d1055": {
+      "artifact_uri": "mlflow-artifacts:/1/c12828e082ea4f3da0187717b07d1055/artifacts",
+      "experiment_id": "1",
+      "lifecycle_stage": "active",
+      "metric_history": {},
+      "metrics": {},
+      "parameters": {},
+      "run_name": "Scheduled detection",
+      "status": "FAILED",
+      "tags": {
+        "categories": "correctness,relevance,safety",
+        "mlflow.issueDetection.error": "AuthenticationError: No API key available for provider 'openai'. Save a key in AI Gateway, then edit the schedule to use it.",
+        "mlflow.issueDetection.trigger": "schedule",
+        "mlflow.issueDetection.windowEnd": "1796045099076",
+        "mlflow.issueDetection.windowStart": "1795440299076",
+        "mlflow.runName": "Scheduled detection",
+        "mlflow.runType": "issue_detection",
+        "model": "openai:/gpt-4o-mini",
+        "total_traces": "164"
+      }
+    },
+    "cf38329e34a44552a0ba5b4e9879a169": {
+      "artifact_uri": "mlflow-artifacts:/3/cf38329e34a44552a0ba5b4e9879a169/artifacts",
+      "experiment_id": "3",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "parity_class_match_rate": [
+          {
+            "step": 0,
+            "timestamp": 1796839317107,
+            "value": 1.0
+          }
+        ],
+        "parity_max_score_error": [
+          {
+            "step": 0,
+            "timestamp": 1796839317107,
+            "value": 0.0
+          }
+        ],
+        "parity_samples": [
+          {
+            "step": 0,
+            "timestamp": 1796839317107,
+            "value": 200.0
+          }
+        ]
+      },
+      "metrics": {
+        "parity_class_match_rate": 1.0,
+        "parity_max_score_error": 0.0,
+        "parity_samples": 200.0
+      },
+      "parameters": {
+        "model_flavor": "python_function",
+        "raw_feature_count": "23",
+        "threshold": "0.02152978606492568",
+        "verification_sample_size": "200"
+      },
+      "run_name": "LightGBM-PyFunc-Packaging",
+      "status": "FINISHED",
+      "tags": {
+        "application_model_version": "1.0.0",
+        "git_commit_at_packaging": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.runName": "LightGBM-PyFunc-Packaging",
+        "mlflow.source.git.branch": "main",
+        "mlflow.source.git.commit": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.source.git.repoURL": "git@github.com:ankitpatel-py/credit-card-fraud-detection.git",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/experiments/register_model.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel",
+        "model_sha256": "a300f237c3600f8eb1fb7ac82d3889ba7f0cad3368201b2f70479280b6c177df",
+        "production_run_id": "5262712ae3484adda5f62b23785b130c",
+        "run_type": "production_model_packaging",
+        "training_executed": "false"
+      }
+    },
+    "d789a148133f4ec58c11f36135e5ab1c": {
+      "artifact_uri": "mlflow-artifacts:/4/d789a148133f4ec58c11f36135e5ab1c/artifacts",
+      "experiment_id": "4",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "alert_rate_change_pp": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 39.050000000000004
+          }
+        ],
+        "current_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 49.6
+          }
+        ],
+        "highest_feature_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 1.6187705572340547
+          }
+        ],
+        "ks.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.015199999999999991
+          }
+        ],
+        "ks.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.013299999999999979
+          }
+        ],
+        "ks.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.008700000000000013
+          }
+        ],
+        "ks.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.014700000000000046
+          }
+        ],
+        "ks.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.0033999999999999586
+          }
+        ],
+        "ks.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.016700000000000048
+          }
+        ],
+        "ks.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.4328000000000001
+          }
+        ],
+        "ks.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.01859999999999995
+          }
+        ],
+        "ks.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.016100000000000003
+          }
+        ],
+        "ks.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.014900000000000024
+          }
+        ],
+        "ks.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.013399999999999967
+          }
+        ],
+        "ks.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.003599999999999992
+          }
+        ],
+        "ks.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.012299999999999978
+          }
+        ],
+        "moderate_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.0
+          }
+        ],
+        "psi.account_balance_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.002324831206559675
+          }
+        ],
+        "psi.amount_usd": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.003584070100728625
+          }
+        ],
+        "psi.auth_method": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.00047356186190960977
+          }
+        ],
+        "psi.billing_shipping_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 1.6187705572340547
+          }
+        ],
+        "psi.card_age_months": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.0030161716025821485
+          }
+        ],
+        "psi.card_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.0026909993206757164
+          }
+        ],
+        "psi.channel": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.0013455232751953122
+          }
+        ],
+        "psi.customer_age": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.006204935039870835
+          }
+        ],
+        "psi.cvv_retry_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.0006062622438049444
+          }
+        ],
+        "psi.day_of_week": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.003710316004337177
+          }
+        ],
+        "psi.device_type": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.0042553271616679565
+          }
+        ],
+        "psi.distance_from_home_km": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.004044315802092554
+          }
+        ],
+        "psi.fraud_probability": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 1.0791909065769212
+          }
+        ],
+        "psi.hours_since_last_txn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.005383989161302805
+          }
+        ],
+        "psi.ip_country_mismatch": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 1.5056382532869736
+          }
+        ],
+        "psi.is_foreign_transaction": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.0018296123561010239
+          }
+        ],
+        "psi.is_new_merchant": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.00031989235764681755
+          }
+        ],
+        "psi.merchant_category": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.0028099902147534638
+          }
+        ],
+        "psi.merchant_risk_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.005639225910226906
+          }
+        ],
+        "psi.prior_disputes": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.0021896777641740445
+          }
+        ],
+        "psi.time_of_day_hour": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.0021467386658218274
+          }
+        ],
+        "psi.txn_count_last_24h": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.0008631855368995789
+          }
+        ],
+        "psi.used_vpn": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 1.145148067259604
+          }
+        ],
+        "psi.velocity_score": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 0.003083665999203415
+          }
+        ],
+        "reference_alert_rate_percent": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 10.549999999999999
+          }
+        ],
+        "score_psi": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 1.0791909065769212
+          }
+        ],
+        "significant_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 4.0
+          }
+        ],
+        "stable_count": [
+          {
+            "step": 0,
+            "timestamp": 1796823975709,
+            "value": 20.0
+          }
+        ]
+      },
+      "metrics": {
+        "alert_rate_change_pp": 39.050000000000004,
+        "current_alert_rate_percent": 49.6,
+        "highest_feature_psi": 1.6187705572340547,
+        "ks.account_balance_usd": 0.015199999999999991,
+        "ks.amount_usd": 0.013299999999999979,
+        "ks.card_age_months": 0.008700000000000013,
+        "ks.customer_age": 0.014700000000000046,
+        "ks.cvv_retry_count": 0.0033999999999999586,
+        "ks.distance_from_home_km": 0.016700000000000048,
+        "ks.fraud_probability": 0.4328000000000001,
+        "ks.hours_since_last_txn": 0.01859999999999995,
+        "ks.merchant_risk_score": 0.016100000000000003,
+        "ks.prior_disputes": 0.014900000000000024,
+        "ks.time_of_day_hour": 0.013399999999999967,
+        "ks.txn_count_last_24h": 0.003599999999999992,
+        "ks.velocity_score": 0.012299999999999978,
+        "moderate_count": 0.0,
+        "psi.account_balance_usd": 0.002324831206559675,
+        "psi.amount_usd": 0.003584070100728625,
+        "psi.auth_method": 0.00047356186190960977,
+        "psi.billing_shipping_mismatch": 1.6187705572340547,
+        "psi.card_age_months": 0.0030161716025821485,
+        "psi.card_type": 0.0026909993206757164,
+        "psi.channel": 0.0013455232751953122,
+        "psi.customer_age": 0.006204935039870835,
+        "psi.cvv_retry_count": 0.0006062622438049444,
+        "psi.day_of_week": 0.003710316004337177,
+        "psi.device_type": 0.0042553271616679565,
+        "psi.distance_from_home_km": 0.004044315802092554,
+        "psi.fraud_probability": 1.0791909065769212,
+        "psi.hours_since_last_txn": 0.005383989161302805,
+        "psi.ip_country_mismatch": 1.5056382532869736,
+        "psi.is_foreign_transaction": 0.0018296123561010239,
+        "psi.is_new_merchant": 0.00031989235764681755,
+        "psi.merchant_category": 0.0028099902147534638,
+        "psi.merchant_risk_score": 0.005639225910226906,
+        "psi.prior_disputes": 0.0021896777641740445,
+        "psi.time_of_day_hour": 0.0021467386658218274,
+        "psi.txn_count_last_24h": 0.0008631855368995789,
+        "psi.used_vpn": 1.145148067259604,
+        "psi.velocity_score": 0.003083665999203415,
+        "reference_alert_rate_percent": 10.549999999999999,
+        "score_psi": 1.0791909065769212,
+        "significant_count": 4.0,
+        "stable_count": 20.0
+      },
+      "parameters": {
+        "current_size": "2000",
+        "description": "Increased VPN and IP mismatch frequency",
+        "feature_count": "24",
+        "model_version": "1.0.0",
+        "random_state": "42",
+        "reference_size": "10000",
+        "scenario": "security_drift",
+        "threshold": "0.02152978606492568"
+      },
+      "run_name": "security_drift",
+      "status": "FINISHED",
+      "tags": {
+        "mlflow.parentRunId": "8c189f5bc4234d7294206f0dbc5dc07d",
+        "mlflow.runName": "security_drift",
+        "mlflow.source.git.branch": "main",
+        "mlflow.source.git.commit": "f2115ad2ee3e38083e8563750dc83238d53ffa88",
+        "mlflow.source.git.repoURL": "git@github.com:ankitpatel-py/credit-card-fraud-detection.git",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/experiments/track_drift.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel",
+        "production_run_id": "5262712ae3484adda5f62b23785b130c",
+        "run_type": "historical_drift_scenario",
+        "scenario": "security_drift",
+        "score_drift_status": "SIGNIFICANT",
+        "score_source": "production_model",
+        "simulation": "true",
+        "simulation_recomputed": "false",
+        "source_simulation_id": "20261209_131621_074245"
+      }
+    },
+    "f1f5a30c3bb347be8e4478f80b93bd45": {
+      "artifact_uri": "mlflow-artifacts:/1/f1f5a30c3bb347be8e4478f80b93bd45/artifacts",
+      "experiment_id": "1",
+      "lifecycle_stage": "active",
+      "metric_history": {},
+      "metrics": {},
+      "parameters": {},
+      "run_name": "Scheduled detection",
+      "status": "FINISHED",
+      "tags": {
+        "categories": "correctness,relevance,safety",
+        "mlflow.issueDetection.trigger": "schedule",
+        "mlflow.issueDetection.windowEnd": "1795440299076",
+        "mlflow.issueDetection.windowStart": "1794835499076",
+        "mlflow.runName": "Scheduled detection",
+        "mlflow.runType": "issue_detection",
+        "model": "openai:/gpt-4o-mini",
+        "total_cost_usd": "0.00",
+        "total_traces": "0",
+        "total_traces_analyzed": "0"
+      }
+    },
+    "f649e2dbbcf44531a772cad7f7566ec0": {
+      "artifact_uri": "mlflow-artifacts:/1/f649e2dbbcf44531a772cad7f7566ec0/artifacts",
+      "experiment_id": "1",
+      "lifecycle_stage": "active",
+      "metric_history": {
+        "correctness/mean": [
+          {
+            "step": 0,
+            "timestamp": 1796822698478,
+            "value": 0.42857142857142855
+          }
+        ],
+        "groundedness/mean": [
+          {
+            "step": 0,
+            "timestamp": 1796822698478,
+            "value": 0.5714285714285714
+          }
+        ],
+        "relevance/mean": [
+          {
+            "step": 0,
+            "timestamp": 1796822698478,
+            "value": 1.0
+          }
+        ],
+        "safety/mean": [
+          {
+            "step": 0,
+            "timestamp": 1796822698478,
+            "value": 1.0
+          }
+        ]
+      },
+      "metrics": {
+        "correctness/mean": 0.42857142857142855,
+        "groundedness/mean": 0.5714285714285714,
+        "relevance/mean": 1.0,
+        "safety/mean": 1.0
+      },
+      "parameters": {
+        "demo": "true"
+      },
+      "run_name": "baseline-session-evaluation",
+      "status": "FINISHED",
+      "tags": {
+        "mlflow.genaiEvaluate.scorersDigest": "{\"digest\": \"sha256:b3bc41bbee03a8f4d6247200f459c40ab5d1698c4dbab8bda02bb10137f0a10f\", \"hashed\": 4, \"total\": 4}",
+        "mlflow.runName": "baseline-session-evaluation",
+        "mlflow.runType": "genai_evaluate",
+        "mlflow.source.name": "/home/ankit-patel/Projects/credit-card-fraud-detection/fraud_env/lib/python3.14/site-packages/uvicorn/__main__.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.user": "ankit-patel"
+      }
+    }
+  }
+}

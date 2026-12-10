@@ -1,0 +1,26 @@
+{
+  "experiment_id": "4",
+  "parent_run_id": "8c189f5bc4234d7294206f0dbc5dc07d",
+  "child_runs": {
+    "stable_baseline": "81ee98350e164170a838c8add03b4dc5",
+    "natural_sampling": "5f2dffe71d2e460f98b1ce54b4209a78",
+    "amount_drift": "708d94f3a1a348b39596c9ebbe463775",
+    "velocity_drift": "ac68c33227574987aa2091f68d13a89c",
+    "authentication_drift": "b9d762fbd11244c6aacda9f84c5eed90",
+    "security_drift": "d789a148133f4ec58c11f36135e5ab1c",
+    "prediction_drift": "be2030d484e248b4a68ff5258bdbd635",
+    "combined_drift": "3109e005e26044a7b971df432f3a95f2"
+  },
+  "production_run_id": "5262712ae3484adda5f62b23785b130c",
+  "source_simulation_id": "20261209_131621_074245",
+  "model_sha256": "a300f237c3600f8eb1fb7ac82d3889ba7f0cad3368201b2f70479280b6c177df",
+  "reference_sha256_at_import": "ddeb255f2f9a1bab2e500685aa74f77c2bf4cea1a5a96ad344f42cdaf2803cde",
+  "report_sha256": {
+    "simulation_summary.csv": "3abd61bdc47cb62be218938891191b3bbd915e2ec16c7a7a339e5c8c16ae13bf",
+    "feature_drift_results.csv": "338df7d62a67768e20467da00d5b91ce73c8f73cc97a121596096bb26e4c6cec",
+    "simulation_reports.json": "ab4b645588cb598c976ce6c1062907b99bfcdfba01ead87df2aaa0daa0da62bd",
+    "drift_simulation_heatmap.png": "83fb64e6f9d6e4416945a8f0ab47a9827a38e505805463ee7b63b32b7c3fe6cf",
+    "prediction_score_drift.png": "b9c9abeed36b7617d9c6f44303dd2f070268df2697544a217aaf97ecd6e75d21",
+    "alert_rate_change.png": "48dc073afdc24bf0d7680f31db6ae391c21472c4e21f3895c3d2ce75ff7292c3"
+  }
+}

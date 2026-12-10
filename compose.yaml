@@ -1,0 +1,253 @@
+name: fraud-detection
+
+services:
+
+  # ==========================================
+  # POSTGRESQL DATABASE
+  # ==========================================
+
+  db:
+
+    image: fraud-postgres:18.7-local
+
+    pull_policy: never
+
+    container_name: fraud-compose-db
+
+    env_file:
+      - docker/local/postgres.persistent.env
+
+    volumes:
+      - postgres_data:/var/lib/postgresql
+
+    networks:
+      - fraud_network
+
+    healthcheck:
+      test:
+        - CMD
+        - pg_isready
+        - -h
+        - "127.0.0.1"
+        - -U
+        - fraud_admin
+        - -d
+        - fraud_detection
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+    restart: unless-stopped
+
+    stop_grace_period: 60s
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+
+  # ==========================================
+  # FASTAPI INFERENCE SERVICE
+  # ==========================================
+
+  api:
+
+    image: fraud-api:1.0.0
+
+    pull_policy: never
+
+    container_name: fraud-compose-api
+
+    env_file:
+      - docker/local/api.persistent.env
+
+    environment:
+      DB_HOST: db
+      DB_PORT: "5432"
+
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+
+    ports:
+      - "127.0.0.1:8003:8001"
+
+    volumes:
+
+      - type: bind
+        source: ./models/final_fraud_model.joblib
+        target: /app/models/final_fraud_model.joblib
+        read_only: true
+        bind:
+          create_host_path: false
+
+      - type: bind
+        source: ./data/monitoring/reference_distribution.joblib
+        target: /app/data/monitoring/reference_distribution.joblib
+        read_only: true
+        bind:
+          create_host_path: false
+
+    depends_on:
+      db:
+        condition: service_healthy
+
+    networks:
+      - fraud_network
+
+    security_opt:
+      - no-new-privileges:true
+
+    cap_drop:
+      - ALL
+
+    restart: unless-stopped
+
+    stop_grace_period: 30s
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+
+  # ==========================================
+  # STREAMLIT DASHBOARD
+  # ==========================================
+
+  dashboard:
+
+    image: fraud-dashboard:1.0.0
+
+    pull_policy: never
+
+    container_name: fraud-compose-dashboard
+
+    environment:
+
+      API_BASE_URL: http://api:8001
+
+    ports:
+      - "127.0.0.1:8503:8501"
+
+    depends_on:
+      api:
+        condition: service_healthy
+
+    networks:
+      - fraud_network
+
+    security_opt:
+      - no-new-privileges:true
+
+    cap_drop:
+      - ALL
+
+    restart: unless-stopped
+
+    stop_grace_period: 30s
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+
+  # ==========================================
+  # MLFLOW TRACKING SERVER
+  # ==========================================
+
+  mlflow:
+
+    image: fraud-mlflow:1.0.0
+
+    pull_policy: never
+
+    container_name: fraud-compose-mlflow
+
+    command:
+      - mlflow
+      - server
+      - --backend-store-uri
+      - sqlite:////mlflow/db/mlflow.db
+      - --artifacts-destination
+      - /mlflow/artifacts
+      - --serve-artifacts
+      - --host
+      - "0.0.0.0"
+      - --port
+      - "5000"
+      - --workers
+      - "1"
+      - --allowed-hosts
+      - "localhost:*,127.0.0.1:*,mlflow:*,fraud-compose-mlflow:*"
+
+    ports:
+      - "127.0.0.1:5001:5000"
+
+    volumes:
+      - mlflow_db:/mlflow/db
+      - mlflow_artifacts:/mlflow/artifacts
+
+    networks:
+      - fraud_network
+
+    security_opt:
+      - no-new-privileges:true
+
+    cap_drop:
+      - ALL
+
+    restart: unless-stopped
+
+    stop_grace_period: 60s
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+
+# ==========================================
+# EXISTING PERSISTENT VOLUMES
+# ==========================================
+
+volumes:
+
+  postgres_data:
+
+    external: true
+
+    name: fraud-postgres-data
+
+  mlflow_db:
+
+    external: true
+
+    name: fraud-mlflow-db
+
+  mlflow_artifacts:
+
+    external: true
+
+    name: fraud-mlflow-artifacts
+
+
+# ==========================================
+# EXISTING DOCKER NETWORK
+# ==========================================
+
+networks:
+
+  fraud_network:
+
+    external: true
+
+    name: fraud-persistent-network
+

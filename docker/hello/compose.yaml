@@ -1,0 +1,5 @@
+services:
+  hello:
+    build:
+      context: .
+    image: fraud-docker-hello:1.0

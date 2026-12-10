@@ -1,0 +1,9 @@
+{
+  "run_id": "5262712ae3484adda5f62b23785b130c",
+  "experiment_id": "3",
+  "tracking_uri": "http://127.0.0.1:5000",
+  "model_version": "1.0.0",
+  "model_sha256": "a300f237c3600f8eb1fb7ac82d3889ba7f0cad3368201b2f70479280b6c177df",
+  "metric_count": 15,
+  "parameter_count": 30
+}

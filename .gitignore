@@ -4,4 +4,37 @@ dataset/processed/
 __pycache__/
 fraud_env
 
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# MLflow and generated backups
+/tracking/
+/mlruns/
+/mlartifacts/
+/mlflow.db
+/mlflow.db-*
+*.bak
+
+# Local Docker credentials
+docker/local/
+
+backups/
+
+*.dump
+
+*.sql.gz
+
+tracking/
+
+mlruns/
+
+mlartifacts/
+
+*.db-wal
+
+*.db-shm
+
+.audit_env/
 git-diagnostics-*.zip
