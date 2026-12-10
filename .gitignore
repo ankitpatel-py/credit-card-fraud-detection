@@ -37,3 +37,4 @@ mlartifacts/
 *.db-shm
 
 .audit_env/
+git-diagnostics-*.zip
