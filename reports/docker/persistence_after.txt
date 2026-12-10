@@ -1,0 +1,80 @@
+transactions|85|87|15fb2833ada16410c7388168000726fc
+predictions|85|87|fbf57ade84994d61510f6105352eb235
+fraud_alerts|40|44|9f75c6cf9b24252165727ec7dfebeb3c
+COLUMN|fraud_alerts|1|id|bigint|NO|nextval('fraud_alerts_id_seq'::regclass)||64|0
+COLUMN|fraud_alerts|2|prediction_id|bigint|NO|||64|0
+COLUMN|fraud_alerts|3|status|character varying|NO|'OPEN'::character varying|20||
+COLUMN|fraud_alerts|4|created_at|timestamp with time zone|NO|now()|||
+COLUMN|fraud_alerts|5|reviewed_at|timestamp with time zone|YES||||
+COLUMN|predictions|1|id|bigint|NO|nextval('predictions_id_seq'::regclass)||64|0
+COLUMN|predictions|2|transaction_id|bigint|NO|||64|0
+COLUMN|predictions|3|fraud_probability|double precision|NO|||53|
+COLUMN|predictions|4|is_fraud|integer|NO|||32|0
+COLUMN|predictions|5|prediction|character varying|NO||20||
+COLUMN|predictions|6|threshold|double precision|NO|||53|
+COLUMN|predictions|7|model_name|character varying|NO||100||
+COLUMN|predictions|8|model_version|character varying|NO||20||
+COLUMN|predictions|9|created_at|timestamp with time zone|NO|now()|||
+COLUMN|transactions|1|id|bigint|NO|nextval('transactions_id_seq'::regclass)||64|0
+COLUMN|transactions|2|request_id|uuid|NO||||
+COLUMN|transactions|3|amount_usd|numeric|NO|||18|2
+COLUMN|transactions|4|merchant_category|character varying|NO||50||
+COLUMN|transactions|5|channel|character varying|NO||30||
+COLUMN|transactions|6|transaction_features|jsonb|NO||||
+COLUMN|transactions|7|created_at|timestamp with time zone|NO|now()|||
+CONSTRAINT|fraud_alerts|ck_fraud_alert_review|c|CHECK (((((status)::text = ANY (ARRAY[('CONFIRMED'::character varying)::text, ('DISMISSED'::character varying)::text])) AND (reviewed_at IS NOT NULL)) OR (((status)::text = ANY (ARRAY[('OPEN'::character varying)::text, ('UNDER_REVIEW'::character varying)::text])) AND (reviewed_at IS NULL))))|t
+CONSTRAINT|fraud_alerts|ck_fraud_alert_status|c|CHECK (((status)::text = ANY (ARRAY[('OPEN'::character varying)::text, ('UNDER_REVIEW'::character varying)::text, ('CONFIRMED'::character varying)::text, ('DISMISSED'::character varying)::text])))|t
+CONSTRAINT|fraud_alerts|fraud_alerts_created_at_not_null|n|NOT NULL created_at|t
+CONSTRAINT|fraud_alerts|fraud_alerts_id_not_null|n|NOT NULL id|t
+CONSTRAINT|fraud_alerts|fraud_alerts_pkey|p|PRIMARY KEY (id)|t
+CONSTRAINT|fraud_alerts|fraud_alerts_prediction_id_fkey|f|FOREIGN KEY (prediction_id) REFERENCES predictions(id)|t
+CONSTRAINT|fraud_alerts|fraud_alerts_prediction_id_key|u|UNIQUE (prediction_id)|t
+CONSTRAINT|fraud_alerts|fraud_alerts_prediction_id_not_null|n|NOT NULL prediction_id|t
+CONSTRAINT|fraud_alerts|fraud_alerts_status_not_null|n|NOT NULL status|t
+CONSTRAINT|predictions|ck_fraud_probability|c|CHECK (((fraud_probability >= (0)::double precision) AND (fraud_probability <= (1)::double precision)))|t
+CONSTRAINT|predictions|ck_prediction_binary|c|CHECK ((is_fraud = ANY (ARRAY[0, 1])))|t
+CONSTRAINT|predictions|ck_prediction_decision|c|CHECK ((((is_fraud = 1) AND (fraud_probability >= threshold)) OR ((is_fraud = 0) AND (fraud_probability < threshold))))|t
+CONSTRAINT|predictions|ck_prediction_label|c|CHECK ((((is_fraud = 0) AND ((prediction)::text = 'Legitimate'::text)) OR ((is_fraud = 1) AND ((prediction)::text = 'Fraud Alert'::text))))|t
+CONSTRAINT|predictions|ck_prediction_threshold|c|CHECK (((threshold >= (0)::double precision) AND (threshold <= (1)::double precision)))|t
+CONSTRAINT|predictions|predictions_created_at_not_null|n|NOT NULL created_at|t
+CONSTRAINT|predictions|predictions_fraud_probability_not_null|n|NOT NULL fraud_probability|t
+CONSTRAINT|predictions|predictions_id_not_null|n|NOT NULL id|t
+CONSTRAINT|predictions|predictions_is_fraud_not_null|n|NOT NULL is_fraud|t
+CONSTRAINT|predictions|predictions_model_name_not_null|n|NOT NULL model_name|t
+CONSTRAINT|predictions|predictions_model_version_not_null|n|NOT NULL model_version|t
+CONSTRAINT|predictions|predictions_pkey|p|PRIMARY KEY (id)|t
+CONSTRAINT|predictions|predictions_prediction_not_null|n|NOT NULL prediction|t
+CONSTRAINT|predictions|predictions_threshold_not_null|n|NOT NULL threshold|t
+CONSTRAINT|predictions|predictions_transaction_id_fkey|f|FOREIGN KEY (transaction_id) REFERENCES transactions(id)|t
+CONSTRAINT|predictions|predictions_transaction_id_not_null|n|NOT NULL transaction_id|t
+CONSTRAINT|transactions|ck_transaction_amount|c|CHECK ((amount_usd >= (0)::numeric))|t
+CONSTRAINT|transactions|transactions_amount_usd_not_null|n|NOT NULL amount_usd|t
+CONSTRAINT|transactions|transactions_channel_not_null|n|NOT NULL channel|t
+CONSTRAINT|transactions|transactions_created_at_not_null|n|NOT NULL created_at|t
+CONSTRAINT|transactions|transactions_id_not_null|n|NOT NULL id|t
+CONSTRAINT|transactions|transactions_merchant_category_not_null|n|NOT NULL merchant_category|t
+CONSTRAINT|transactions|transactions_pkey|p|PRIMARY KEY (id)|t
+CONSTRAINT|transactions|transactions_request_id_not_null|n|NOT NULL request_id|t
+CONSTRAINT|transactions|transactions_transaction_features_not_null|n|NOT NULL transaction_features|t
+INDEX|fraud_alerts|fraud_alerts_pkey|CREATE UNIQUE INDEX fraud_alerts_pkey ON public.fraud_alerts USING btree (id)
+INDEX|fraud_alerts|fraud_alerts_prediction_id_key|CREATE UNIQUE INDEX fraud_alerts_prediction_id_key ON public.fraud_alerts USING btree (prediction_id)
+INDEX|fraud_alerts|ix_fraud_alerts_status|CREATE INDEX ix_fraud_alerts_status ON public.fraud_alerts USING btree (status)
+INDEX|predictions|ix_predictions_created_at|CREATE INDEX ix_predictions_created_at ON public.predictions USING btree (created_at)
+INDEX|predictions|ix_predictions_fraud_created|CREATE INDEX ix_predictions_fraud_created ON public.predictions USING btree (is_fraud, created_at)
+INDEX|predictions|ix_predictions_transaction_id|CREATE INDEX ix_predictions_transaction_id ON public.predictions USING btree (transaction_id)
+INDEX|predictions|predictions_pkey|CREATE UNIQUE INDEX predictions_pkey ON public.predictions USING btree (id)
+INDEX|transactions|ix_transactions_created_at|CREATE INDEX ix_transactions_created_at ON public.transactions USING btree (created_at)
+INDEX|transactions|ix_transactions_request_id|CREATE INDEX ix_transactions_request_id ON public.transactions USING btree (request_id)
+INDEX|transactions|transactions_pkey|CREATE UNIQUE INDEX transactions_pkey ON public.transactions USING btree (id)
+SEQUENCE|fraud_alerts_id_seq|1|1|1|44
+SEQUENCE|predictions_id_seq|1|1|1|87
+SEQUENCE|transactions_id_seq|1|1|1|87
+SEQUENCE_STATE|transactions|87|t
+SEQUENCE_STATE|predictions|87|t
+SEQUENCE_STATE|fraud_alerts|44|t
+ALERT_STATUS|CONFIRMED|8
+ALERT_STATUS|DISMISSED|1
+ALERT_STATUS|OPEN|27
+ALERT_STATUS|UNDER_REVIEW|4
+ORPHAN_PREDICTIONS|0
+ORPHAN_ALERTS|0

@@ -1,0 +1,27 @@
+{
+  "/health": {
+    "status": "healthy",
+    "model_loaded": true,
+    "database_connected": true
+  },
+  "/model/info": {
+    "model": "LightGBM - Baseline",
+    "version": "1.0.0",
+    "threshold": 0.02152978606492568,
+    "calibration": "Uncalibrated",
+    "feature_count": 33
+  },
+  "/analytics/summary": {
+    "total_transactions": 85,
+    "total_predictions": 85,
+    "legitimate_predictions": 45,
+    "fraud_predictions": 40,
+    "fraud_alert_rate_percent": 47.0588,
+    "average_fraud_score": 0.30051819226419435,
+    "total_transaction_amount_usd": 98410.89,
+    "open_alerts": 27,
+    "under_review_alerts": 4,
+    "confirmed_alerts": 8,
+    "dismissed_alerts": 1
+  }
+}

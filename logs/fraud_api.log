@@ -1,0 +1,1138 @@
+2026-12-08 00:59:43,222 | INFO | Starting fraud detection API
+2026-12-08 00:59:43,574 | INFO | Model loaded: LightGBM - Baseline
+2026-12-08 00:59:43,574 | INFO | Model threshold: 0.02152978606492568
+2026-12-08 01:04:43,126 | INFO | Starting fraud detection API
+2026-12-08 01:04:43,509 | INFO | Model loaded: LightGBM - Baseline
+2026-12-08 01:04:43,509 | INFO | Model threshold: 0.02152978606492568
+2026-12-08 01:04:43,510 | INFO | Fraud detection API stopped
+2026-12-08 16:00:11,836 | INFO | Starting fraud detection API
+2026-12-08 16:00:12,373 | INFO | Model loaded: LightGBM - Baseline
+2026-12-08 16:00:12,373 | INFO | Model threshold: 0.02152978606492568
+2026-12-08 16:00:12,374 | INFO | Fraud detection API stopped
+2026-12-08 16:19:34,503 | INFO | Starting fraud detection API
+2026-12-08 16:19:35,024 | INFO | Model loaded: LightGBM - Baseline
+2026-12-08 16:19:35,025 | INFO | Model threshold: 0.02152978606492568
+2026-12-08 16:20:02,434 | INFO | request_id=0b18bb27-d712-44ce-873a-bfb26517d086 method=GET endpoint=/health status=200 latency_ms=4.77
+2026-12-08 16:21:06,724 | WARNING | request_id=a7446191-6acc-4e0d-a5e2-7d5931ccbaaa validation_errors=23
+2026-12-08 16:21:06,725 | WARNING | request_id=a7446191-6acc-4e0d-a5e2-7d5931ccbaaa method=POST endpoint=/predict status=422 latency_ms=2.18
+2026-12-08 16:21:24,628 | INFO | request_id=bdae5ac4-9738-4c03-8074-8b1d2cead624 method=GET endpoint=/health status=200 latency_ms=0.69
+2026-12-08 16:21:24,631 | INFO | request_id=b427cb39-1e46-440e-8969-6e969a568e94 method=GET endpoint=/model/info status=200 latency_ms=0.66
+2026-12-08 16:21:24,669 | INFO | request_id=423f8939-704f-4f4d-bd95-328c233a5e2a method=POST endpoint=/predict status=200 latency_ms=36.42
+2026-12-08 16:21:24,713 | INFO | request_id=5c1708da-21e3-4301-a6f2-9260fc6ad0a0 method=POST endpoint=/predict status=200 latency_ms=13.33
+2026-12-08 16:21:24,743 | INFO | request_id=4f70d907-fab0-49b2-b82e-8775063cb4ab method=POST endpoint=/predict/batch status=200 latency_ms=14.29
+2026-12-08 16:21:24,758 | WARNING | request_id=ba0dc0ea-eb03-48f4-9af0-6db73f8f3ed2 validation_errors=1
+2026-12-08 16:21:24,758 | WARNING | request_id=ba0dc0ea-eb03-48f4-9af0-6db73f8f3ed2 method=POST endpoint=/predict status=422 latency_ms=0.84
+2026-12-08 16:21:24,761 | WARNING | request_id=d424950a-c247-481a-8feb-22d65c4d2dfe validation_errors=1
+2026-12-08 16:21:24,761 | WARNING | request_id=d424950a-c247-481a-8feb-22d65c4d2dfe method=POST endpoint=/predict status=422 latency_ms=0.56
+2026-12-08 16:21:24,763 | WARNING | request_id=90230125-1ac7-482d-9c2a-c0d4387d8336 validation_errors=1
+2026-12-08 16:21:24,763 | WARNING | request_id=90230125-1ac7-482d-9c2a-c0d4387d8336 method=POST endpoint=/predict status=422 latency_ms=0.50
+2026-12-08 16:21:24,765 | WARNING | request_id=e20cd1c7-92e8-43a6-a791-fb4b6045e27b validation_errors=1
+2026-12-08 16:21:24,765 | WARNING | request_id=e20cd1c7-92e8-43a6-a791-fb4b6045e27b method=POST endpoint=/predict/batch status=422 latency_ms=0.49
+2026-12-08 16:21:24,767 | WARNING | request_id=c18cec25-21f2-495c-a624-99d01eed01ae validation_errors=1
+2026-12-08 16:21:24,767 | WARNING | request_id=c18cec25-21f2-495c-a624-99d01eed01ae method=POST endpoint=/predict status=422 latency_ms=0.50
+2026-12-08 16:21:32,796 | WARNING | request_id=14788289-593d-4cdf-8014-7f01780aa956 validation_errors=1
+2026-12-08 16:21:32,797 | WARNING | request_id=14788289-593d-4cdf-8014-7f01780aa956 method=POST endpoint=/predict status=422 latency_ms=0.85
+2026-12-08 16:21:32,799 | WARNING | request_id=b0d8c566-b4ee-439d-9437-3e6f68e2ffc3 validation_errors=1
+2026-12-08 16:21:32,799 | WARNING | request_id=b0d8c566-b4ee-439d-9437-3e6f68e2ffc3 method=POST endpoint=/predict status=422 latency_ms=0.60
+2026-12-08 16:21:32,801 | WARNING | request_id=a44dd73a-a44d-4615-9a35-9991fea14271 validation_errors=1
+2026-12-08 16:21:32,801 | WARNING | request_id=a44dd73a-a44d-4615-9a35-9991fea14271 method=POST endpoint=/predict status=422 latency_ms=0.55
+2026-12-08 16:21:32,803 | WARNING | request_id=208c8f10-67d6-414f-9b45-11a348182d80 validation_errors=1
+2026-12-08 16:21:32,803 | WARNING | request_id=208c8f10-67d6-414f-9b45-11a348182d80 method=POST endpoint=/predict status=422 latency_ms=0.54
+2026-12-08 16:21:32,805 | WARNING | request_id=fd3dd605-69d3-4a26-a4d6-b7e25b1ceab6 validation_errors=1
+2026-12-08 16:21:32,805 | WARNING | request_id=fd3dd605-69d3-4a26-a4d6-b7e25b1ceab6 method=POST endpoint=/predict status=422 latency_ms=0.52
+2026-12-08 16:21:32,807 | WARNING | request_id=0f5b573a-2ead-4ce4-83ad-fe11ffdcbb67 validation_errors=1
+2026-12-08 16:21:32,807 | WARNING | request_id=0f5b573a-2ead-4ce4-83ad-fe11ffdcbb67 method=POST endpoint=/predict status=422 latency_ms=0.53
+2026-12-08 16:21:32,809 | WARNING | request_id=77c082f8-8987-4118-8d23-862ca16c6268 validation_errors=1
+2026-12-08 16:21:32,810 | WARNING | request_id=77c082f8-8987-4118-8d23-862ca16c6268 method=POST endpoint=/predict status=422 latency_ms=0.53
+2026-12-08 16:21:32,811 | WARNING | request_id=5d543659-f324-4723-bffb-fe0ca4585044 validation_errors=1
+2026-12-08 16:21:32,812 | WARNING | request_id=5d543659-f324-4723-bffb-fe0ca4585044 method=POST endpoint=/predict status=422 latency_ms=0.52
+2026-12-08 16:21:32,813 | WARNING | request_id=d209cc3f-5cf5-4439-9c23-b5e7dbd9be53 validation_errors=1
+2026-12-08 16:21:32,814 | WARNING | request_id=d209cc3f-5cf5-4439-9c23-b5e7dbd9be53 method=POST endpoint=/predict status=422 latency_ms=0.53
+2026-12-08 16:21:32,816 | WARNING | request_id=ad5baee1-1ca0-4129-8721-194595dc118a validation_errors=1
+2026-12-08 16:21:32,816 | WARNING | request_id=ad5baee1-1ca0-4129-8721-194595dc118a method=POST endpoint=/predict status=422 latency_ms=0.54
+2026-12-08 16:21:32,818 | WARNING | request_id=000dc3b0-3e4a-4b9c-a2a9-2b5fc35538bf validation_errors=1
+2026-12-08 16:21:32,818 | WARNING | request_id=000dc3b0-3e4a-4b9c-a2a9-2b5fc35538bf method=POST endpoint=/predict status=422 latency_ms=0.52
+2026-12-08 16:21:32,820 | WARNING | request_id=92290101-12d0-46d3-b110-bdd194e2f316 validation_errors=1
+2026-12-08 16:21:32,820 | WARNING | request_id=92290101-12d0-46d3-b110-bdd194e2f316 method=POST endpoint=/predict status=422 latency_ms=0.52
+2026-12-08 16:21:32,822 | WARNING | request_id=3a77b28e-4b63-499e-b05b-8e131f503863 validation_errors=1
+2026-12-08 16:21:32,822 | WARNING | request_id=3a77b28e-4b63-499e-b05b-8e131f503863 method=POST endpoint=/predict status=422 latency_ms=0.52
+2026-12-08 16:21:32,836 | INFO | request_id=6fb49087-c027-4a76-a95c-e65f9826f92c method=POST endpoint=/predict status=200 latency_ms=12.74
+2026-12-08 16:21:51,106 | INFO | request_id=83cd9d2d-7a4c-4de3-be90-ae88586e377a method=GET endpoint=/health status=200 latency_ms=1.20
+2026-12-09 14:12:03,835 | INFO | Starting fraud detection API
+2026-12-09 14:12:04,174 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 14:12:04,174 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 14:12:34,214 | INFO | request_id=65c33406-b970-4fa1-b4ee-bbd8b4660dd9 method=GET endpoint=/health status=200 latency_ms=24.60
+2026-12-09 14:12:47,833 | INFO | request_id=f6d4308b-9d9d-422a-b546-366d93d632ff method=GET endpoint=/analytics/summary status=200 latency_ms=29.91
+2026-12-09 14:12:58,004 | INFO | request_id=1e979f03-15ee-4128-85b2-04dd48d3e783 method=GET endpoint=unknown status=200 latency_ms=0.62
+2026-12-09 14:12:58,725 | INFO | request_id=980f8245-49be-488c-905f-a700e2e36692 method=GET endpoint=unknown status=200 latency_ms=14.46
+2026-12-09 14:13:23,105 | INFO | request_id=905a3f85-bbc7-4d29-a078-6997b4768c59 method=GET endpoint=/analytics/summary status=200 latency_ms=4.06
+2026-12-09 14:13:23,137 | INFO | request_id=8f9b8663-029e-4741-9d17-29f864f26a11 transaction_id=3 prediction_id=3 alert_id=None
+2026-12-09 14:13:23,138 | INFO | request_id=8f9b8663-029e-4741-9d17-29f864f26a11 method=POST endpoint=/predict status=200 latency_ms=31.13
+2026-12-09 14:13:23,188 | INFO | request_id=af7a146e-23a5-42d7-8608-ea7fdab3a522 transaction_id=4 prediction_id=4 alert_id=5
+2026-12-09 14:13:23,189 | INFO | request_id=af7a146e-23a5-42d7-8608-ea7fdab3a522 method=POST endpoint=/predict status=200 latency_ms=18.77
+2026-12-09 14:13:23,214 | INFO | request_id=8d57fccb-4b4b-430d-9d44-779dfff0e791 batch_size=2 fraud_alerts=1
+2026-12-09 14:13:23,215 | INFO | request_id=8d57fccb-4b4b-430d-9d44-779dfff0e791 method=POST endpoint=/predict/batch status=200 latency_ms=18.84
+2026-12-09 14:13:23,227 | INFO | request_id=9dcbe256-ac75-4d9b-8a37-43747ef4e381 method=GET endpoint=/transactions status=200 latency_ms=5.26
+2026-12-09 14:13:23,232 | INFO | request_id=23b74442-d147-4861-b047-3f896efc97ba method=GET endpoint=/transactions/{transaction_id} status=200 latency_ms=3.33
+2026-12-09 14:13:23,235 | WARNING | request_id=ffae3b10-9f25-4e7e-82cf-d48eec9f6bda validation_errors=1
+2026-12-09 14:13:23,235 | WARNING | request_id=ffae3b10-9f25-4e7e-82cf-d48eec9f6bda method=GET endpoint=/predictions status=422 latency_ms=1.28
+2026-12-09 14:17:08,762 | INFO | Starting fraud detection API
+2026-12-09 14:17:09,100 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 14:17:09,100 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 14:17:09,100 | INFO | Fraud detection API stopped
+2026-12-09 14:17:21,128 | WARNING | request_id=3c07d551-d138-4a48-9b9a-bd12e10692ba validation_errors=1
+2026-12-09 14:17:21,128 | WARNING | request_id=3c07d551-d138-4a48-9b9a-bd12e10692ba method=GET endpoint=/predictions status=422 latency_ms=1.53
+2026-12-09 14:17:38,234 | WARNING | request_id=52788e98-3227-4379-ba98-b0f167c7fc51 validation_errors=1
+2026-12-09 14:17:38,235 | WARNING | request_id=52788e98-3227-4379-ba98-b0f167c7fc51 method=GET endpoint=/predictions status=422 latency_ms=1.44
+2026-12-09 14:17:49,012 | WARNING | request_id=75d778ad-b320-4292-b856-9534afba7965 validation_errors=1
+2026-12-09 14:17:49,013 | WARNING | request_id=75d778ad-b320-4292-b856-9534afba7965 method=GET endpoint=/predictions status=422 latency_ms=1.66
+2026-12-09 14:17:59,086 | INFO | request_id=f5f9db14-073b-4d1d-90ae-b5dab2911c0b method=GET endpoint=/predictions status=200 latency_ms=7.56
+2026-12-09 14:18:33,190 | INFO | request_id=79e58d7b-6786-4012-b84e-7982187b8de3 method=GET endpoint=/analytics/summary status=200 latency_ms=2.49
+2026-12-09 14:18:33,207 | INFO | request_id=d7cd963e-b6db-4d66-bc50-db3ed5f6c287 transaction_id=7 prediction_id=7 alert_id=None
+2026-12-09 14:18:33,208 | INFO | request_id=d7cd963e-b6db-4d66-bc50-db3ed5f6c287 method=POST endpoint=/predict status=200 latency_ms=16.50
+2026-12-09 14:18:33,248 | INFO | request_id=4b132ec0-719d-4380-b4d2-f57b6fedc061 transaction_id=8 prediction_id=8 alert_id=7
+2026-12-09 14:18:33,249 | INFO | request_id=4b132ec0-719d-4380-b4d2-f57b6fedc061 method=POST endpoint=/predict status=200 latency_ms=15.02
+2026-12-09 14:18:33,269 | INFO | request_id=8fbc6294-5be0-4ad0-86e1-aa14c823cde5 batch_size=2 fraud_alerts=1
+2026-12-09 14:18:33,269 | INFO | request_id=8fbc6294-5be0-4ad0-86e1-aa14c823cde5 method=POST endpoint=/predict/batch status=200 latency_ms=16.19
+2026-12-09 14:18:33,277 | INFO | request_id=3b6f39d2-9c2e-453b-bedb-75946702fc6b method=GET endpoint=/transactions status=200 latency_ms=2.72
+2026-12-09 14:18:33,280 | INFO | request_id=2ada8161-920e-420c-be58-6a898fda1576 method=GET endpoint=/transactions/{transaction_id} status=200 latency_ms=2.11
+2026-12-09 14:18:33,282 | WARNING | request_id=c88506b8-baf1-4d3b-886e-2995d641bff3 validation_errors=1
+2026-12-09 14:18:33,283 | WARNING | request_id=c88506b8-baf1-4d3b-886e-2995d641bff3 method=GET endpoint=/predictions status=422 latency_ms=0.75
+2026-12-09 14:19:25,818 | INFO | Starting fraud detection API
+2026-12-09 14:19:26,156 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 14:19:26,157 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 14:19:26,157 | INFO | Fraud detection API stopped
+2026-12-09 14:19:58,402 | INFO | Starting fraud detection API
+2026-12-09 14:19:58,738 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 14:19:58,738 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 14:19:58,739 | INFO | Fraud detection API stopped
+2026-12-09 14:22:18,869 | INFO | Starting fraud detection API
+2026-12-09 14:22:19,209 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 14:22:19,209 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 14:22:19,209 | INFO | Fraud detection API stopped
+2026-12-09 14:23:46,652 | INFO | Starting fraud detection API
+2026-12-09 14:23:46,991 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 14:23:46,991 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 14:24:33,003 | INFO | request_id=a5688777-7d40-4017-b5c8-2056e4fe4828 method=GET endpoint=/health status=200 latency_ms=26.89
+2026-12-09 14:24:38,730 | INFO | request_id=01da78bf-2540-4da2-89dd-e6ba59daa08d method=GET endpoint=/predictions status=200 latency_ms=29.85
+2026-12-09 14:24:48,314 | INFO | request_id=f18fd3bb-ec9f-4da7-884a-8c18c16be78a method=GET endpoint=/analytics/summary status=200 latency_ms=5.15
+2026-12-09 14:24:48,341 | INFO | request_id=0526e0b1-48e1-443c-be2e-0340647f3e13 transaction_id=11 prediction_id=11 alert_id=None
+2026-12-09 14:24:48,342 | INFO | request_id=0526e0b1-48e1-443c-be2e-0340647f3e13 method=POST endpoint=/predict status=200 latency_ms=25.84
+2026-12-09 14:24:48,383 | INFO | request_id=d22a1550-8aa3-4a1c-b96c-5e0a9c9587a0 transaction_id=12 prediction_id=12 alert_id=9
+2026-12-09 14:24:48,384 | INFO | request_id=d22a1550-8aa3-4a1c-b96c-5e0a9c9587a0 method=POST endpoint=/predict status=200 latency_ms=17.61
+2026-12-09 14:24:48,404 | INFO | request_id=188aa686-7514-4a88-8b15-e26474f9cab3 batch_size=2 fraud_alerts=1
+2026-12-09 14:24:48,404 | INFO | request_id=188aa686-7514-4a88-8b15-e26474f9cab3 method=POST endpoint=/predict/batch status=200 latency_ms=16.65
+2026-12-09 14:24:48,412 | INFO | request_id=49a2ae36-f7d2-4ce9-bc51-f8a7bc3bc148 method=GET endpoint=/transactions status=200 latency_ms=3.50
+2026-12-09 14:24:48,416 | INFO | request_id=2731dbe2-0672-43fa-b02e-0e4ef1f78b50 method=GET endpoint=/transactions/{transaction_id} status=200 latency_ms=2.84
+2026-12-09 14:24:48,420 | INFO | request_id=0ecca963-8355-4709-9299-decaef5f0a42 method=GET endpoint=/predictions status=200 latency_ms=2.42
+2026-12-09 14:24:48,425 | INFO | request_id=e125898a-6410-404e-a070-aa395acfe7b5 method=GET endpoint=/alerts status=200 latency_ms=3.24
+2026-12-09 14:24:48,429 | WARNING | request_id=f444490c-4338-4a2f-b57e-b6876c87da71 method=PATCH endpoint=/alerts/{alert_id} status=409 latency_ms=2.98
+2026-12-09 14:24:48,434 | INFO | request_id=56eee550-828d-4d0f-a686-c937885c0ee3 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=3.34
+2026-12-09 14:24:48,439 | INFO | request_id=1883d8c3-4a9a-4749-b9bd-65996ed4a892 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=3.22
+2026-12-09 14:24:48,442 | INFO | request_id=f9204f8e-0004-40c0-8be4-0ae4747bc5d3 method=GET endpoint=/analytics/summary status=200 latency_ms=2.01
+2026-12-09 14:27:58,585 | INFO | request_id=36335eca-96cf-4350-864f-34da864b8e83 method=GET endpoint=/health status=200 latency_ms=1.60
+2026-12-09 14:27:58,587 | INFO | request_id=03f78992-2536-4972-908b-8c7f5935f4ad method=GET endpoint=/model/info status=200 latency_ms=0.68
+2026-12-09 14:27:58,594 | INFO | request_id=88bc0c8f-8f09-48b0-8692-1551dedac8ba method=GET endpoint=/analytics/summary status=200 latency_ms=4.29
+2026-12-09 14:27:58,598 | INFO | request_id=21509a75-de7e-4338-975f-2830ec752466 method=GET endpoint=/transactions status=200 latency_ms=2.24
+2026-12-09 14:27:58,602 | INFO | request_id=0621ac8b-9a53-4346-a9bb-92a9ef7c504a method=GET endpoint=/alerts status=200 latency_ms=2.52
+2026-12-09 14:29:31,254 | INFO | request_id=0c80ac24-fe08-4a40-bc6e-64a3d5eca277 method=GET endpoint=/health status=200 latency_ms=3.07
+2026-12-09 14:29:45,683 | INFO | Starting fraud detection API
+2026-12-09 14:29:46,024 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 14:29:46,024 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 14:29:46,025 | INFO | Fraud detection API stopped
+2026-12-09 14:30:47,848 | INFO | Starting fraud detection API
+2026-12-09 14:30:48,189 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 14:30:48,189 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 14:30:48,190 | INFO | Fraud detection API stopped
+2026-12-09 14:32:14,169 | INFO | Starting fraud detection API
+2026-12-09 14:32:14,510 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 14:32:14,510 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 14:32:14,510 | INFO | Fraud detection API stopped
+2026-12-09 14:36:53,766 | INFO | Fraud detection API stopped
+2026-12-09 14:38:07,931 | INFO | Starting fraud detection API
+2026-12-09 14:38:08,279 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 14:38:08,279 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 14:38:42,861 | INFO | request_id=a1013f38-69de-4f67-b6c5-55e815d0ff2c method=GET endpoint=/health status=200 latency_ms=13.05
+2026-12-09 14:38:52,670 | INFO | request_id=1dd2ab91-87e1-4a4a-b386-3a8aebbf4e37 method=GET endpoint=/health status=200 latency_ms=1.16
+2026-12-09 14:38:52,687 | INFO | request_id=e35f5895-2408-4c4b-aae2-548e7b5c8abd method=GET endpoint=/analytics/summary status=200 latency_ms=15.01
+2026-12-09 14:38:52,697 | INFO | request_id=fb1f679a-c721-4cbc-b13a-0b0547951531 method=GET endpoint=/predictions status=200 latency_ms=8.25
+2026-12-09 14:38:52,701 | INFO | request_id=c7ad21be-2ec2-4bdc-aa9e-51d8e8c06c6e method=GET endpoint=/transactions status=200 latency_ms=2.64
+2026-12-09 14:38:52,703 | INFO | request_id=d9f61aa6-82f6-4f1d-9b75-0f0c68ac69b7 method=GET endpoint=/model/info status=200 latency_ms=0.40
+2026-12-09 14:40:15,950 | INFO | request_id=3cc419f6-a835-4a9a-9a9c-28bc9e9aa6d1 method=GET endpoint=/health status=200 latency_ms=1.67
+2026-12-09 14:40:36,425 | INFO | request_id=9b82cd08-827d-47c7-b245-c38532cfad96 method=GET endpoint=/health status=200 latency_ms=1.38
+2026-12-09 14:40:36,431 | INFO | request_id=919603e5-43c8-4287-adfa-2954cff5b6eb method=GET endpoint=/analytics/summary status=200 latency_ms=2.80
+2026-12-09 14:40:36,434 | INFO | request_id=9f1c35d0-c2bc-49b0-9275-6a5db20b66cf method=GET endpoint=/predictions status=200 latency_ms=1.76
+2026-12-09 14:40:36,438 | INFO | request_id=04d7b878-937e-4d1a-bf07-6c5a4ba1dd34 method=GET endpoint=/transactions status=200 latency_ms=1.98
+2026-12-09 14:40:36,440 | INFO | request_id=5f1185ba-626c-4d92-9c13-e875b2651e4e method=GET endpoint=/model/info status=200 latency_ms=0.38
+2026-12-09 14:40:39,416 | INFO | request_id=77729bc4-cc12-41c5-b890-8e5ff4c557d4 method=GET endpoint=unknown status=200 latency_ms=0.26
+2026-12-09 14:40:39,550 | INFO | request_id=5e61157d-3d49-46e8-9b11-4e43590fb9a6 method=GET endpoint=unknown status=200 latency_ms=14.78
+2026-12-09 14:40:43,041 | INFO | request_id=855240f7-9a00-4132-8353-a0ea345a479a method=GET endpoint=/health status=200 latency_ms=1.44
+2026-12-09 14:40:43,054 | WARNING | request_id=0a59f0f5-c4f3-4bc7-98d5-885c7e28b0f5 method=GET endpoint=unknown status=404 latency_ms=0.33
+2026-12-09 14:40:46,180 | INFO | request_id=e828cc1c-2350-49e7-a6ea-9a6e455e5032 method=GET endpoint=/analytics/summary status=200 latency_ms=3.57
+2026-12-09 14:40:55,556 | INFO | request_id=4eb75aad-e7f4-4c26-92ef-6cd4dc093a1d method=GET endpoint=/health status=200 latency_ms=1.01
+2026-12-09 14:40:55,562 | INFO | request_id=c983188d-30bb-48fa-bdef-0d7a4bf50131 method=GET endpoint=/analytics/summary status=200 latency_ms=3.34
+2026-12-09 14:40:55,566 | INFO | request_id=9ad86189-7946-4028-b529-398f72c52efe method=GET endpoint=/predictions status=200 latency_ms=2.08
+2026-12-09 14:40:55,569 | INFO | request_id=880cd366-35b5-4a68-bd8c-4842831cc1d3 method=GET endpoint=/transactions status=200 latency_ms=1.49
+2026-12-09 14:40:55,570 | INFO | request_id=d946a37f-291e-4c08-8dbf-5b2fbacd7cdd method=GET endpoint=/model/info status=200 latency_ms=0.27
+2026-12-09 14:41:05,424 | INFO | request_id=7863c600-eb1d-4105-ac2e-431c3f53bf01 method=GET endpoint=/health status=200 latency_ms=3.20
+2026-12-09 14:41:07,191 | INFO | request_id=829711d4-41b3-4841-92be-e833317c20ca method=GET endpoint=/health status=200 latency_ms=3.41
+2026-12-09 14:41:08,042 | INFO | request_id=f73b2d5e-ad1c-46ec-85d5-de03d2f9accc method=GET endpoint=/health status=200 latency_ms=3.60
+2026-12-09 14:41:08,841 | INFO | request_id=f78dee33-ce6e-43e8-bfbc-8f55830f7345 method=GET endpoint=/health status=200 latency_ms=2.73
+2026-12-09 14:41:08,846 | INFO | request_id=e72bf634-bc83-44e8-be72-05c127ba3a68 method=GET endpoint=/model/info status=200 latency_ms=0.55
+2026-12-09 14:41:20,315 | INFO | request_id=1156e17a-4bcd-45af-b9dc-9efe9b62bb71 method=GET endpoint=/health status=200 latency_ms=3.59
+2026-12-09 14:41:20,324 | INFO | request_id=e81e5ce2-04eb-49c0-be15-f84dd276e528 method=GET endpoint=/analytics/summary status=200 latency_ms=4.63
+2026-12-09 14:41:20,328 | INFO | request_id=b1898d1d-b4c0-49d8-b2f1-eebbfa624119 method=GET endpoint=/predictions status=200 latency_ms=3.03
+2026-12-09 14:41:20,333 | INFO | request_id=12503569-fc7e-451d-bb9b-3394df382a0f method=GET endpoint=/transactions status=200 latency_ms=3.22
+2026-12-09 14:41:20,335 | INFO | request_id=b0bc8daa-a4a1-4273-8903-53cf41e8920c method=GET endpoint=/model/info status=200 latency_ms=0.28
+2026-12-09 14:41:23,438 | INFO | request_id=a530163d-72fd-49a5-826a-f83b65df95c9 method=GET endpoint=/ status=200 latency_ms=0.93
+2026-12-09 14:46:59,304 | INFO | request_id=caf2493b-53ff-44ce-9a0e-a64b13997b28 method=GET endpoint=/health status=200 latency_ms=1.82
+2026-12-09 14:47:35,603 | INFO | request_id=d1e219e3-42bf-4533-8401-4bf94dbfccec method=GET endpoint=/analytics/summary status=200 latency_ms=3.03
+2026-12-09 14:48:04,708 | INFO | request_id=538edc6c-8955-4772-b3d8-86c0f98b42c3 method=GET endpoint=/health status=200 latency_ms=1.47
+2026-12-09 14:48:04,716 | INFO | request_id=f407377e-e1bc-4366-b826-e5384f26b31e method=GET endpoint=/analytics/summary status=200 latency_ms=3.87
+2026-12-09 14:48:04,720 | INFO | request_id=7ac647c6-9e6e-4a44-b219-be7040f6fa67 method=GET endpoint=/predictions status=200 latency_ms=2.16
+2026-12-09 14:48:04,724 | INFO | request_id=0cb50252-dec8-4f41-bb0d-d97cbe2c98f2 method=GET endpoint=/transactions status=200 latency_ms=2.18
+2026-12-09 14:48:04,726 | INFO | request_id=0a59b02a-c82d-4172-acaa-36d3336be875 method=GET endpoint=/model/info status=200 latency_ms=0.43
+2026-12-09 14:48:13,642 | INFO | request_id=2d3a48b6-ea28-431f-b6a6-fadc05a469d8 method=GET endpoint=/health status=200 latency_ms=2.87
+2026-12-09 14:48:13,705 | INFO | request_id=879b8413-e13d-4e0b-8876-efadea660be4 method=GET endpoint=/health status=200 latency_ms=1.54
+2026-12-09 14:48:13,712 | INFO | request_id=18926926-20b9-4b83-8d4f-5fa613f01e9d method=GET endpoint=/analytics/summary status=200 latency_ms=3.97
+2026-12-09 14:48:13,715 | INFO | request_id=82dc3683-4448-4722-9e9e-1905fe561954 method=GET endpoint=/predictions status=200 latency_ms=2.09
+2026-12-09 14:48:13,719 | INFO | request_id=58a693da-9d9b-402f-b420-7a7e15d270d4 method=GET endpoint=/transactions status=200 latency_ms=2.06
+2026-12-09 14:48:13,721 | INFO | request_id=e3129195-942b-48ce-beca-dad77a4d90af method=GET endpoint=/model/info status=200 latency_ms=0.50
+2026-12-09 14:48:14,037 | INFO | request_id=ba390128-c516-45e5-8a2d-984e0baa29b9 method=GET endpoint=/health status=200 latency_ms=3.87
+2026-12-09 14:48:14,095 | INFO | request_id=bb28b2b1-c2ff-4d50-b2fd-3d9d8bcb270b method=GET endpoint=/health status=200 latency_ms=1.60
+2026-12-09 14:48:14,102 | INFO | request_id=735416b4-c842-4587-942b-c16ea970f680 method=GET endpoint=/analytics/summary status=200 latency_ms=3.89
+2026-12-09 14:48:14,105 | INFO | request_id=a44e95d7-efff-4821-8895-df904436e3dd method=GET endpoint=/predictions status=200 latency_ms=1.89
+2026-12-09 14:48:14,108 | INFO | request_id=ca92a3cd-5cbe-4487-b637-caffd9e4a1f5 method=GET endpoint=/transactions status=200 latency_ms=2.03
+2026-12-09 14:48:14,110 | INFO | request_id=f649c453-52b0-4847-8b76-6e6751ec01b6 method=GET endpoint=/model/info status=200 latency_ms=0.33
+2026-12-09 14:48:14,222 | INFO | request_id=052939c9-c73c-4d7c-a3a5-203c82d0344b method=GET endpoint=/health status=200 latency_ms=1.10
+2026-12-09 14:48:14,274 | INFO | request_id=290f793c-f2df-48d3-9454-bc174d3d0f15 method=GET endpoint=/health status=200 latency_ms=1.32
+2026-12-09 14:48:14,281 | INFO | request_id=eeeecffe-a6ed-4849-aa5f-48e33b1332c7 method=GET endpoint=/analytics/summary status=200 latency_ms=4.18
+2026-12-09 14:48:14,285 | INFO | request_id=e63d7af5-bdc0-4b58-864f-7d9a6b422725 method=GET endpoint=/predictions status=200 latency_ms=2.35
+2026-12-09 14:48:14,290 | INFO | request_id=4fc8b80c-cff5-4560-8473-ff70788edb9c method=GET endpoint=/transactions status=200 latency_ms=2.70
+2026-12-09 14:48:14,291 | INFO | request_id=f0422ad9-aa29-4d73-838e-31ab887e51b7 method=GET endpoint=/model/info status=200 latency_ms=0.36
+2026-12-09 14:48:14,449 | INFO | request_id=72bdc25a-bf52-43c3-9073-f6e595c9a1c2 method=GET endpoint=/health status=200 latency_ms=3.61
+2026-12-09 14:48:14,517 | INFO | request_id=4061b454-d9d4-4ba1-84b0-7b76e55de690 method=GET endpoint=/health status=200 latency_ms=1.54
+2026-12-09 14:48:14,522 | INFO | request_id=7ac6e145-7291-4e5e-93d2-9a20e72d8596 method=GET endpoint=/analytics/summary status=200 latency_ms=2.69
+2026-12-09 14:48:14,525 | INFO | request_id=f60cbcd9-d4aa-4d20-bbfb-1013877d37d9 method=GET endpoint=/predictions status=200 latency_ms=1.48
+2026-12-09 14:48:14,528 | INFO | request_id=87e206b4-96a0-4fe5-9397-acaca3670ef6 method=GET endpoint=/transactions status=200 latency_ms=1.14
+2026-12-09 14:48:14,530 | INFO | request_id=388059f1-3537-40f5-966a-49d0598b5a2c method=GET endpoint=/model/info status=200 latency_ms=0.40
+2026-12-09 14:48:14,701 | INFO | request_id=e132ce26-e56d-4480-ad68-0045fe70e612 method=GET endpoint=/health status=200 latency_ms=2.35
+2026-12-09 14:48:14,759 | INFO | request_id=e90c18b5-6284-4417-a8c5-e5294e2d466e method=GET endpoint=/health status=200 latency_ms=1.56
+2026-12-09 14:48:14,765 | INFO | request_id=60383044-e5b2-4692-ac3b-08afdde3d8bd method=GET endpoint=/analytics/summary status=200 latency_ms=2.85
+2026-12-09 14:48:14,768 | INFO | request_id=e0b7ae1b-47af-42ca-91d5-1a36ae11a922 method=GET endpoint=/predictions status=200 latency_ms=1.79
+2026-12-09 14:48:14,772 | INFO | request_id=cd1f4e7b-3db3-4e6d-b14f-3b16285e9a5c method=GET endpoint=/transactions status=200 latency_ms=2.38
+2026-12-09 14:48:14,774 | INFO | request_id=dc92560a-5079-4a92-a6f7-bd87f92073c0 method=GET endpoint=/model/info status=200 latency_ms=0.32
+2026-12-09 14:48:27,938 | INFO | request_id=5bef29ac-60f1-42e0-ad25-0838a7737e50 method=GET endpoint=/health status=200 latency_ms=3.41
+2026-12-09 14:49:45,851 | INFO | request_id=9fae5865-5a2b-4ec3-a6ad-2f7622ae80bc method=GET endpoint=/health status=200 latency_ms=3.49
+2026-12-09 14:49:45,899 | INFO | request_id=4dd92b58-067b-4472-b0e2-a2025b104987 transaction_id=15 prediction_id=15 alert_id=11
+2026-12-09 14:49:45,899 | INFO | request_id=4dd92b58-067b-4472-b0e2-a2025b104987 method=POST endpoint=/predict status=200 latency_ms=36.55
+2026-12-09 14:49:48,305 | INFO | request_id=35ac43d7-8013-4e6d-97f7-386dcdc9d283 method=GET endpoint=/health status=200 latency_ms=2.95
+2026-12-09 14:49:48,355 | INFO | request_id=49019bb1-6116-4494-8b7b-78d1e92978f1 transaction_id=16 prediction_id=16 alert_id=12
+2026-12-09 14:49:48,356 | INFO | request_id=49019bb1-6116-4494-8b7b-78d1e92978f1 method=POST endpoint=/predict status=200 latency_ms=33.06
+2026-12-09 14:49:59,711 | INFO | request_id=ad6bf952-3d58-4607-88ca-83848868561e method=GET endpoint=/health status=200 latency_ms=3.01
+2026-12-09 14:50:12,007 | INFO | request_id=f04744e8-8ecc-4c73-9fb2-636760c4845f method=GET endpoint=/health status=200 latency_ms=3.31
+2026-12-09 14:53:06,410 | INFO | request_id=e25263b5-8c09-403c-a684-cdb32e154041 method=GET endpoint=/health status=200 latency_ms=1.10
+2026-12-09 14:53:07,126 | INFO | request_id=65894d7f-3e0e-44f9-8dd1-87fd2aadb8bd method=GET endpoint=/health status=200 latency_ms=1.64
+2026-12-09 14:53:07,936 | INFO | request_id=41bbfaad-ce0b-4dfa-978a-35ec4aaea6b2 method=GET endpoint=/health status=200 latency_ms=1.64
+2026-12-09 14:53:08,537 | INFO | request_id=0276aee9-365f-490b-927d-acd34de8f675 method=GET endpoint=/health status=200 latency_ms=3.40
+2026-12-09 14:53:08,541 | INFO | request_id=a57f8319-5a16-4d7b-a112-ed994a682bd5 method=GET endpoint=/model/info status=200 latency_ms=0.60
+2026-12-09 14:53:10,947 | INFO | request_id=bb1cc714-63da-4548-a709-c062ffcd0466 method=GET endpoint=/health status=200 latency_ms=1.90
+2026-12-09 14:53:10,961 | INFO | request_id=c66b6c89-ad89-4f8b-b688-1cf39e9f95e0 method=GET endpoint=/analytics/summary status=200 latency_ms=5.42
+2026-12-09 14:53:10,966 | INFO | request_id=cb4c7a04-c458-4925-86af-d5deec497e96 method=GET endpoint=/predictions status=200 latency_ms=2.66
+2026-12-09 14:53:10,970 | INFO | request_id=d6e178a3-6368-4ae7-b8ad-1f6014c921c2 method=GET endpoint=/transactions status=200 latency_ms=2.19
+2026-12-09 14:53:10,972 | INFO | request_id=3882584c-ea95-47d2-8eda-6f158a807320 method=GET endpoint=/model/info status=200 latency_ms=0.46
+2026-12-09 14:53:26,681 | INFO | request_id=c995b134-676f-45d2-ab32-1837ae111b2f method=GET endpoint=/health status=200 latency_ms=3.10
+2026-12-09 14:53:27,437 | INFO | request_id=fba42cbe-5a32-4be9-ac50-db4e7897897a method=GET endpoint=/health status=200 latency_ms=2.87
+2026-12-09 14:53:28,375 | INFO | request_id=c7adacbb-f4b2-4e55-a63a-88ee22735b3c method=GET endpoint=/health status=200 latency_ms=3.51
+2026-12-09 14:53:33,671 | INFO | request_id=168d4b0f-1657-492d-9e42-a47e66296481 method=GET endpoint=/health status=200 latency_ms=3.95
+2026-12-09 14:53:33,694 | INFO | request_id=5c39bfe1-3bf9-4673-8055-dd1709e3fa85 transaction_id=17 prediction_id=17 alert_id=None
+2026-12-09 14:53:33,695 | INFO | request_id=5c39bfe1-3bf9-4673-8055-dd1709e3fa85 method=POST endpoint=/predict status=200 latency_ms=17.48
+2026-12-09 14:53:44,658 | INFO | request_id=80a828e3-20ae-4992-81f7-5334b5b6142e method=GET endpoint=/health status=200 latency_ms=3.96
+2026-12-09 14:53:44,698 | INFO | request_id=e0e16c94-ea0a-465e-8af3-c0e93ec5ba3d transaction_id=18 prediction_id=18 alert_id=None
+2026-12-09 14:53:44,699 | INFO | request_id=e0e16c94-ea0a-465e-8af3-c0e93ec5ba3d method=POST endpoint=/predict status=200 latency_ms=29.76
+2026-12-09 14:53:49,537 | INFO | request_id=07438c54-8e7c-4c66-8f3c-adf2ef30dec1 method=GET endpoint=/health status=200 latency_ms=4.10
+2026-12-09 14:53:49,563 | INFO | request_id=71d6dcea-8e09-46c7-81a7-7a1d876a8575 transaction_id=19 prediction_id=19 alert_id=None
+2026-12-09 14:53:49,563 | INFO | request_id=71d6dcea-8e09-46c7-81a7-7a1d876a8575 method=POST endpoint=/predict status=200 latency_ms=16.30
+2026-12-09 14:53:55,202 | INFO | request_id=9ba54b7a-9be2-4a08-bbc6-1de4aa57caf2 method=GET endpoint=/health status=200 latency_ms=3.53
+2026-12-09 14:53:55,238 | INFO | request_id=491c85ce-bc7a-44cf-81f0-b593d66758ca transaction_id=20 prediction_id=20 alert_id=13
+2026-12-09 14:53:55,239 | INFO | request_id=491c85ce-bc7a-44cf-81f0-b593d66758ca method=POST endpoint=/predict status=200 latency_ms=29.61
+2026-12-09 14:54:02,253 | INFO | request_id=11b069d7-70b6-424b-b723-46745873f8cc method=GET endpoint=/health status=200 latency_ms=2.15
+2026-12-09 14:54:02,296 | INFO | request_id=20824c4d-1918-44f8-b317-4077a7fcb754 transaction_id=21 prediction_id=21 alert_id=None
+2026-12-09 14:54:02,297 | INFO | request_id=20824c4d-1918-44f8-b317-4077a7fcb754 method=POST endpoint=/predict status=200 latency_ms=28.04
+2026-12-09 14:54:09,133 | INFO | request_id=764d605a-cd31-4ddb-a8fb-b2aafa4c7846 method=GET endpoint=/health status=200 latency_ms=4.19
+2026-12-09 14:54:09,182 | INFO | request_id=b18a067b-1d10-49c8-be9d-ecbbfb46c0ff transaction_id=22 prediction_id=22 alert_id=14
+2026-12-09 14:54:09,183 | INFO | request_id=b18a067b-1d10-49c8-be9d-ecbbfb46c0ff method=POST endpoint=/predict status=200 latency_ms=39.91
+2026-12-09 14:55:57,311 | INFO | request_id=5d2f0e38-7363-4439-933a-e74a7001e844 method=GET endpoint=/health status=200 latency_ms=3.73
+2026-12-09 14:56:10,815 | INFO | request_id=d772cb00-3ec1-41fb-a60a-3c2f543f75a9 method=GET endpoint=/analytics/summary status=200 latency_ms=4.25
+2026-12-09 14:56:49,851 | INFO | request_id=f75bc306-fa63-46cf-915c-ef4277a0ff47 method=GET endpoint=/health status=200 latency_ms=1.44
+2026-12-09 14:56:49,855 | INFO | request_id=cd753db2-1a48-453f-9224-7b041fd10405 method=GET endpoint=/analytics/summary status=200 latency_ms=2.14
+2026-12-09 14:56:49,859 | INFO | request_id=59a4ddf9-9fde-4c5c-bb17-d0041bbb53e6 method=GET endpoint=/predictions status=200 latency_ms=2.67
+2026-12-09 14:56:49,864 | INFO | request_id=fe331cad-544c-4a03-be1e-8cbf43237ebb method=GET endpoint=/transactions status=200 latency_ms=2.41
+2026-12-09 14:56:49,866 | INFO | request_id=0aaec92b-c9c6-4e94-b086-12c3ee87f6da method=GET endpoint=/model/info status=200 latency_ms=0.39
+2026-12-09 14:56:53,253 | INFO | request_id=2a954221-f1e1-4bbf-ae4f-77ab275f0ea5 method=GET endpoint=/health status=200 latency_ms=2.36
+2026-12-09 14:56:53,804 | INFO | request_id=96666359-a3d0-4d68-8a17-ea4397e9885e method=GET endpoint=/health status=200 latency_ms=3.22
+2026-12-09 14:57:36,412 | INFO | request_id=114519a7-e9b5-44af-827d-65ac375dd814 method=GET endpoint=/health status=200 latency_ms=3.29
+2026-12-09 14:58:02,271 | INFO | request_id=14e60429-c061-4808-a4d0-dd7cc4221e9c method=GET endpoint=/health status=200 latency_ms=1.27
+2026-12-09 14:58:06,478 | INFO | request_id=148da2f3-4297-42d2-91c8-af1d059c7e07 method=GET endpoint=/health status=200 latency_ms=3.56
+2026-12-09 15:01:29,498 | INFO | request_id=b99dc1fb-151e-4470-a646-443bf1bcd235 method=GET endpoint=/health status=200 latency_ms=1.43
+2026-12-09 15:01:37,432 | INFO | request_id=bd5a95d0-60e8-446d-8c2e-dcba3e44465f method=GET endpoint=/health status=200 latency_ms=3.54
+2026-12-09 15:01:37,526 | INFO | request_id=05338f06-7a15-4eb5-9c52-9022a7c32fe8 batch_size=50 fraud_alerts=25
+2026-12-09 15:01:37,527 | INFO | request_id=05338f06-7a15-4eb5-9c52-9022a7c32fe8 method=POST endpoint=/predict/batch status=200 latency_ms=69.77
+2026-12-09 15:01:46,906 | INFO | request_id=96c9e543-d4a0-4c79-88f0-b1bfb9531de9 method=GET endpoint=/health status=200 latency_ms=1.52
+2026-12-09 15:03:48,079 | INFO | request_id=714a8b4b-7bbf-45c3-87af-f0d0a4216ad1 method=GET endpoint=/analytics/summary status=200 latency_ms=6.95
+2026-12-09 15:04:37,938 | INFO | request_id=e396755f-bfbf-4cfd-90d9-1f31980bb9bf method=GET endpoint=/health status=200 latency_ms=3.10
+2026-12-09 15:05:03,034 | INFO | request_id=4e37b55c-8bfa-41d3-bf52-12c668041e36 method=GET endpoint=/health status=200 latency_ms=3.30
+2026-12-09 15:05:13,177 | INFO | request_id=81550966-6aca-4b29-8d80-f150a53c50b3 method=GET endpoint=/transactions status=200 latency_ms=2.64
+2026-12-09 15:05:26,490 | INFO | request_id=bc636154-ec6d-45c3-ba41-4722d27f0299 method=GET endpoint=/predictions status=200 latency_ms=5.24
+2026-12-09 15:07:24,536 | INFO | request_id=b7b9b6df-2324-4a9b-83e6-64ec2159b80b method=GET endpoint=/health status=200 latency_ms=1.53
+2026-12-09 15:07:35,907 | INFO | request_id=6edaa209-9ee4-41ca-aa51-b7e97c73c2bf method=GET endpoint=/analytics/summary status=200 latency_ms=4.27
+2026-12-09 15:07:47,215 | INFO | request_id=a1da486f-a658-4a40-bc2e-adf377375037 method=GET endpoint=/health status=200 latency_ms=1.39
+2026-12-09 15:07:47,222 | INFO | request_id=bfaaf129-13f5-42d7-8898-1200fef9f5af method=GET endpoint=/analytics/summary status=200 latency_ms=3.36
+2026-12-09 15:07:47,226 | INFO | request_id=c904d05d-bfc9-4575-8539-ad5f854ac968 method=GET endpoint=/predictions status=200 latency_ms=2.33
+2026-12-09 15:07:47,229 | INFO | request_id=0593545a-2fbb-4443-a876-14859a2b8eba method=GET endpoint=/transactions status=200 latency_ms=1.99
+2026-12-09 15:07:47,231 | INFO | request_id=a35b51ac-8d35-48c2-b4b3-40e68d274856 method=GET endpoint=/model/info status=200 latency_ms=0.24
+2026-12-09 15:08:28,145 | INFO | request_id=4ec7b7f2-8bf0-4735-b6fe-d93fccb1b528 method=GET endpoint=/health status=200 latency_ms=3.46
+2026-12-09 15:08:28,154 | INFO | request_id=dfa11c90-19b2-44b6-bbe1-b02952037aa6 method=GET endpoint=/analytics/summary status=200 latency_ms=6.24
+2026-12-09 15:08:28,167 | INFO | request_id=46a5a0d6-335a-40f5-bab9-8b75f6490aeb method=GET endpoint=/transactions status=200 latency_ms=5.06
+2026-12-09 15:08:50,175 | INFO | request_id=73eb35be-4a53-4ec3-8838-5f4b8e793b6f method=GET endpoint=/health status=200 latency_ms=3.51
+2026-12-09 15:08:50,183 | INFO | request_id=4e23380d-9b71-4d63-a8aa-e9a0f89a0cc6 method=GET endpoint=/analytics/summary status=200 latency_ms=4.28
+2026-12-09 15:08:50,190 | INFO | request_id=3b33c308-3c57-4b73-89aa-576d0a68cf66 method=GET endpoint=/predictions status=200 latency_ms=2.78
+2026-12-09 15:08:52,951 | INFO | request_id=a9eeeaf0-bbc7-4ac8-a903-abf223aac996 method=GET endpoint=/health status=200 latency_ms=1.40
+2026-12-09 15:08:52,956 | INFO | request_id=61754141-da47-4fed-873b-be774188d50c method=GET endpoint=/analytics/summary status=200 latency_ms=3.32
+2026-12-09 15:08:52,962 | INFO | request_id=1415b932-3dae-4a35-8b99-bb5f560c0c14 method=GET endpoint=/transactions status=200 latency_ms=2.45
+2026-12-09 15:08:58,239 | INFO | request_id=3a580886-42e8-494e-a73a-8fed963897ed method=GET endpoint=/health status=200 latency_ms=2.57
+2026-12-09 15:08:58,246 | INFO | request_id=ba291606-b4f8-4ab2-ab57-9b0ee08c2e0e method=GET endpoint=/analytics/summary status=200 latency_ms=3.25
+2026-12-09 15:08:58,250 | INFO | request_id=e17f8512-72ba-415d-9c91-896ada612916 method=GET endpoint=/transactions status=200 latency_ms=1.84
+2026-12-09 15:09:00,008 | INFO | request_id=db5709cb-979f-447c-91f2-1decd2ce6d20 method=GET endpoint=/health status=200 latency_ms=2.29
+2026-12-09 15:09:00,013 | INFO | request_id=9d878abf-5b8b-4d65-b151-27742a65427f method=GET endpoint=/analytics/summary status=200 latency_ms=2.38
+2026-12-09 15:09:00,018 | INFO | request_id=76c51cd4-c623-4149-9716-ab1ff96c7aa5 method=GET endpoint=/transactions status=200 latency_ms=2.16
+2026-12-09 15:09:03,091 | INFO | request_id=ee479e2f-12f2-42bc-b073-7eda6ea529da method=GET endpoint=/health status=200 latency_ms=1.37
+2026-12-09 15:09:03,097 | INFO | request_id=01948aa3-0c9a-461d-8d15-46d61ec8b934 method=GET endpoint=/analytics/summary status=200 latency_ms=2.92
+2026-12-09 15:09:03,102 | INFO | request_id=a60cde02-261c-4c4a-985d-b656ac998881 method=GET endpoint=/transactions status=200 latency_ms=2.00
+2026-12-09 15:09:07,440 | INFO | request_id=1464a2f8-5239-46e5-a66f-29aa6ac95c61 method=GET endpoint=/health status=200 latency_ms=2.74
+2026-12-09 15:09:07,449 | INFO | request_id=e8bd3c59-0df0-4d06-a8dc-480b19dffba6 method=GET endpoint=/analytics/summary status=200 latency_ms=4.97
+2026-12-09 15:09:09,090 | INFO | request_id=ce4d726c-16ba-41f7-8d48-854592c05f62 method=GET endpoint=/health status=200 latency_ms=3.54
+2026-12-09 15:09:09,098 | INFO | request_id=7f691351-42bd-4713-9969-c97c607202fc method=GET endpoint=/analytics/summary status=200 latency_ms=4.13
+2026-12-09 15:09:09,103 | INFO | request_id=f870a627-8b54-4553-9ba8-9a3aa2a3c189 method=GET endpoint=/transactions status=200 latency_ms=1.87
+2026-12-09 15:09:10,189 | INFO | request_id=760595ef-70e0-4286-9e19-f03056275b7c method=GET endpoint=/health status=200 latency_ms=3.50
+2026-12-09 15:09:10,251 | INFO | request_id=fa5515d7-cd31-40bb-af3b-9c59c91cbdb5 method=GET endpoint=/health status=200 latency_ms=1.70
+2026-12-09 15:09:10,256 | INFO | request_id=d86649a9-26d8-4793-b53c-f01878e76b63 method=GET endpoint=/analytics/summary status=200 latency_ms=3.55
+2026-12-09 15:09:10,263 | INFO | request_id=9ee89b9d-4f49-4cca-96db-a102a910a60c method=GET endpoint=/transactions status=200 latency_ms=2.92
+2026-12-09 15:09:12,818 | INFO | request_id=845690fc-9bfa-4f87-800d-adfbb499b771 method=GET endpoint=/health status=200 latency_ms=3.69
+2026-12-09 15:09:44,222 | INFO | request_id=52593957-aa77-4802-8e99-73c4985d8685 method=GET endpoint=/health status=200 latency_ms=2.43
+2026-12-09 15:12:25,174 | INFO | Fraud detection API stopped
+2026-12-09 15:12:33,429 | INFO | Starting fraud detection API
+2026-12-09 15:12:33,777 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 15:12:33,777 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 15:12:43,038 | INFO | request_id=08570e70-1618-4799-bcba-1ef3cc45b509 method=GET endpoint=/alerts/queue status=200 latency_ms=29.86
+2026-12-09 15:13:25,884 | INFO | request_id=460b9743-a38c-4f73-a652-e3eddb3c6ee7 method=GET endpoint=/alerts/queue status=200 latency_ms=3.31
+2026-12-09 15:14:24,507 | INFO | request_id=ee941049-b185-4321-9cf0-b3af8c249872 method=GET endpoint=/analytics/summary status=200 latency_ms=6.78
+2026-12-09 15:14:24,513 | INFO | request_id=f53d4332-3fed-4a97-bc0b-4db1642c3fc9 method=GET endpoint=/alerts/queue status=200 latency_ms=4.48
+2026-12-09 15:14:24,518 | INFO | request_id=e6d02ebb-a56e-4a7a-ac43-b0b7f45f3f8f method=GET endpoint=/alerts/queue status=200 latency_ms=3.23
+2026-12-09 15:14:24,522 | INFO | request_id=94462d10-6dfc-4e67-81d0-5d42037daedb method=GET endpoint=/alerts/queue status=200 latency_ms=2.71
+2026-12-09 15:14:24,526 | INFO | request_id=25e719e2-9924-425c-b1d5-c5588f7a7337 method=GET endpoint=/alerts/queue status=200 latency_ms=2.33
+2026-12-09 15:14:24,530 | INFO | request_id=6617872b-1d05-46c1-b901-4f09933d98e3 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=2.61
+2026-12-09 15:14:24,533 | WARNING | request_id=acfb4330-d56e-44f6-9380-1b8ced793038 method=GET endpoint=/alerts/{alert_id}/details status=404 latency_ms=1.91
+2026-12-09 15:14:24,543 | INFO | request_id=d4b9163e-e741-4691-a2f8-440c2a8c6519 method=GET endpoint=/analytics/summary status=200 latency_ms=2.43
+2026-12-09 15:14:55,524 | INFO | request_id=62548758-64ff-4251-bb1b-d5d89ffa8e55 method=GET endpoint=/health status=200 latency_ms=1.36
+2026-12-09 15:14:55,530 | INFO | request_id=4b66670e-cb78-4eba-b253-1f96a7641f91 method=GET endpoint=/analytics/summary status=200 latency_ms=3.28
+2026-12-09 15:14:55,534 | INFO | request_id=c28f90ab-740d-4bce-b2fd-352505e1d388 method=GET endpoint=/predictions status=200 latency_ms=2.88
+2026-12-09 15:14:55,540 | INFO | request_id=2acb579a-723d-48d6-9ec6-091767f97f06 method=GET endpoint=/transactions status=200 latency_ms=4.17
+2026-12-09 15:14:55,543 | INFO | request_id=2f85e113-d7ab-4270-b658-5adaf8e1b508 method=GET endpoint=/model/info status=200 latency_ms=0.73
+2026-12-09 15:15:02,470 | INFO | request_id=fa7ac7cb-d9da-4d19-bdc0-f5fcb939fcc6 method=GET endpoint=/health status=200 latency_ms=2.62
+2026-12-09 15:15:02,479 | INFO | request_id=c01f7992-5a8b-482e-925d-09e9325fb682 method=GET endpoint=/analytics/summary status=200 latency_ms=3.38
+2026-12-09 15:15:02,486 | INFO | request_id=f9bfa24d-535a-43d0-af40-78b6f7187349 method=GET endpoint=/transactions status=200 latency_ms=2.18
+2026-12-09 15:15:03,403 | INFO | request_id=3a88124e-a698-4275-896c-5dca8acbca6b method=GET endpoint=/health status=200 latency_ms=3.07
+2026-12-09 15:15:03,413 | INFO | request_id=42dd4a5f-581c-4a0f-ae75-8d94b15808a9 method=GET endpoint=/analytics/summary status=200 latency_ms=5.04
+2026-12-09 15:15:03,450 | INFO | request_id=3d31511b-b800-4de4-8b7e-8a64e6cdae00 method=GET endpoint=/alerts/queue status=200 latency_ms=3.19
+2026-12-09 15:15:03,461 | INFO | request_id=bee8562c-0bba-42cd-bbd9-bebbf03d6c12 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=2.02
+2026-12-09 15:15:44,707 | INFO | request_id=223f80dd-d26c-4d74-944d-beaffd77fdf9 method=GET endpoint=/health status=200 latency_ms=3.90
+2026-12-09 15:15:44,771 | INFO | request_id=598df1bc-fd0c-4eaf-87d5-dfa6d637a352 method=GET endpoint=/health status=200 latency_ms=1.36
+2026-12-09 15:15:44,777 | INFO | request_id=ec75a0ec-c7e0-41d2-866b-8cc5183d51d7 method=GET endpoint=/analytics/summary status=200 latency_ms=3.61
+2026-12-09 15:15:44,817 | INFO | request_id=b56e6bec-97da-4ef9-aa4a-999086598f31 method=GET endpoint=/alerts/queue status=200 latency_ms=3.78
+2026-12-09 15:15:44,830 | INFO | request_id=6de7903c-82ff-409e-8c92-546f10367c5f method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=2.44
+2026-12-09 15:15:50,673 | INFO | request_id=2a5148f9-9d06-453a-8d7d-9d2376e4550c method=GET endpoint=/health status=200 latency_ms=1.53
+2026-12-09 15:15:50,678 | INFO | request_id=8b2f413a-767e-4a68-b22d-a554637fa620 method=GET endpoint=/analytics/summary status=200 latency_ms=2.29
+2026-12-09 15:15:50,716 | INFO | request_id=309826a3-6196-46ad-9277-644099fbe5cf method=GET endpoint=/alerts/queue status=200 latency_ms=2.06
+2026-12-09 15:15:55,028 | INFO | request_id=fea454bd-e749-4435-80a1-7df230a87694 method=GET endpoint=/health status=200 latency_ms=1.40
+2026-12-09 15:15:55,034 | INFO | request_id=86f9aa24-d905-4be6-a4b8-394fa43d35a2 method=GET endpoint=/analytics/summary status=200 latency_ms=4.07
+2026-12-09 15:15:55,073 | INFO | request_id=b5290f25-2531-428b-ac7e-466a62654380 method=GET endpoint=/alerts/queue status=200 latency_ms=2.76
+2026-12-09 15:15:59,104 | INFO | request_id=8df80bca-1c2a-4a98-883e-bca011bff762 method=GET endpoint=/health status=200 latency_ms=2.98
+2026-12-09 15:15:59,115 | INFO | request_id=d273a8e3-d1fb-4a16-8fb6-b45a4b5e54de method=GET endpoint=/analytics/summary status=200 latency_ms=7.36
+2026-12-09 15:15:59,172 | INFO | request_id=5cf527b3-dc7b-423f-8def-9e2811628378 method=GET endpoint=/alerts/queue status=200 latency_ms=3.88
+2026-12-09 15:15:59,182 | INFO | request_id=fbafa745-457c-4c80-b689-74421cddae42 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=2.59
+2026-12-09 15:16:10,582 | INFO | request_id=e472e198-944c-4253-a1df-774dfa1a7ef8 method=GET endpoint=/health status=200 latency_ms=3.94
+2026-12-09 15:16:10,594 | INFO | request_id=f4493691-2d00-41ca-a4c5-82804a04e83c method=GET endpoint=/analytics/summary status=200 latency_ms=4.42
+2026-12-09 15:16:10,636 | INFO | request_id=38af30c4-defd-46e5-89f5-2ef2d7486557 method=GET endpoint=/alerts/queue status=200 latency_ms=3.63
+2026-12-09 15:16:10,645 | INFO | request_id=7dc913fd-e5f7-4474-8092-f7d7c2702172 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=1.99
+2026-12-09 15:16:10,655 | INFO | request_id=1f94076e-4168-4986-a5d8-77c663ead9a0 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=5.60
+2026-12-09 15:16:10,703 | INFO | request_id=bebdc7bf-0060-4b27-b41d-1f1c5d7f3ecb method=GET endpoint=/health status=200 latency_ms=1.53
+2026-12-09 15:16:10,710 | INFO | request_id=7a8cd363-a0f3-4ed5-a265-6324521ffa1b method=GET endpoint=/analytics/summary status=200 latency_ms=4.10
+2026-12-09 15:16:10,750 | INFO | request_id=ce3eafa3-5433-4273-b2aa-4e5f627f76fd method=GET endpoint=/alerts/queue status=200 latency_ms=3.81
+2026-12-09 15:16:10,762 | INFO | request_id=69c826e9-3b47-44bf-9cf0-846e87eea59d method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=2.17
+2026-12-09 15:16:14,577 | INFO | request_id=6dd98201-bf66-43bd-a7ea-55aec050f05c method=GET endpoint=/health status=200 latency_ms=3.97
+2026-12-09 15:16:14,587 | INFO | request_id=44f45048-ddc0-4b0f-b027-62ae57e6aa52 method=GET endpoint=/analytics/summary status=200 latency_ms=4.38
+2026-12-09 15:16:14,626 | INFO | request_id=6799333a-8400-4bab-af6c-3a21075194ac method=GET endpoint=/alerts/queue status=200 latency_ms=2.54
+2026-12-09 15:16:14,634 | INFO | request_id=5ddcd299-d76c-4592-9fee-37dbc675113a method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=2.08
+2026-12-09 15:16:27,562 | INFO | request_id=2787f0f7-0742-4c76-b5b7-48a9619e0726 method=GET endpoint=/health status=200 latency_ms=3.36
+2026-12-09 15:16:27,573 | INFO | request_id=a43c6811-4e48-424f-90a7-dfe7af6eabcd method=GET endpoint=/analytics/summary status=200 latency_ms=5.64
+2026-12-09 15:16:27,614 | INFO | request_id=90bce8ae-0acb-4da4-8dca-de93b6a246d6 method=GET endpoint=/alerts/queue status=200 latency_ms=2.77
+2026-12-09 15:16:27,625 | INFO | request_id=191a5b90-76c7-4f2f-88e6-9c61c49e4389 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=2.87
+2026-12-09 15:16:29,519 | INFO | request_id=f44fb466-098b-46f9-b114-01f8e3f899c2 method=GET endpoint=/health status=200 latency_ms=3.89
+2026-12-09 15:16:29,528 | INFO | request_id=dc4446ee-3baf-4e8e-97f9-390830e9abb1 method=GET endpoint=/analytics/summary status=200 latency_ms=4.13
+2026-12-09 15:16:29,565 | INFO | request_id=77ce61f8-7c02-4655-ae4b-a5bf55ab183e method=GET endpoint=/alerts/queue status=200 latency_ms=3.09
+2026-12-09 15:16:29,575 | INFO | request_id=f257ab26-ac30-4e47-8cee-b27ee97843b3 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=2.90
+2026-12-09 15:16:38,006 | INFO | request_id=4e81cfec-7547-4b44-a6c0-ac1386a0c70a method=GET endpoint=/health status=200 latency_ms=3.59
+2026-12-09 15:16:38,017 | INFO | request_id=abefe3b7-4c91-43a9-97ef-2da61e8ad026 method=GET endpoint=/analytics/summary status=200 latency_ms=4.73
+2026-12-09 15:16:38,054 | INFO | request_id=5d6e4e9c-e38e-476f-9529-dc0523aac3de method=GET endpoint=/alerts/queue status=200 latency_ms=3.24
+2026-12-09 15:16:38,063 | INFO | request_id=f736067e-94de-4d48-aaec-0963e1bcc475 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=2.00
+2026-12-09 15:18:19,057 | INFO | request_id=9b735f5e-6808-4c0c-ba21-cf8255c90d3f method=GET endpoint=/health status=200 latency_ms=1.34
+2026-12-09 15:18:19,061 | INFO | request_id=428bd6d8-1ca2-48ae-86a6-d8554c0b83d6 method=GET endpoint=/analytics/summary status=200 latency_ms=2.32
+2026-12-09 15:18:19,102 | INFO | request_id=13822aa2-0a9b-40ea-8cf9-aa4c7c6485e4 method=GET endpoint=/alerts/queue status=200 latency_ms=5.29
+2026-12-09 15:18:19,114 | INFO | request_id=8a8631f0-357e-407e-b1e4-f75d6fe6d477 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=3.02
+2026-12-09 15:18:28,070 | INFO | request_id=7f7cd0e2-5b51-4713-98ea-0eae71476511 method=GET endpoint=/health status=200 latency_ms=1.62
+2026-12-09 15:18:28,077 | INFO | request_id=238b9f22-ae5a-40a6-ba7c-8f8e934d7dc2 method=GET endpoint=/analytics/summary status=200 latency_ms=3.84
+2026-12-09 15:18:28,113 | INFO | request_id=31cf7e83-1687-4e13-b140-5628c910c2b2 method=GET endpoint=/alerts/queue status=200 latency_ms=3.00
+2026-12-09 15:18:28,121 | INFO | request_id=0012b4be-d2a7-44fb-a306-cf773cfde633 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=1.81
+2026-12-09 15:18:31,095 | INFO | request_id=cd94bb43-8a22-4392-b1d6-c9bb648f0a0e method=GET endpoint=/health status=200 latency_ms=3.02
+2026-12-09 15:18:31,106 | INFO | request_id=c051c6f5-a79a-4923-8594-7754700658b4 method=GET endpoint=/analytics/summary status=200 latency_ms=4.10
+2026-12-09 15:18:31,144 | INFO | request_id=91e352ab-6452-40c5-a780-88699ed45d48 method=GET endpoint=/alerts/queue status=200 latency_ms=3.00
+2026-12-09 15:18:34,119 | INFO | request_id=4d40dffc-e840-4b7c-810f-eaef8e84a88a method=GET endpoint=/health status=200 latency_ms=3.48
+2026-12-09 15:18:34,125 | INFO | request_id=cb3bd171-d3a4-457e-a4c1-9a92ec1367c2 method=GET endpoint=/analytics/summary status=200 latency_ms=2.82
+2026-12-09 15:18:34,162 | INFO | request_id=771f6d09-b61e-4882-9365-0bbd1d6f6d52 method=GET endpoint=/alerts/queue status=200 latency_ms=2.98
+2026-12-09 15:18:34,173 | WARNING | request_id=40a8ee70-1054-4bb6-9d6d-5ffb321eb220 method=GET endpoint=/alerts/{alert_id}/details status=404 latency_ms=2.80
+2026-12-09 15:18:38,524 | INFO | request_id=9678db5d-7ae6-4dce-913f-35ffdb08ccae method=GET endpoint=/health status=200 latency_ms=2.68
+2026-12-09 15:18:38,535 | INFO | request_id=e9869854-0d44-483d-84e2-5d4fd69c9d93 method=GET endpoint=/analytics/summary status=200 latency_ms=4.99
+2026-12-09 15:18:38,576 | INFO | request_id=216c6dbd-dda5-4a37-9d71-85739cf4b3b7 method=GET endpoint=/alerts/queue status=200 latency_ms=4.02
+2026-12-09 15:18:38,587 | INFO | request_id=2b54c209-61d7-4623-967b-9d8d9beeb5a4 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=2.76
+2026-12-09 15:18:46,880 | INFO | request_id=1f2b14ee-bc81-47d7-9795-f709649dffa3 method=GET endpoint=/health status=200 latency_ms=3.23
+2026-12-09 15:18:46,891 | INFO | request_id=bd5b1f73-2ec1-4478-be15-987c90b5d63e method=GET endpoint=/analytics/summary status=200 latency_ms=3.56
+2026-12-09 15:18:46,930 | INFO | request_id=ec0b0fc6-afb4-4a98-a757-19b9ecabc81d method=GET endpoint=/alerts/queue status=200 latency_ms=3.17
+2026-12-09 15:18:46,940 | INFO | request_id=bdfa5b8f-2641-4735-952b-20beb0b2903e method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=2.36
+2026-12-09 15:18:57,477 | INFO | request_id=303bcd56-8718-43b1-9d6a-74abe7b336ea method=GET endpoint=/health status=200 latency_ms=3.03
+2026-12-09 15:18:57,488 | INFO | request_id=006bb4b0-0299-4fb7-af33-77dd09ec251e method=GET endpoint=/analytics/summary status=200 latency_ms=5.22
+2026-12-09 15:18:57,532 | INFO | request_id=a9aac481-78bd-4cd5-8062-f9e6575be8cb method=GET endpoint=/alerts/queue status=200 latency_ms=3.11
+2026-12-09 15:18:57,541 | INFO | request_id=4901aa27-3240-4451-b109-c6248be0d96a method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=2.13
+2026-12-09 15:18:57,563 | INFO | request_id=d7140896-6eb1-4102-bdc9-27c17160f1c5 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=16.73
+2026-12-09 15:18:57,609 | INFO | request_id=fae45955-30bf-4da1-8c06-b03af48f7858 method=GET endpoint=/health status=200 latency_ms=1.01
+2026-12-09 15:18:57,614 | INFO | request_id=d7a8c2b3-9f19-4b14-8870-43a97e2b8a9d method=GET endpoint=/analytics/summary status=200 latency_ms=2.59
+2026-12-09 15:18:57,650 | INFO | request_id=25cc0a24-893b-4d48-8c2f-59e6cacb9472 method=GET endpoint=/alerts/queue status=200 latency_ms=2.76
+2026-12-09 15:18:57,659 | INFO | request_id=4e68fef0-d34c-44a1-88b7-799771cb62a8 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=2.06
+2026-12-09 15:19:02,938 | INFO | request_id=1e7e5ab7-c3c5-4e99-8295-1e35dc542024 method=GET endpoint=/health status=200 latency_ms=3.89
+2026-12-09 15:19:02,947 | INFO | request_id=95a7d07a-222c-466b-835f-7e77066be419 method=GET endpoint=/analytics/summary status=200 latency_ms=5.22
+2026-12-09 15:19:02,990 | INFO | request_id=4333aff7-eafd-420d-b722-febb433a41e9 method=GET endpoint=/alerts/queue status=200 latency_ms=3.53
+2026-12-09 15:19:03,000 | INFO | request_id=1dcc30f0-4016-4b9b-9680-8954e9e27f87 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=2.51
+2026-12-09 15:19:03,009 | INFO | request_id=5fee9aaf-9aca-4cdd-99c8-38b623e827f3 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=4.26
+2026-12-09 15:19:03,060 | INFO | request_id=2baa8632-53b8-4341-9566-f8772981cbbc method=GET endpoint=/health status=200 latency_ms=1.07
+2026-12-09 15:19:03,065 | INFO | request_id=602381cc-be8e-45f1-89ac-e78343f99304 method=GET endpoint=/analytics/summary status=200 latency_ms=2.41
+2026-12-09 15:19:03,101 | INFO | request_id=46884bdd-6357-430e-a405-906f27b311a7 method=GET endpoint=/alerts/queue status=200 latency_ms=2.87
+2026-12-09 15:19:03,110 | INFO | request_id=8be643a6-3b39-434b-b2cb-3492fc5371f1 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=2.17
+2026-12-09 15:33:53,111 | INFO | request_id=fb784e80-fd27-4e01-b588-34aa6a2b70e9 method=GET endpoint=/health status=200 latency_ms=4.29
+2026-12-09 15:33:53,128 | INFO | request_id=51dd0947-a9e3-47d5-be33-2a423545b4d0 method=GET endpoint=/analytics/summary status=200 latency_ms=10.66
+2026-12-09 15:33:53,145 | INFO | request_id=36902bf9-1435-46d9-8d5b-5970aee82adf method=GET endpoint=/transactions status=200 latency_ms=7.85
+2026-12-09 15:34:09,026 | INFO | request_id=2d4d05b4-1bf3-4736-865c-6358855e687e method=GET endpoint=/health status=200 latency_ms=4.23
+2026-12-09 15:34:09,042 | INFO | request_id=a60eed38-8c03-41c8-9faf-5d66cf66ae45 method=GET endpoint=/analytics/summary status=200 latency_ms=10.05
+2026-12-09 15:34:09,159 | INFO | request_id=b1010091-a1e3-4cb1-83fe-45aa7067c0b3 method=GET endpoint=/alerts/queue status=200 latency_ms=7.27
+2026-12-09 15:34:09,177 | INFO | request_id=b5824e5f-c16f-4405-80a4-d429a9402d48 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.12
+2026-12-09 15:34:10,072 | INFO | request_id=edd83bb8-1925-4f87-b0c2-56696cda65d1 method=GET endpoint=/health status=200 latency_ms=4.25
+2026-12-09 15:34:10,081 | INFO | request_id=bc0576a5-1ff1-4415-8867-f3d6d628a51f method=GET endpoint=/model/info status=200 latency_ms=1.40
+2026-12-09 15:34:18,679 | INFO | request_id=4313f0e8-a46e-4831-b7ca-802fbfbaa808 method=GET endpoint=/health status=200 latency_ms=3.85
+2026-12-09 15:34:18,702 | INFO | request_id=3880f794-17e7-4638-befa-3ba331bb3603 method=GET endpoint=/analytics/summary status=200 latency_ms=12.52
+2026-12-09 15:34:18,832 | INFO | request_id=0bf454af-dd5e-46b4-8c69-20d50efb1212 method=GET endpoint=/alerts/queue status=200 latency_ms=6.84
+2026-12-09 15:34:18,848 | INFO | request_id=9f845e9d-2e8d-4f09-8edd-f0bdf22a0c29 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=3.87
+2026-12-09 15:35:55,968 | INFO | Fraud detection API stopped
+2026-12-09 15:36:01,441 | INFO | Starting fraud detection API
+2026-12-09 15:36:01,963 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 15:36:01,963 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 15:36:19,174 | INFO | request_id=ac319966-9b3d-434f-8480-669b6c0209e8 method=GET endpoint=/health status=200 latency_ms=43.46
+2026-12-09 15:36:25,140 | INFO | request_id=1b2597b6-3f5e-44ee-9e4b-1ca128716155 method=GET endpoint=unknown status=200 latency_ms=58.01
+2026-12-09 15:36:50,791 | INFO | request_id=8de578b0-9baa-4f76-b129-f0d7f928cbbb method=GET endpoint=unknown status=200 latency_ms=1.05
+2026-12-09 15:42:26,551 | INFO | Fraud detection API stopped
+2026-12-09 15:42:31,002 | INFO | Starting fraud detection API
+2026-12-09 15:42:31,523 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 15:42:31,523 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 15:42:43,836 | INFO | request_id=b6cd4ced-cf14-4d04-898b-bfb3e0ce8d30 method=GET endpoint=/health status=200 latency_ms=34.56
+2026-12-09 15:43:13,387 | INFO | request_id=56b07c51-18e5-48fe-b3d7-558f7297cc53 method=GET endpoint=unknown status=200 latency_ms=58.28
+2026-12-09 15:43:16,437 | INFO | request_id=ac86669c-1427-4231-8935-7d15d35aec5c method=GET endpoint=unknown status=200 latency_ms=1.09
+2026-12-09 15:45:57,083 | INFO | Fraud detection API stopped
+2026-12-09 15:46:01,035 | INFO | Starting fraud detection API
+2026-12-09 15:46:01,556 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 15:46:01,556 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 15:46:07,235 | INFO | request_id=0a0c63a9-9202-4ba1-b100-ee73bb5c5987 method=GET endpoint=/health status=200 latency_ms=21.48
+2026-12-09 15:46:13,878 | INFO | request_id=ed3340e4-836f-44a3-b130-842353e6f700 method=GET endpoint=unknown status=200 latency_ms=61.52
+2026-12-09 15:47:16,434 | INFO | request_id=c717ea42-fa16-4c5b-8f36-5e57818bd936 method=GET endpoint=/analytics/summary status=200 latency_ms=21.78
+2026-12-09 15:47:16,535 | INFO | request_id=4baf05cf-389a-41c1-9737-1ec8b5f75abe method=POST endpoint=/explain status=200 latency_ms=86.42
+2026-12-09 15:47:16,548 | INFO | request_id=29ec9697-8acd-4f88-9bcd-46796f32dd96 method=GET endpoint=/alerts/queue status=200 latency_ms=10.10
+2026-12-09 15:47:16,602 | INFO | request_id=9ac03532-7c08-4f7f-ad1d-63930bbf3843 method=GET endpoint=/explain/alert/{alert_id} status=200 latency_ms=51.64
+2026-12-09 15:47:16,609 | WARNING | request_id=ce2c046e-3dda-4c28-8095-a0d12a393eb5 method=GET endpoint=/explain/alert/{alert_id} status=404 latency_ms=3.88
+2026-12-09 15:47:16,613 | WARNING | request_id=356fce71-3b0b-4769-8efe-c0e03808c15e validation_errors=23
+2026-12-09 15:47:16,614 | WARNING | request_id=356fce71-3b0b-4769-8efe-c0e03808c15e method=POST endpoint=/explain status=422 latency_ms=1.13
+2026-12-09 15:47:16,623 | INFO | request_id=b8bdd398-1aa7-4506-b58c-c44210db8cee method=GET endpoint=/analytics/summary status=200 latency_ms=6.69
+2026-12-09 15:48:48,255 | INFO | request_id=3a1ec0f7-dd2b-43d1-a8d5-616232ae198d method=GET endpoint=/health status=200 latency_ms=2.01
+2026-12-09 15:49:02,371 | INFO | request_id=c9d2f9f5-d4ad-4ead-b7d7-15b148a44410 method=GET endpoint=/health status=200 latency_ms=1.79
+2026-12-09 15:49:42,901 | INFO | request_id=cf2892bf-6f94-45b6-b6e8-ae7c4399b703 method=GET endpoint=/health status=200 latency_ms=2.17
+2026-12-09 15:49:42,912 | INFO | request_id=7a2cc90f-663a-4b99-a4fb-baaea4591a91 method=GET endpoint=/analytics/summary status=200 latency_ms=6.23
+2026-12-09 15:49:42,921 | INFO | request_id=425fba12-8097-4800-a058-1d9699c25021 method=GET endpoint=/predictions status=200 latency_ms=6.08
+2026-12-09 15:49:42,930 | INFO | request_id=a405759b-82b5-4612-b4a3-37a43e75a72c method=GET endpoint=/transactions status=200 latency_ms=6.22
+2026-12-09 15:49:42,933 | INFO | request_id=85ea63e7-1303-4bf4-96a9-da1ac2f59069 method=GET endpoint=/model/info status=200 latency_ms=1.18
+2026-12-09 15:49:45,233 | INFO | request_id=c8b5cde8-2d8d-4c9f-b8f9-62905bb419f6 method=GET endpoint=/health status=200 latency_ms=4.17
+2026-12-09 15:50:01,499 | INFO | request_id=d34a33c3-85a5-48d6-a09d-6af7e1a163ae method=GET endpoint=/health status=200 latency_ms=3.95
+2026-12-09 15:50:01,582 | INFO | request_id=f2c10f14-f534-4fd1-aefa-74313c91487a transaction_id=73 prediction_id=73 alert_id=None
+2026-12-09 15:50:01,583 | INFO | request_id=f2c10f14-f534-4fd1-aefa-74313c91487a method=POST endpoint=/predict status=200 latency_ms=61.34
+2026-12-09 15:50:06,674 | INFO | request_id=28b70423-05e1-44d2-9208-92777de389ec method=GET endpoint=/health status=200 latency_ms=3.94
+2026-12-09 15:50:06,790 | INFO | request_id=8784b90b-9f2b-4bef-a666-8d08d196ed4f method=POST endpoint=/explain status=200 latency_ms=50.69
+2026-12-09 15:50:10,248 | INFO | request_id=2289705e-2b54-4292-9df8-daa5ed9142b4 method=GET endpoint=/health status=200 latency_ms=3.93
+2026-12-09 15:50:11,482 | INFO | request_id=284b6bc8-65b2-4666-b330-6a63b06ced12 method=GET endpoint=/health status=200 latency_ms=3.74
+2026-12-09 15:51:04,093 | INFO | request_id=d15d0a98-9cfa-4b91-af88-9253469b52c8 method=GET endpoint=/health status=200 latency_ms=3.67
+2026-12-09 15:51:07,225 | INFO | request_id=bac83288-91f4-407c-89b0-c0979a46c463 method=GET endpoint=/health status=200 latency_ms=4.39
+2026-12-09 15:51:14,900 | INFO | request_id=e47f8f0a-93a3-40c4-b6fb-10f8bdbeab02 method=GET endpoint=/health status=200 latency_ms=3.98
+2026-12-09 15:51:17,717 | INFO | request_id=52f17f93-ecf3-4b50-820a-b39d976c107b method=GET endpoint=/health status=200 latency_ms=4.61
+2026-12-09 15:51:36,125 | INFO | request_id=fb771063-a96c-4616-86c0-a0c508ae9d66 method=GET endpoint=/health status=200 latency_ms=3.97
+2026-12-09 15:51:36,145 | INFO | request_id=8af4e030-a73a-4705-a0d6-b1cc2c1d8d95 method=GET endpoint=/analytics/summary status=200 latency_ms=12.48
+2026-12-09 15:51:36,236 | INFO | request_id=f7738ab2-c61f-4902-a377-82a864260bb3 method=GET endpoint=/alerts/queue status=200 latency_ms=7.92
+2026-12-09 15:51:36,257 | INFO | request_id=415ea425-61ef-429a-9578-596fb8581172 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=5.26
+2026-12-09 15:51:54,805 | INFO | request_id=5ca8fc14-c881-4fbe-b5ce-37c59e980b16 method=GET endpoint=/health status=200 latency_ms=4.00
+2026-12-09 15:51:54,944 | INFO | request_id=63db043a-7ca6-457a-9ed6-cc3b96c80349 method=GET endpoint=/health status=200 latency_ms=2.32
+2026-12-09 15:51:54,956 | INFO | request_id=0d3661b0-e1d0-4465-a166-845bebbbd1c8 method=GET endpoint=/analytics/summary status=200 latency_ms=7.22
+2026-12-09 15:51:55,054 | INFO | request_id=6cb54443-0b67-419b-962a-b7cc4d9df7cf method=GET endpoint=/alerts/queue status=200 latency_ms=5.91
+2026-12-09 15:51:55,074 | INFO | request_id=a5b08ba4-f96f-47cf-979e-e419c734a0e4 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=7.24
+2026-12-09 15:52:06,427 | INFO | request_id=5630b8c3-1f6d-438a-86ff-43a1ebf57a61 method=GET endpoint=/health status=200 latency_ms=3.81
+2026-12-09 15:52:06,447 | INFO | request_id=e582ffbf-7af7-4984-a0a6-a069e7dc9f71 method=GET endpoint=/analytics/summary status=200 latency_ms=11.57
+2026-12-09 15:52:06,546 | INFO | request_id=f4e3f700-4ee4-4ec2-841a-7a6b4f0c7eee method=GET endpoint=/alerts/queue status=200 latency_ms=6.81
+2026-12-09 15:52:08,549 | INFO | request_id=3e017a37-b37d-451c-b05f-7382989fc2ee method=GET endpoint=/health status=200 latency_ms=4.44
+2026-12-09 15:52:08,565 | INFO | request_id=8ca31922-b4e7-4ad4-ae55-038eeb06ee0d method=GET endpoint=/analytics/summary status=200 latency_ms=10.18
+2026-12-09 15:52:08,681 | INFO | request_id=323793d5-c6cb-43bf-8c9e-8648d09eba40 method=GET endpoint=/alerts/queue status=200 latency_ms=9.94
+2026-12-09 15:52:08,708 | INFO | request_id=0d067e48-fb21-434e-bb4b-9758111d49fd method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=6.76
+2026-12-09 15:52:39,144 | INFO | request_id=9f63ce9d-88c2-47ba-878a-bd22006a6728 method=GET endpoint=/health status=200 latency_ms=4.29
+2026-12-09 15:52:39,165 | INFO | request_id=0f0108f7-0724-4688-9667-b481acc29e41 method=GET endpoint=/analytics/summary status=200 latency_ms=13.10
+2026-12-09 15:52:39,281 | INFO | request_id=6aad9294-c460-40e2-9b25-82f6f597218b method=GET endpoint=/alerts/queue status=200 latency_ms=5.77
+2026-12-09 15:52:39,297 | INFO | request_id=99cf8920-d19e-4ea6-b8b6-21f6985b4cbc method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=3.91
+2026-12-09 15:52:44,025 | INFO | request_id=08064764-1c45-44fd-9e87-61790fdc6324 method=GET endpoint=/health status=200 latency_ms=4.68
+2026-12-09 15:52:44,043 | INFO | request_id=93e97ff4-c922-42aa-8380-d6f17f8a329b method=GET endpoint=/analytics/summary status=200 latency_ms=11.81
+2026-12-09 15:52:44,139 | INFO | request_id=fed9da36-70f5-4404-acdf-2b827ebcf2ab method=GET endpoint=/alerts/queue status=200 latency_ms=5.83
+2026-12-09 15:52:46,446 | INFO | request_id=1427365b-c62f-4c3e-bef8-ea3308a04e51 method=GET endpoint=/health status=200 latency_ms=4.40
+2026-12-09 15:52:46,463 | INFO | request_id=7bc08c98-f088-40d4-8027-00c98114ae6c method=GET endpoint=/analytics/summary status=200 latency_ms=11.76
+2026-12-09 15:52:46,569 | INFO | request_id=369a58d2-7bb8-477b-a117-e1cabf4d95d1 method=GET endpoint=/alerts/queue status=200 latency_ms=10.54
+2026-12-09 15:52:46,598 | WARNING | request_id=adb0b3b6-e374-4af9-9e50-8da35ed81b44 method=GET endpoint=/alerts/{alert_id}/details status=404 latency_ms=6.83
+2026-12-09 15:52:50,977 | INFO | request_id=0e21c0a5-635c-48b2-bb49-6afd7a4255ca method=GET endpoint=/health status=200 latency_ms=4.27
+2026-12-09 15:52:50,994 | INFO | request_id=e4610faa-6bfb-481b-ba3e-c216d65c5808 method=GET endpoint=/analytics/summary status=200 latency_ms=11.43
+2026-12-09 15:52:51,119 | INFO | request_id=8c3a9a1b-c16c-4975-a517-d201af88afe2 method=GET endpoint=/alerts/queue status=200 latency_ms=8.98
+2026-12-09 15:52:51,148 | WARNING | request_id=4d5a958d-193f-4a90-8aad-371eb0dc2770 method=GET endpoint=/alerts/{alert_id}/details status=404 latency_ms=7.49
+2026-12-09 15:52:52,518 | INFO | request_id=a90a219b-68d7-4d44-8dca-8a125c1eda56 method=GET endpoint=/health status=200 latency_ms=4.16
+2026-12-09 15:52:52,539 | INFO | request_id=11728363-9b97-4558-ab4b-8001c2d595f9 method=GET endpoint=/analytics/summary status=200 latency_ms=12.07
+2026-12-09 15:52:52,654 | INFO | request_id=2f0fee8c-c34d-467b-a175-699adab3dcd8 method=GET endpoint=/alerts/queue status=200 latency_ms=6.90
+2026-12-09 15:52:52,676 | INFO | request_id=6d6f7dea-0d2e-4069-bc04-48a097ded46f method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=6.54
+2026-12-09 15:52:59,656 | INFO | request_id=321af407-7e8f-480f-804f-f2c8f211a68a method=GET endpoint=/health status=200 latency_ms=4.47
+2026-12-09 15:52:59,673 | INFO | request_id=985fdab7-0052-4d4c-ba2f-a2ce201c36d7 method=GET endpoint=/analytics/summary status=200 latency_ms=10.68
+2026-12-09 15:52:59,766 | INFO | request_id=c7c95e4e-4b2b-4eae-a19e-54e8074adf32 method=GET endpoint=/alerts/queue status=200 latency_ms=6.70
+2026-12-09 15:52:59,789 | INFO | request_id=0195ab24-9868-4f17-b554-bcac86ccb08b method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.69
+2026-12-09 15:52:59,809 | INFO | request_id=c26dc9fe-829d-4bf9-b207-5e95fd123650 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=9.74
+2026-12-09 15:52:59,929 | INFO | request_id=dc7cd379-c8bb-4ae5-a769-5aa123f2d068 method=GET endpoint=/health status=200 latency_ms=5.22
+2026-12-09 15:52:59,949 | INFO | request_id=04be4ac2-9106-4c16-8694-c257f80e099a method=GET endpoint=/analytics/summary status=200 latency_ms=12.91
+2026-12-09 15:53:00,033 | INFO | request_id=9594a65f-39c3-45e3-9f8a-8ce36ad42fc1 method=GET endpoint=/alerts/queue status=200 latency_ms=6.31
+2026-12-09 15:53:00,050 | INFO | request_id=d1735d2a-d52b-4ef2-aa7f-55020236836d method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.04
+2026-12-09 15:53:10,902 | INFO | request_id=4c94cab4-21de-4a73-ae99-9e7132848fba method=GET endpoint=/health status=200 latency_ms=3.98
+2026-12-09 15:53:10,925 | INFO | request_id=014b97e2-6350-485a-a6dc-f44b883de58a method=GET endpoint=/analytics/summary status=200 latency_ms=12.84
+2026-12-09 15:53:11,029 | INFO | request_id=43957c60-bafe-46e4-b57b-19e00faccc4b method=GET endpoint=/alerts/queue status=200 latency_ms=6.11
+2026-12-09 15:53:11,048 | INFO | request_id=b32eabd3-7f96-49b9-a200-bf895506a89d method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.74
+2026-12-09 15:53:11,066 | INFO | request_id=683195c4-eaf5-4ce9-902e-2ca9154f7ab6 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=7.54
+2026-12-09 15:53:11,153 | INFO | request_id=20c34f38-895d-43a1-b516-9b898f4327e9 method=GET endpoint=/health status=200 latency_ms=2.19
+2026-12-09 15:53:11,163 | INFO | request_id=7be62dc4-bf89-4711-82bd-ef1050039fc1 method=GET endpoint=/analytics/summary status=200 latency_ms=6.51
+2026-12-09 15:53:11,236 | INFO | request_id=3d82bfc1-da76-40bc-ae2e-5c0ed27231af method=GET endpoint=/alerts/queue status=200 latency_ms=5.51
+2026-12-09 15:53:11,254 | INFO | request_id=999afca6-fcda-4425-b359-530cbbcff2f3 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.17
+2026-12-09 15:53:28,467 | INFO | request_id=4acc2c4b-d174-445f-884c-6c6317984377 method=GET endpoint=/health status=200 latency_ms=3.96
+2026-12-09 15:53:28,487 | INFO | request_id=337b63b8-11f0-4f2b-a3fe-4233ac10c377 method=GET endpoint=/analytics/summary status=200 latency_ms=11.70
+2026-12-09 15:53:28,592 | INFO | request_id=c5d6c766-a1e9-45cf-914a-5dfb4ff26840 method=GET endpoint=/alerts/queue status=200 latency_ms=9.20
+2026-12-09 15:53:28,616 | INFO | request_id=6ce63ea6-c8e6-42eb-a64e-6c903553523c method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.70
+2026-12-09 15:53:28,634 | INFO | request_id=d3e36f60-e810-4217-b59c-4550f3432568 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=7.55
+2026-12-09 15:53:28,719 | INFO | request_id=a7753c61-0138-4f10-9f35-f4a1080f5965 method=GET endpoint=/health status=200 latency_ms=2.25
+2026-12-09 15:53:28,729 | INFO | request_id=f5ea0b28-64ca-49be-b377-f9c36b47c181 method=GET endpoint=/analytics/summary status=200 latency_ms=5.88
+2026-12-09 15:53:28,800 | INFO | request_id=95cd69a1-3df3-4b67-9bdf-5d723db336bb method=GET endpoint=/alerts/queue status=200 latency_ms=5.89
+2026-12-09 15:53:28,817 | INFO | request_id=ad6a1555-b719-4653-a58d-74726534d187 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=3.78
+2026-12-09 15:53:31,539 | INFO | request_id=550edbb9-477e-4d8a-8dd5-bc6aa7f8c0ff method=GET endpoint=/health status=200 latency_ms=4.19
+2026-12-09 15:53:31,557 | INFO | request_id=f902dfc1-978d-4a48-8522-faf5a4eb4550 method=GET endpoint=/analytics/summary status=200 latency_ms=11.85
+2026-12-09 15:53:31,643 | INFO | request_id=d805fa5e-4870-4196-8af8-476c53106f35 method=GET endpoint=/alerts/queue status=200 latency_ms=5.80
+2026-12-09 15:53:31,660 | INFO | request_id=5a4c1586-3ea7-4270-83ec-0a4833532993 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=3.63
+2026-12-09 15:53:31,678 | INFO | request_id=969def04-0273-410d-a327-2ae7d8b41cf1 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=6.38
+2026-12-09 15:53:31,765 | INFO | request_id=3a597195-1e7e-4b67-8a1a-f76bfd0f83ee method=GET endpoint=/health status=200 latency_ms=2.40
+2026-12-09 15:53:31,776 | INFO | request_id=dde2e99f-cb24-4df1-a93f-fa73ea1c99f7 method=GET endpoint=/analytics/summary status=200 latency_ms=6.39
+2026-12-09 15:53:31,876 | INFO | request_id=c1efeaa5-3d8c-4532-bff2-e20d2dc33e6c method=GET endpoint=/alerts/queue status=200 latency_ms=9.06
+2026-12-09 15:53:31,896 | INFO | request_id=a85519d1-b343-465f-8f3b-b5626d23ecbb method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.22
+2026-12-09 15:53:34,021 | INFO | request_id=df859eb2-f76a-4303-8e87-461958ed9354 method=GET endpoint=/health status=200 latency_ms=4.35
+2026-12-09 15:53:34,038 | INFO | request_id=d3ef2247-ac9a-4a55-a40e-0e1a8002a902 method=GET endpoint=/analytics/summary status=200 latency_ms=10.52
+2026-12-09 15:53:34,131 | INFO | request_id=0915024a-b3b6-4524-bcb6-0980186ae82e method=GET endpoint=/alerts/queue status=200 latency_ms=6.04
+2026-12-09 15:53:34,151 | INFO | request_id=8572e919-d9ce-48f3-abbf-888dd3602007 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=6.59
+2026-12-09 15:53:41,924 | INFO | request_id=6964aaf4-55bf-4170-8413-8529eff16346 method=GET endpoint=/health status=200 latency_ms=3.85
+2026-12-09 15:53:42,053 | INFO | request_id=92ac24c7-5153-467d-ab68-a482edfe9bed method=GET endpoint=/health status=200 latency_ms=2.20
+2026-12-09 15:53:42,066 | INFO | request_id=c0119109-b360-48b6-90b6-765e0f96c2c0 method=GET endpoint=/analytics/summary status=200 latency_ms=9.21
+2026-12-09 15:53:42,168 | INFO | request_id=fa7e1163-d662-4b16-87eb-ecee12a91428 method=GET endpoint=/alerts/queue status=200 latency_ms=7.11
+2026-12-09 15:53:42,198 | INFO | request_id=5213bdf2-c06c-4fc6-9bf5-fee511dc7750 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=8.83
+2026-12-09 15:53:43,373 | INFO | request_id=fcc6dc07-c185-4699-95c1-fef473084333 method=GET endpoint=/health status=200 latency_ms=4.61
+2026-12-09 15:53:43,492 | INFO | request_id=78bce604-bd65-4bed-a267-dc0191af0e7b method=GET endpoint=/health status=200 latency_ms=2.36
+2026-12-09 15:53:43,504 | INFO | request_id=144f404b-9493-4186-85d5-7fce1b411745 method=GET endpoint=/analytics/summary status=200 latency_ms=7.31
+2026-12-09 15:53:43,573 | INFO | request_id=5a8d53fb-5f4d-45c6-b72f-60b8f59643eb method=GET endpoint=/alerts/queue status=200 latency_ms=5.85
+2026-12-09 15:53:43,590 | INFO | request_id=2b8df82a-c0cf-4264-9af2-48d3afe1a293 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.20
+2026-12-09 15:53:43,783 | INFO | request_id=2c999da8-98ab-4e53-8bcf-4c3260cee945 method=GET endpoint=/health status=200 latency_ms=4.31
+2026-12-09 15:53:43,906 | INFO | request_id=105b65d6-9d3b-4a64-b5f1-45dffcccba8d method=GET endpoint=/health status=200 latency_ms=2.77
+2026-12-09 15:53:43,917 | INFO | request_id=40fb451d-23c6-4a59-a649-4880507fc711 method=GET endpoint=/analytics/summary status=200 latency_ms=7.24
+2026-12-09 15:53:44,049 | INFO | request_id=e1367c46-7193-47b6-af8a-c78d5681c0fc method=GET endpoint=/alerts/queue status=200 latency_ms=11.95
+2026-12-09 15:53:44,076 | INFO | request_id=3f2d759e-a5ab-42fb-96ff-3e50c6073532 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=6.73
+2026-12-09 15:54:03,501 | INFO | request_id=58c2f51e-384b-45f4-ba14-b5a47bdd73e4 method=GET endpoint=/health status=200 latency_ms=4.86
+2026-12-09 15:54:03,522 | INFO | request_id=939f060f-60fc-4a0b-b0fe-5db47b3ee87e method=GET endpoint=/analytics/summary status=200 latency_ms=12.79
+2026-12-09 15:54:03,615 | INFO | request_id=49ec2c30-b201-4014-b039-a4cb4b7eeab6 method=GET endpoint=/alerts/queue status=200 latency_ms=6.24
+2026-12-09 15:54:03,633 | INFO | request_id=72add84f-89ba-4e1f-a645-e414823c77f5 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.39
+2026-12-09 15:54:03,726 | INFO | request_id=fa634e96-2d56-430e-881d-35a8a9c9b1d3 method=GET endpoint=/explain/alert/{alert_id} status=200 latency_ms=76.96
+2026-12-09 15:54:14,713 | INFO | request_id=f295795e-3e35-4dac-a9e7-1c30df119a67 method=GET endpoint=/analytics/summary status=200 latency_ms=10.71
+2026-12-09 15:54:25,562 | INFO | request_id=d6e681a1-1cfd-4d60-a718-a123e59984b6 method=GET endpoint=/analytics/summary status=200 latency_ms=10.56
+2026-12-09 15:55:36,625 | INFO | request_id=a4c10ac7-79d5-4f47-84c4-a45e8bd350aa method=GET endpoint=/health status=200 latency_ms=2.46
+2026-12-09 15:55:41,418 | INFO | request_id=647933c5-6a41-4b96-8f56-18a1e8bc9234 method=GET endpoint=unknown status=200 latency_ms=0.65
+2026-12-09 15:55:51,931 | INFO | request_id=b0f9567f-c0e8-41ce-94ed-540f16770f67 method=GET endpoint=/analytics/summary status=200 latency_ms=5.38
+2026-12-09 15:55:51,973 | INFO | request_id=9771be6f-95cd-466e-a396-2d9af6c38fa7 method=POST endpoint=/explain status=200 latency_ms=32.35
+2026-12-09 15:55:51,979 | INFO | request_id=addc2967-ddb0-4869-9e0c-4132ee6df505 method=GET endpoint=/alerts/queue status=200 latency_ms=3.79
+2026-12-09 15:55:52,019 | INFO | request_id=1e824dc0-c727-4743-8ab0-b849e6751adf method=GET endpoint=/explain/alert/{alert_id} status=200 latency_ms=37.07
+2026-12-09 15:55:52,024 | WARNING | request_id=3b4dc119-b499-44eb-a115-8d135a7755e3 method=GET endpoint=/explain/alert/{alert_id} status=404 latency_ms=3.15
+2026-12-09 15:55:52,027 | WARNING | request_id=eda52e05-5ac3-4700-abee-6a143c39e712 validation_errors=23
+2026-12-09 15:55:52,027 | WARNING | request_id=eda52e05-5ac3-4700-abee-6a143c39e712 method=POST endpoint=/explain status=422 latency_ms=0.93
+2026-12-09 15:55:52,033 | INFO | request_id=7bfdbd95-cbf9-4519-b03b-9cc2bb2952e6 method=GET endpoint=/analytics/summary status=200 latency_ms=4.07
+2026-12-09 15:56:33,436 | INFO | request_id=a5a386a8-0ac8-4043-806a-c637fe7540db method=GET endpoint=/health status=200 latency_ms=4.29
+2026-12-09 15:56:33,556 | INFO | request_id=0f2f3e49-6420-4d14-a7f4-f85864f042f4 method=GET endpoint=/health status=200 latency_ms=2.31
+2026-12-09 15:56:33,566 | INFO | request_id=7c3ddbac-9b7e-46ca-8302-0f9fb6af0825 method=GET endpoint=/analytics/summary status=200 latency_ms=6.39
+2026-12-09 15:56:33,636 | INFO | request_id=c65944b4-43b3-4376-a4df-ab51e1791cf7 method=GET endpoint=/alerts/queue status=200 latency_ms=6.07
+2026-12-09 15:56:33,653 | INFO | request_id=ab60bf36-685c-4a38-9eac-d9e8aa2eeb7e method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.34
+2026-12-09 15:56:38,869 | INFO | request_id=7b8d7bdd-bc25-4ca8-a937-d9aa525fdc9e method=GET endpoint=/health status=200 latency_ms=4.65
+2026-12-09 15:56:38,888 | INFO | request_id=8ad35eae-9930-4d99-8d2f-2a3e9ceafe29 method=GET endpoint=/analytics/summary status=200 latency_ms=11.66
+2026-12-09 15:56:38,979 | INFO | request_id=716fac72-eed6-45e8-93ff-13f92563b50b method=GET endpoint=/alerts/queue status=200 latency_ms=6.44
+2026-12-09 15:56:38,996 | INFO | request_id=d4dab20d-e185-4c25-a4eb-28e5000ae4dd method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.21
+2026-12-09 15:56:46,322 | INFO | request_id=dda12700-017d-4370-8584-0645532227ed method=GET endpoint=/health status=200 latency_ms=4.47
+2026-12-09 15:56:46,340 | INFO | request_id=d0079f2c-e8ff-4764-8593-536f4323e8e2 method=GET endpoint=/analytics/summary status=200 latency_ms=11.34
+2026-12-09 15:56:46,438 | INFO | request_id=d443f141-d94c-47b5-b547-df7eeafc9f7f method=GET endpoint=/alerts/queue status=200 latency_ms=6.52
+2026-12-09 15:56:46,456 | WARNING | request_id=7263304e-2292-4267-91d9-c1b5880421f0 method=GET endpoint=/alerts/{alert_id}/details status=404 latency_ms=4.62
+2026-12-09 15:56:47,479 | INFO | request_id=2dccf6e5-fa08-4f4d-8dc5-533cd9e30646 method=GET endpoint=/health status=200 latency_ms=4.21
+2026-12-09 15:56:47,498 | INFO | request_id=9cebf329-6c48-4baa-a35c-ca64bd585da6 method=GET endpoint=/analytics/summary status=200 latency_ms=13.18
+2026-12-09 15:56:47,598 | INFO | request_id=bcd7f9aa-4355-4423-8bd5-dae19d049919 method=GET endpoint=/alerts/queue status=200 latency_ms=6.31
+2026-12-09 15:56:47,615 | INFO | request_id=4ec5f38b-83a2-472e-a0ff-ff1fdece5db6 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=3.98
+2026-12-09 15:56:54,583 | INFO | request_id=615b368f-2cd3-4355-a1d4-eb9a0d0ce7fb method=GET endpoint=/health status=200 latency_ms=4.19
+2026-12-09 15:56:54,601 | INFO | request_id=f10b4fb5-cf5b-4023-88d0-244259955f2a method=GET endpoint=/analytics/summary status=200 latency_ms=11.41
+2026-12-09 15:56:54,686 | INFO | request_id=1e85915f-fb59-4537-95e3-7fbc52d9a478 method=GET endpoint=/alerts/queue status=200 latency_ms=6.34
+2026-12-09 15:56:54,706 | INFO | request_id=f6890653-ce5d-4e44-b030-67cb79fad519 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.96
+2026-12-09 15:56:54,738 | INFO | request_id=1c43f46f-3476-405f-b8ff-5f8cc8ecb21a method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=21.90
+2026-12-09 15:56:54,838 | INFO | request_id=e12a8e63-d741-4d6d-90a6-81fc6ed67ced method=GET endpoint=/health status=200 latency_ms=2.53
+2026-12-09 15:56:54,849 | INFO | request_id=fac22b4d-b48d-4364-a9c9-69d1e157ac7a method=GET endpoint=/analytics/summary status=200 latency_ms=6.76
+2026-12-09 15:56:54,922 | INFO | request_id=818af437-eab1-40f0-a980-0a3f988294ba method=GET endpoint=/alerts/queue status=200 latency_ms=5.82
+2026-12-09 15:56:54,939 | INFO | request_id=04c57b81-fb80-4651-99cc-8569acf433b8 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.32
+2026-12-09 15:56:58,045 | INFO | request_id=f144061d-d2f3-45a5-a22a-7461757d04c8 method=GET endpoint=/health status=200 latency_ms=4.28
+2026-12-09 15:56:58,065 | INFO | request_id=348753d7-a275-4279-b1a8-457324594868 method=GET endpoint=/analytics/summary status=200 latency_ms=12.03
+2026-12-09 15:56:58,161 | INFO | request_id=936125fd-4564-47da-997b-497765f5b2eb method=GET endpoint=/alerts/queue status=200 latency_ms=5.89
+2026-12-09 15:56:58,188 | INFO | request_id=f1108678-cf0a-493c-a5ad-9a22c3c659c5 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=7.50
+2026-12-09 15:56:58,211 | INFO | request_id=c8af1ad3-264f-426c-829b-a870ed5213e3 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=9.49
+2026-12-09 15:56:58,294 | INFO | request_id=a60db5eb-fda9-4321-bf7b-316d6677d3a3 method=GET endpoint=/health status=200 latency_ms=2.46
+2026-12-09 15:56:58,304 | INFO | request_id=9976e4f0-123f-41c9-b004-6a5924d9f32c method=GET endpoint=/analytics/summary status=200 latency_ms=6.52
+2026-12-09 15:56:58,374 | INFO | request_id=b633f776-8116-4708-842b-78e473114b0d method=GET endpoint=/alerts/queue status=200 latency_ms=5.88
+2026-12-09 15:56:58,392 | INFO | request_id=db16e4d7-9660-43fa-b4d3-0041b855630a method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.62
+2026-12-09 15:57:09,394 | INFO | request_id=167de58d-f079-4811-9b0f-b5e961cc6d37 method=GET endpoint=/health status=200 latency_ms=3.50
+2026-12-09 15:57:09,409 | INFO | request_id=231594e3-c0d3-4ed2-bfa6-8dd84fd2fea6 method=GET endpoint=/analytics/summary status=200 latency_ms=9.56
+2026-12-09 15:57:09,505 | INFO | request_id=cc6e82e5-b876-4fab-81b7-6b20e589ad49 method=GET endpoint=/alerts/queue status=200 latency_ms=6.36
+2026-12-09 15:57:09,522 | INFO | request_id=7c483cdc-c654-4618-9203-852ff808f1ef method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=3.95
+2026-12-09 15:57:09,581 | INFO | request_id=c247b9ab-0c22-453b-be4b-146b2eb63a2f method=GET endpoint=/explain/alert/{alert_id} status=200 latency_ms=48.24
+2026-12-09 15:57:32,269 | INFO | request_id=0f2fc47d-b158-4b5a-9c5c-8de92c578bf4 method=GET endpoint=/health status=200 latency_ms=4.45
+2026-12-09 15:57:32,287 | INFO | request_id=4cf0d257-161f-45d0-bf3c-da89de4a3a5d method=GET endpoint=/analytics/summary status=200 latency_ms=11.61
+2026-12-09 15:57:32,391 | INFO | request_id=8e2e2cb6-0e20-4f27-8d3f-34c6e1d0d5ff method=GET endpoint=/alerts/queue status=200 latency_ms=6.81
+2026-12-09 15:57:32,412 | INFO | request_id=40b6582c-b374-46fa-ae70-0387bd77aa3c method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=7.46
+2026-12-09 15:57:49,826 | INFO | request_id=5b4287b7-1703-4ee5-b1d5-f2209f53d274 method=GET endpoint=/health status=200 latency_ms=2.51
+2026-12-09 15:57:49,836 | INFO | request_id=b45f3b33-d9c9-4577-b180-2f813c07afe2 method=GET endpoint=/analytics/summary status=200 latency_ms=5.69
+2026-12-09 15:57:49,844 | INFO | request_id=9cc6417a-a67b-41dc-9198-81c243cc2467 method=GET endpoint=/predictions status=200 latency_ms=4.75
+2026-12-09 15:57:49,852 | INFO | request_id=40b68856-83c6-484f-a2d9-e129f4942e59 method=GET endpoint=/transactions status=200 latency_ms=5.23
+2026-12-09 15:57:49,855 | INFO | request_id=8b52f250-a28b-4ae3-b449-ea8b9ef4cfbb method=GET endpoint=/model/info status=200 latency_ms=0.59
+2026-12-09 15:57:52,384 | INFO | request_id=8524b34c-74d2-4ddf-8131-7cb822b382ab method=GET endpoint=/health status=200 latency_ms=4.65
+2026-12-09 15:57:52,405 | INFO | request_id=0e9b2902-f65e-4c83-bdf7-7bc2af047a57 method=GET endpoint=/analytics/summary status=200 latency_ms=11.72
+2026-12-09 15:57:52,493 | INFO | request_id=6c9b00b8-cb93-4d1f-8ee3-2b9156f60ec4 method=GET endpoint=/alerts/queue status=200 latency_ms=6.52
+2026-12-09 15:57:52,513 | INFO | request_id=33911180-c0ad-4e63-8e3c-6e84b7efb4d5 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.19
+2026-12-09 15:57:58,206 | INFO | request_id=d47ff577-371d-445e-8a3e-d9920e9fcc3c method=GET endpoint=/health status=200 latency_ms=4.33
+2026-12-09 15:57:58,227 | INFO | request_id=5f02b377-0d97-41b0-b98a-1af0c7478f40 method=GET endpoint=/analytics/summary status=200 latency_ms=12.56
+2026-12-09 15:57:58,345 | INFO | request_id=1e93d91e-697b-4245-af92-f4d7524ce48c method=GET endpoint=/alerts/queue status=200 latency_ms=9.47
+2026-12-09 15:57:58,377 | INFO | request_id=0b4c41dc-a035-4ace-aa64-35c171b02d58 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=6.93
+2026-12-09 15:57:58,423 | INFO | request_id=f1c538d2-6037-4bf1-b961-a9b8a3103944 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=23.23
+2026-12-09 15:57:58,512 | INFO | request_id=2a8bc1e2-cef1-45cd-bf66-e02aeac651f6 method=GET endpoint=/health status=200 latency_ms=2.36
+2026-12-09 15:57:58,524 | INFO | request_id=859b74b9-0ead-4f05-aca1-a53143cab45a method=GET endpoint=/analytics/summary status=200 latency_ms=7.47
+2026-12-09 15:57:58,605 | INFO | request_id=a3f52198-e8cb-4222-8b91-8aa3ce6435e4 method=GET endpoint=/alerts/queue status=200 latency_ms=5.97
+2026-12-09 15:57:58,622 | INFO | request_id=33ba8170-9c00-4987-aa84-ff7b76fbc8c4 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=3.70
+2026-12-09 15:58:03,931 | INFO | request_id=36433da2-011e-4622-89a6-16b4797090ba method=GET endpoint=/health status=200 latency_ms=3.84
+2026-12-09 15:58:03,949 | INFO | request_id=4650c89e-4553-4eda-a0c0-b58ae4b5055a method=GET endpoint=/analytics/summary status=200 latency_ms=11.15
+2026-12-09 15:58:04,037 | INFO | request_id=3f7fb08f-640c-430b-8252-5c88e1abfa1b method=GET endpoint=/alerts/queue status=200 latency_ms=6.68
+2026-12-09 15:58:04,054 | INFO | request_id=f337204b-2f9e-4093-9436-a814896edc4d method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.78
+2026-12-09 15:58:04,074 | INFO | request_id=0c75daf3-e242-4e0c-8ca2-3ba458fd5549 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=7.78
+2026-12-09 15:58:04,157 | INFO | request_id=fb15f805-f979-4366-8072-deeaabd0cecf method=GET endpoint=/health status=200 latency_ms=2.60
+2026-12-09 15:58:04,168 | INFO | request_id=1b0c338e-6d7a-44ef-b6fe-262cc8c36d30 method=GET endpoint=/analytics/summary status=200 latency_ms=6.27
+2026-12-09 15:58:04,241 | INFO | request_id=f71bdf67-92c0-49ed-8c18-2972d23e1b6e method=GET endpoint=/alerts/queue status=200 latency_ms=5.83
+2026-12-09 15:58:04,257 | INFO | request_id=04474bd5-0745-455a-98d5-dae53533d3a3 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.35
+2026-12-09 15:58:07,209 | INFO | request_id=80fd9125-f940-4fda-8bfe-bddc4fb6f34d method=GET endpoint=/health status=200 latency_ms=2.82
+2026-12-09 15:58:07,220 | INFO | request_id=5f97745a-d4c0-4bf4-82b6-507e1ab631b5 method=GET endpoint=/analytics/summary status=200 latency_ms=6.97
+2026-12-09 15:58:07,315 | INFO | request_id=aa49d679-eb67-41b6-9c70-18826b882806 method=GET endpoint=/alerts/queue status=200 latency_ms=7.28
+2026-12-09 15:58:07,343 | INFO | request_id=d2c40aef-96a1-4c9d-a648-06fff6f0d337 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=6.28
+2026-12-09 15:58:07,362 | INFO | request_id=271d78e6-8b3f-4059-9243-19a192683acd method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=8.16
+2026-12-09 15:58:07,450 | INFO | request_id=33498f5b-a46e-4bde-a717-823bd9ad40c8 method=GET endpoint=/health status=200 latency_ms=2.11
+2026-12-09 15:58:07,460 | INFO | request_id=c9a9840d-8159-4ab6-81d9-36d2b6538ec0 method=GET endpoint=/analytics/summary status=200 latency_ms=6.53
+2026-12-09 15:58:07,534 | INFO | request_id=843d53c0-dedb-4e34-a3b8-5f3b351b130c method=GET endpoint=/alerts/queue status=200 latency_ms=6.27
+2026-12-09 15:58:07,553 | INFO | request_id=693e6f63-80de-4d63-bc8d-306751febfc4 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.43
+2026-12-09 15:58:09,684 | INFO | request_id=d8332e77-9f3e-4927-a8a8-2b046cadf4d0 method=GET endpoint=/health status=200 latency_ms=3.81
+2026-12-09 15:58:09,700 | INFO | request_id=a07ae266-56df-4d56-87d9-faffa23c9e73 method=GET endpoint=/analytics/summary status=200 latency_ms=10.58
+2026-12-09 15:58:09,787 | INFO | request_id=1dbd0e10-e4c2-4ef3-b90e-47cef9235f48 method=GET endpoint=/alerts/queue status=200 latency_ms=5.90
+2026-12-09 15:58:09,804 | INFO | request_id=3b8a85c1-5e8d-4d64-964f-262a98042123 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.42
+2026-12-09 15:58:09,821 | INFO | request_id=b37351f2-6832-4795-abdf-30910d3fa274 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=7.70
+2026-12-09 15:58:09,908 | INFO | request_id=7d289025-6bb9-4537-a8a5-bd36f14214d4 method=GET endpoint=/health status=200 latency_ms=2.48
+2026-12-09 15:58:09,917 | INFO | request_id=cbc98635-69cf-4abe-b23a-dd4cdb869b47 method=GET endpoint=/analytics/summary status=200 latency_ms=5.27
+2026-12-09 15:58:09,988 | INFO | request_id=0276d650-50b4-4301-8dd1-fa1cea0e6359 method=GET endpoint=/alerts/queue status=200 latency_ms=5.51
+2026-12-09 15:58:10,006 | INFO | request_id=1af25e5b-d3e4-4127-b1b8-7d83a5db7594 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.71
+2026-12-09 15:58:12,112 | INFO | request_id=d34549c4-ca94-49ca-bdb9-d10c5509655c method=GET endpoint=/health status=200 latency_ms=2.93
+2026-12-09 15:58:12,124 | INFO | request_id=044df81a-fb67-4fdf-b1d4-68f3ac60e75c method=GET endpoint=/analytics/summary status=200 latency_ms=7.02
+2026-12-09 15:58:12,194 | INFO | request_id=682c1a9e-ab81-4ad5-b257-c40b21c13d74 method=GET endpoint=/alerts/queue status=200 latency_ms=6.13
+2026-12-09 15:58:12,211 | INFO | request_id=aaa9544d-b2c4-4d5a-8f91-1459ebea1ed1 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=3.86
+2026-12-09 15:58:12,230 | INFO | request_id=9e6c1539-b8e2-4a23-8e11-001c72d5045f method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=8.33
+2026-12-09 15:58:12,318 | INFO | request_id=116d8535-7d55-43c4-b72f-7ee781dceefb method=GET endpoint=/health status=200 latency_ms=1.93
+2026-12-09 15:58:12,327 | INFO | request_id=96cdf2e1-1d97-4bf2-9f9c-2bc85dfefd42 method=GET endpoint=/analytics/summary status=200 latency_ms=5.16
+2026-12-09 15:58:12,395 | INFO | request_id=d17ce469-463f-4d41-ae6a-ed75f2706638 method=GET endpoint=/alerts/queue status=200 latency_ms=5.71
+2026-12-09 15:58:12,413 | INFO | request_id=61cf3538-3dec-40e0-a5d1-2ce9acad3d53 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.46
+2026-12-09 15:58:17,430 | INFO | request_id=91c2e7a8-4c07-4f22-afaf-ab78a9a40590 method=GET endpoint=/health status=200 latency_ms=4.41
+2026-12-09 15:58:17,448 | INFO | request_id=6656ff94-231a-4c42-9b44-e2f21304d7a8 method=GET endpoint=/analytics/summary status=200 latency_ms=10.07
+2026-12-09 15:58:17,545 | INFO | request_id=3c33e301-9ed7-456e-b067-226118c66cd0 method=GET endpoint=/alerts/queue status=200 latency_ms=5.73
+2026-12-09 15:58:17,562 | INFO | request_id=f286665e-fca0-488e-ab11-bb49a7c2812b method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.28
+2026-12-09 15:58:17,650 | INFO | request_id=445d0db8-4f1b-4fd2-bfb5-ba45eaf1b8b3 method=GET endpoint=/explain/alert/{alert_id} status=200 latency_ms=67.68
+2026-12-09 15:59:09,748 | INFO | request_id=c0f95a08-b1f0-4339-8c2e-bf97e95374be method=GET endpoint=/health status=200 latency_ms=1.96
+2026-12-09 15:59:25,948 | INFO | request_id=a672f9ab-dede-48af-a13d-f9557f02c668 method=GET endpoint=/health status=200 latency_ms=3.75
+2026-12-09 15:59:26,014 | INFO | request_id=28b03058-9782-46df-ac86-a800f78ceb6f transaction_id=74 prediction_id=74 alert_id=None
+2026-12-09 15:59:26,015 | INFO | request_id=28b03058-9782-46df-ac86-a800f78ceb6f method=POST endpoint=/predict status=200 latency_ms=45.24
+2026-12-09 15:59:40,428 | INFO | request_id=200983da-1248-4e0c-9010-5de5d0d55f5d method=GET endpoint=/health status=200 latency_ms=3.54
+2026-12-09 15:59:40,492 | INFO | request_id=af09b54b-1220-412d-938e-c58bdcc6578d transaction_id=75 prediction_id=75 alert_id=None
+2026-12-09 15:59:40,493 | INFO | request_id=af09b54b-1220-412d-938e-c58bdcc6578d method=POST endpoint=/predict status=200 latency_ms=45.57
+2026-12-09 16:01:06,650 | INFO | request_id=9f9949df-d972-47d0-a3e1-dd64c9a804d7 method=GET endpoint=/health status=200 latency_ms=4.54
+2026-12-09 16:01:06,720 | INFO | request_id=b3d857b9-22d2-4f7e-9de3-76a6dc588d0c transaction_id=76 prediction_id=76 alert_id=40
+2026-12-09 16:01:06,722 | INFO | request_id=b3d857b9-22d2-4f7e-9de3-76a6dc588d0c method=POST endpoint=/predict status=200 latency_ms=50.24
+2026-12-09 16:01:11,998 | INFO | request_id=cbf6af2b-c69c-41f2-8779-6e763d38ed3c method=GET endpoint=/health status=200 latency_ms=4.06
+2026-12-09 16:01:12,151 | INFO | request_id=aab8401b-38ab-4e1e-bbf4-b9746331db7c method=POST endpoint=/explain status=200 latency_ms=87.12
+2026-12-09 16:02:38,493 | INFO | Fraud detection API stopped
+2026-12-09 16:02:42,412 | INFO | Starting fraud detection API
+2026-12-09 16:02:42,928 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 16:02:42,929 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 16:02:50,546 | INFO | request_id=9dff8f18-ae2b-475a-8896-9aa15d367dc0 method=GET endpoint=/health status=200 latency_ms=32.62
+2026-12-09 16:02:56,376 | INFO | request_id=c131666c-bff0-44a4-a3ef-fe9968521ff0 method=GET endpoint=/analytics/financial-exposure status=200 latency_ms=27.47
+2026-12-09 16:03:02,593 | INFO | request_id=c8dc4fd7-1d3c-4eca-b158-1a98f0599ad5 method=GET endpoint=/analytics/risk-segments status=200 latency_ms=7.60
+2026-12-09 16:03:14,541 | INFO | request_id=311a34c7-8e50-4fa7-9bd3-8fd12e487283 method=GET endpoint=/analytics/summary status=200 latency_ms=15.05
+2026-12-09 16:03:14,547 | INFO | request_id=17b7e93e-fecb-4230-b203-b69b7ed6e90f method=GET endpoint=/analytics/merchant-risk status=200 latency_ms=3.27
+2026-12-09 16:03:14,552 | INFO | request_id=8268ffa9-d4b6-4d88-98bb-f3a12aee6d03 method=GET endpoint=/analytics/channel-risk status=200 latency_ms=2.50
+2026-12-09 16:03:14,556 | INFO | request_id=510a37e5-3a9a-4dca-9dac-1abb3cd98e64 method=GET endpoint=/analytics/financial-exposure status=200 latency_ms=2.22
+2026-12-09 16:03:14,561 | INFO | request_id=676b086f-8f9d-466d-96ec-fc374ceb07bd method=GET endpoint=/analytics/temporal-risk status=200 latency_ms=3.67
+2026-12-09 16:03:14,566 | INFO | request_id=a98bfbcc-46ad-4f32-b2fb-7db3f7fe8ce4 method=GET endpoint=/analytics/risk-segments status=200 latency_ms=2.78
+2026-12-09 16:03:14,574 | INFO | request_id=5a52047b-458a-4b78-825f-20b27fad2884 method=GET endpoint=/analytics/summary status=200 latency_ms=6.03
+2026-12-09 16:03:34,922 | INFO | request_id=f454feea-caf3-43ea-bc8e-1b06a590119d method=GET endpoint=/health status=200 latency_ms=2.78
+2026-12-09 16:03:34,935 | INFO | request_id=35679bbf-ea11-4a77-9a3d-bf86fcaf0b05 method=GET endpoint=/analytics/summary status=200 latency_ms=8.31
+2026-12-09 16:03:34,976 | INFO | request_id=a62f836f-be71-40f9-9c83-b11ba6274d09 method=GET endpoint=/predictions status=200 latency_ms=36.08
+2026-12-09 16:03:34,992 | INFO | request_id=d2d84c52-b046-4ce4-baa2-1510612655e8 method=GET endpoint=/transactions status=200 latency_ms=10.22
+2026-12-09 16:03:34,997 | INFO | request_id=337c567d-e54e-481b-81a1-f88e7ff3a821 method=GET endpoint=/model/info status=200 latency_ms=0.85
+2026-12-09 16:03:45,434 | INFO | request_id=c8e2a837-5351-4da2-9b63-46803c2d48d6 method=GET endpoint=/health status=200 latency_ms=4.37
+2026-12-09 16:03:46,514 | INFO | request_id=e7f37d7c-526a-49ee-8a1a-d2a117317c54 method=GET endpoint=/health status=200 latency_ms=4.05
+2026-12-09 16:03:48,306 | INFO | request_id=671f133a-9f85-4477-88cc-267689528264 method=GET endpoint=/health status=200 latency_ms=4.12
+2026-12-09 16:03:48,325 | INFO | request_id=986a7a27-e182-4cee-85eb-cf81c16be52d method=GET endpoint=/analytics/summary status=200 latency_ms=12.67
+2026-12-09 16:03:48,346 | INFO | request_id=1b8e7c79-5f67-415b-a4d7-bf04264dbd00 method=GET endpoint=/transactions status=200 latency_ms=8.44
+2026-12-09 16:03:50,477 | INFO | request_id=73f01386-d5d1-49ca-b0f9-ae3722239c83 method=GET endpoint=/health status=200 latency_ms=3.58
+2026-12-09 16:03:50,496 | INFO | request_id=5213ca2f-0d5f-4083-805b-4e74d2c887d7 method=GET endpoint=/analytics/summary status=200 latency_ms=12.01
+2026-12-09 16:03:50,589 | INFO | request_id=039cbc06-fc33-4a50-a716-1b54bc0cff78 method=GET endpoint=/alerts/queue status=200 latency_ms=8.60
+2026-12-09 16:03:50,608 | INFO | request_id=a289e873-a7d3-4ac5-a933-80a5e2c0fbf6 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=5.81
+2026-12-09 16:03:52,868 | INFO | request_id=5d3243d8-9466-4508-ad04-42f168bf544c method=GET endpoint=/health status=200 latency_ms=4.46
+2026-12-09 16:03:52,983 | INFO | request_id=1359db7c-3061-4fa5-9bc8-4074e21ffbaf method=GET endpoint=/health status=200 latency_ms=2.43
+2026-12-09 16:03:52,993 | INFO | request_id=a25f45c2-6e1d-4196-9434-6791ce920be4 method=GET endpoint=/analytics/summary status=200 latency_ms=6.45
+2026-12-09 16:03:53,065 | INFO | request_id=ddb6203b-4ffe-4017-9a1a-9452671ea53a method=GET endpoint=/alerts/queue status=200 latency_ms=5.62
+2026-12-09 16:03:53,081 | INFO | request_id=5dfe29bd-903b-4ce1-b740-169878c34eed method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.27
+2026-12-09 16:04:00,342 | INFO | request_id=7309ed86-6eb6-4748-a05e-a6b0fcfefcb5 method=GET endpoint=/health status=200 latency_ms=4.12
+2026-12-09 16:04:00,359 | INFO | request_id=973e7320-c063-41f2-a62b-cfc21acef941 method=GET endpoint=/analytics/summary status=200 latency_ms=11.47
+2026-12-09 16:04:00,453 | INFO | request_id=059c6acb-9485-4dfe-9c7f-ca9768b3a86b method=GET endpoint=/alerts/queue status=200 latency_ms=6.55
+2026-12-09 16:04:00,473 | INFO | request_id=bc84fae5-9a69-4b49-b5da-d1e6aaefda56 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.37
+2026-12-09 16:04:08,452 | INFO | request_id=6b51100f-9904-4931-bec3-60b3e0b896d6 method=GET endpoint=/health status=200 latency_ms=4.61
+2026-12-09 16:04:08,471 | INFO | request_id=067f1bb8-a637-4ba7-875c-b2c611a8ea85 method=GET endpoint=/analytics/summary status=200 latency_ms=12.48
+2026-12-09 16:04:08,612 | INFO | request_id=a3d32e5a-1655-44fe-affa-2574fc5727a3 method=GET endpoint=/alerts/queue status=200 latency_ms=5.43
+2026-12-09 16:04:08,641 | INFO | request_id=9d88f946-bfd8-4810-afe9-5ae918fb3f54 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.21
+2026-12-09 16:04:08,663 | INFO | request_id=2d8ce854-a6e9-4aab-b664-0a83126721d4 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=10.47
+2026-12-09 16:04:08,752 | INFO | request_id=26546035-b5d3-4077-9fa8-cc8ff00032a7 method=GET endpoint=/health status=200 latency_ms=2.61
+2026-12-09 16:04:08,765 | INFO | request_id=94f4fa65-f753-4c50-a010-054d9abb0e3d method=GET endpoint=/analytics/summary status=200 latency_ms=9.16
+2026-12-09 16:04:08,886 | INFO | request_id=a2442ee3-1a82-45e1-9b8c-b4426bc44b17 method=GET endpoint=/alerts/queue status=200 latency_ms=5.44
+2026-12-09 16:04:08,903 | INFO | request_id=3512e1e5-03cf-407c-858e-9afc6da045c2 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.11
+2026-12-09 16:04:12,295 | INFO | request_id=ab1b9bd2-37e1-46e9-baae-90d1ab79af98 method=GET endpoint=/health status=200 latency_ms=4.40
+2026-12-09 16:04:12,314 | INFO | request_id=82adc681-0314-4efb-ba91-a3680b4950f8 method=GET endpoint=/analytics/summary status=200 latency_ms=12.09
+2026-12-09 16:04:12,415 | INFO | request_id=c81773c3-6961-4904-badc-0139acad6b22 method=GET endpoint=/alerts/queue status=200 latency_ms=8.45
+2026-12-09 16:04:12,441 | INFO | request_id=dfd31010-b001-4082-972d-a7fad764763e method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=7.45
+2026-12-09 16:04:12,467 | INFO | request_id=6a05ecf1-aa1f-4731-8063-e9b96ddcf34e method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=8.87
+2026-12-09 16:04:12,549 | INFO | request_id=0a7312a4-c85b-4dc5-b3fa-6a3a61eea672 method=GET endpoint=/health status=200 latency_ms=2.37
+2026-12-09 16:04:12,559 | INFO | request_id=28e7c74f-ed14-4b27-a4b7-8d2988a55ff7 method=GET endpoint=/analytics/summary status=200 latency_ms=6.38
+2026-12-09 16:04:12,627 | INFO | request_id=cbbbe9d2-1f27-4365-a247-e3d6d8aef22d method=GET endpoint=/alerts/queue status=200 latency_ms=5.28
+2026-12-09 16:04:12,643 | INFO | request_id=d9d6b141-bd8e-458b-95be-9e173f219236 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=3.59
+2026-12-09 16:04:14,943 | INFO | request_id=48eee8f0-937b-4fb2-85cb-c0808885e059 method=GET endpoint=/health status=200 latency_ms=3.82
+2026-12-09 16:04:14,963 | INFO | request_id=0d3b612e-e8f9-41d9-9754-fe5458839582 method=GET endpoint=/analytics/summary status=200 latency_ms=12.34
+2026-12-09 16:04:15,052 | INFO | request_id=0738f652-3e1e-402e-a1c3-b6aca9144b12 method=GET endpoint=/alerts/queue status=200 latency_ms=5.51
+2026-12-09 16:04:15,069 | INFO | request_id=3b200b6c-6071-49a5-9993-172c8334003c method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.39
+2026-12-09 16:04:15,100 | INFO | request_id=e12f8cc7-d801-47e9-9eab-854b4e971d88 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=20.97
+2026-12-09 16:04:15,183 | INFO | request_id=611055b2-1f5c-4792-920d-fe9ad771874c method=GET endpoint=/health status=200 latency_ms=1.99
+2026-12-09 16:04:15,193 | INFO | request_id=c90b1416-cae4-4fde-bb33-6397d8613edc method=GET endpoint=/analytics/summary status=200 latency_ms=5.36
+2026-12-09 16:04:15,262 | INFO | request_id=db239242-d49a-47e8-b570-aefa5520eef6 method=GET endpoint=/alerts/queue status=200 latency_ms=4.88
+2026-12-09 16:04:15,278 | INFO | request_id=6ff99708-576f-4400-b33e-058ce20f0835 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.13
+2026-12-09 16:04:17,189 | INFO | request_id=f6ada715-6838-4539-b227-4c91730989bd method=GET endpoint=/health status=200 latency_ms=3.95
+2026-12-09 16:04:17,207 | INFO | request_id=7047a6f8-5756-4bbf-8cce-b19046b702af method=GET endpoint=/analytics/summary status=200 latency_ms=11.33
+2026-12-09 16:04:17,299 | INFO | request_id=d7a510e3-74ac-4513-854f-ebfdbba086fe method=GET endpoint=/alerts/queue status=200 latency_ms=4.70
+2026-12-09 16:04:17,319 | INFO | request_id=305807b0-b71a-40e5-86c9-bedd716df120 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=6.99
+2026-12-09 16:04:17,344 | INFO | request_id=e95d6f7c-c865-4426-b2e5-7999dfde5427 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=8.35
+2026-12-09 16:04:17,428 | INFO | request_id=c9d8bae9-3264-4863-8b18-673c59147b46 method=GET endpoint=/health status=200 latency_ms=2.35
+2026-12-09 16:04:17,438 | INFO | request_id=2e1d1e38-7fd1-4a7f-a518-1a2a60ff5a91 method=GET endpoint=/analytics/summary status=200 latency_ms=5.79
+2026-12-09 16:04:17,508 | INFO | request_id=331c5266-f19a-410e-a11e-83ed2480b381 method=GET endpoint=/alerts/queue status=200 latency_ms=4.44
+2026-12-09 16:04:17,523 | INFO | request_id=121f5f8d-b140-4b37-837b-a67fb567d345 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=3.38
+2026-12-09 16:04:20,398 | INFO | request_id=b2dc28d4-5170-40e6-b29a-3d3c7a325135 method=GET endpoint=/health status=200 latency_ms=3.82
+2026-12-09 16:04:20,416 | INFO | request_id=0e585718-9cf6-47dc-a093-9e3f94fbb0a2 method=GET endpoint=/analytics/summary status=200 latency_ms=11.62
+2026-12-09 16:04:20,501 | INFO | request_id=638b08a3-89fd-4e54-a1be-6d18f7e15e29 method=GET endpoint=/alerts/queue status=200 latency_ms=4.77
+2026-12-09 16:04:20,517 | INFO | request_id=3114aa9e-e822-4538-8186-9bf83d61a5e7 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.55
+2026-12-09 16:04:20,535 | INFO | request_id=fd790962-5d71-420e-9416-460185e8cc59 method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=7.57
+2026-12-09 16:04:20,617 | INFO | request_id=2d1ee7bb-1ab3-4fba-8599-7198c069bf21 method=GET endpoint=/health status=200 latency_ms=2.63
+2026-12-09 16:04:20,627 | INFO | request_id=dabd9a1e-9723-48af-9b78-54d6a6f094b3 method=GET endpoint=/analytics/summary status=200 latency_ms=6.12
+2026-12-09 16:04:20,697 | INFO | request_id=6c2415e3-b5cb-4c39-9fc9-1a66031dea8b method=GET endpoint=/alerts/queue status=200 latency_ms=5.06
+2026-12-09 16:04:20,713 | INFO | request_id=36dfbb61-0245-449b-9f56-d0579f286b1f method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=3.92
+2026-12-09 16:04:23,783 | INFO | request_id=da2198c5-8de1-41b5-a4be-9c1e07374e64 method=GET endpoint=/health status=200 latency_ms=3.94
+2026-12-09 16:04:23,800 | INFO | request_id=2c9177b5-da8b-4d01-810c-6fd3528847f8 method=GET endpoint=/analytics/summary status=200 latency_ms=9.99
+2026-12-09 16:04:23,892 | INFO | request_id=e64a95b9-a7b8-4b99-816b-aa7e612bca0a method=GET endpoint=/alerts/queue status=200 latency_ms=5.14
+2026-12-09 16:04:23,907 | INFO | request_id=6bce68bb-090a-4c59-a65d-b8f4f1a472d9 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.45
+2026-12-09 16:04:23,924 | INFO | request_id=61603235-76e4-4642-8e51-0b5a8dd9c68a method=PATCH endpoint=/alerts/{alert_id} status=200 latency_ms=7.64
+2026-12-09 16:04:24,008 | INFO | request_id=dd337391-cb26-48c6-a5b8-cbccf76336e6 method=GET endpoint=/health status=200 latency_ms=2.23
+2026-12-09 16:04:24,017 | INFO | request_id=e9bbc22c-f733-4e4b-97dd-62dc855ae708 method=GET endpoint=/analytics/summary status=200 latency_ms=5.70
+2026-12-09 16:04:24,085 | INFO | request_id=c03fb346-f901-4b47-bc12-adc5c0a59ef9 method=GET endpoint=/alerts/queue status=200 latency_ms=4.85
+2026-12-09 16:04:24,101 | INFO | request_id=bd3a0f59-399f-4137-8e72-53d2bedadf01 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=4.15
+2026-12-09 16:04:28,723 | INFO | request_id=19cd5006-8323-460f-9c2f-8e596ec8d096 method=GET endpoint=/health status=200 latency_ms=2.14
+2026-12-09 16:04:28,734 | INFO | request_id=972e8cf6-1d8e-449c-927d-7d455c4e1efd method=GET endpoint=/analytics/summary status=200 latency_ms=6.60
+2026-12-09 16:04:28,741 | INFO | request_id=6668cdc7-00b1-4d4e-8ac5-f39376cb6a4f method=GET endpoint=/predictions status=200 latency_ms=4.13
+2026-12-09 16:04:28,750 | INFO | request_id=393530e0-c979-4ba9-bd14-d41e08f89d8b method=GET endpoint=/transactions status=200 latency_ms=5.65
+2026-12-09 16:04:28,754 | INFO | request_id=66b8714b-1020-4c16-beac-422515b2f389 method=GET endpoint=/model/info status=200 latency_ms=0.67
+2026-12-09 16:04:40,572 | INFO | request_id=0b9be7f6-a68a-46b1-ae9e-bd4c8411a3d8 method=GET endpoint=/health status=200 latency_ms=4.25
+2026-12-09 16:04:42,921 | INFO | request_id=f310b0be-ddb4-4cab-939c-72337771bd87 method=GET endpoint=/health status=200 latency_ms=4.55
+2026-12-09 16:04:43,949 | INFO | request_id=93ca05e0-55bc-478f-b013-2bd9adbc9dcd method=GET endpoint=/health status=200 latency_ms=4.30
+2026-12-09 16:04:45,553 | INFO | request_id=a414c546-abe1-4037-a815-fe9b3ba84e24 method=GET endpoint=/health status=200 latency_ms=4.35
+2026-12-09 16:04:45,576 | INFO | request_id=d6439723-5df5-4656-915f-b8291f6ffc8c method=GET endpoint=/analytics/summary status=200 latency_ms=12.53
+2026-12-09 16:04:45,597 | INFO | request_id=68d2533d-1399-443b-9c1a-7df20747b5c5 method=GET endpoint=/transactions status=200 latency_ms=9.12
+2026-12-09 16:04:46,484 | INFO | request_id=9203db29-3fb8-4737-93c0-ecf4b2c5f874 method=GET endpoint=/health status=200 latency_ms=3.85
+2026-12-09 16:04:49,165 | INFO | request_id=f5147028-d098-4de5-ae6f-1625e98c5c1c method=GET endpoint=/health status=200 latency_ms=3.89
+2026-12-09 16:04:49,183 | INFO | request_id=b9bfbbc8-910a-4fdd-ad99-a7df22c3c154 method=GET endpoint=/analytics/summary status=200 latency_ms=11.53
+2026-12-09 16:04:49,283 | INFO | request_id=7258c8cf-a41c-4f4c-a1ad-78ffb9b7c606 method=GET endpoint=/alerts/queue status=200 latency_ms=5.85
+2026-12-09 16:04:49,300 | INFO | request_id=866ecbfe-65e0-4e93-b9e9-65162d9ef29f method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=5.21
+2026-12-09 16:04:49,819 | INFO | request_id=a447c0fd-0a65-4d88-9e56-03b2719a3776 method=GET endpoint=/health status=200 latency_ms=4.20
+2026-12-09 16:04:49,829 | INFO | request_id=7fda789d-f3b2-4ec4-a1b2-5ee89e1fe386 method=GET endpoint=/model/info status=200 latency_ms=1.90
+2026-12-09 16:04:51,196 | INFO | request_id=43d27a78-b3a8-42cb-bb29-12e860b10e37 method=GET endpoint=/health status=200 latency_ms=3.69
+2026-12-09 16:04:51,217 | INFO | request_id=cde48d23-bea6-4fca-895a-7b970c10da91 method=GET endpoint=/analytics/summary status=200 latency_ms=11.20
+2026-12-09 16:04:51,339 | INFO | request_id=2a3431b9-fa19-4e21-a99e-f7474e9298e2 method=GET endpoint=/alerts/queue status=200 latency_ms=10.41
+2026-12-09 16:04:51,370 | INFO | request_id=b364b8cb-b4e9-4c73-835d-41904748ecaf method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=7.56
+2026-12-09 16:05:07,743 | INFO | request_id=6b0255a8-e4d6-48ba-aa58-446de71183d7 method=GET endpoint=/analytics/summary status=200 latency_ms=5.38
+2026-12-09 16:05:07,749 | INFO | request_id=e89fd3a4-914a-4b69-86cb-2e751e60b1f6 method=GET endpoint=/analytics/merchant-risk status=200 latency_ms=2.85
+2026-12-09 16:05:07,754 | INFO | request_id=3e56189f-d483-4ca7-b87e-878ac9c99f47 method=GET endpoint=/analytics/channel-risk status=200 latency_ms=3.14
+2026-12-09 16:05:07,759 | INFO | request_id=9eb9eb87-31b4-4762-ad52-b49181380a8f method=GET endpoint=/analytics/financial-exposure status=200 latency_ms=2.50
+2026-12-09 16:05:07,765 | INFO | request_id=ca48e84e-70bd-4284-a7b1-b855f4440f4d method=GET endpoint=/analytics/temporal-risk status=200 latency_ms=3.32
+2026-12-09 16:05:07,770 | INFO | request_id=c49fb5c3-df69-4c85-87c0-1512fd0bebce method=GET endpoint=/analytics/risk-segments status=200 latency_ms=3.07
+2026-12-09 16:05:07,778 | INFO | request_id=e79c171c-b029-4368-b54f-bf10d0170deb method=GET endpoint=/analytics/summary status=200 latency_ms=5.44
+2026-12-09 16:06:04,982 | INFO | request_id=08a86a93-bba3-4877-8b08-cd4c232e437a method=GET endpoint=/analytics/merchant-risk status=200 latency_ms=3.48
+2026-12-09 16:06:04,987 | INFO | request_id=344fc13c-995b-4dda-8bdf-f5c622c32054 method=GET endpoint=/analytics/channel-risk status=200 latency_ms=2.99
+2026-12-09 16:06:04,994 | INFO | request_id=5fe92de2-dcbe-46f6-bcf5-0f71c377a1f5 method=GET endpoint=/analytics/financial-exposure status=200 latency_ms=3.71
+2026-12-09 16:06:05,002 | INFO | request_id=32ea696e-3ccf-4313-bc1c-2688b518a6d4 method=GET endpoint=/analytics/temporal-risk status=200 latency_ms=4.67
+2026-12-09 16:06:05,009 | INFO | request_id=08d61065-92dc-4856-a14d-fbfff64d7695 method=GET endpoint=/analytics/risk-segments status=200 latency_ms=3.83
+2026-12-09 16:06:35,689 | INFO | request_id=b70e82d8-1300-4bd0-960e-4f833f22fb50 method=GET endpoint=/health status=200 latency_ms=1.97
+2026-12-09 16:06:35,698 | INFO | request_id=6da78013-374f-492c-a873-ee8a78d229fb method=GET endpoint=/analytics/summary status=200 latency_ms=5.44
+2026-12-09 16:06:35,705 | INFO | request_id=f2736176-22b0-49c4-b5b3-125969f8a7df method=GET endpoint=/predictions status=200 latency_ms=3.77
+2026-12-09 16:06:35,714 | INFO | request_id=6468398d-b957-43db-9a3e-84e777180ecf method=GET endpoint=/transactions status=200 latency_ms=5.71
+2026-12-09 16:06:35,717 | INFO | request_id=40591347-786d-468b-ad87-c9bd8320fb16 method=GET endpoint=/model/info status=200 latency_ms=0.61
+2026-12-09 16:10:37,714 | INFO | request_id=12a1a321-e4f4-4e6e-91fa-e31255be5961 method=GET endpoint=/health status=200 latency_ms=4.49
+2026-12-09 16:12:23,745 | INFO | request_id=fc093a40-7bdd-4dfe-8f79-3e2efb093e77 method=GET endpoint=/analytics/summary status=200 latency_ms=5.84
+2026-12-09 16:12:23,750 | INFO | request_id=94a9a1f0-ac46-4004-9d58-c1b6d8a72952 method=GET endpoint=/analytics/merchant-risk status=200 latency_ms=2.81
+2026-12-09 16:12:23,755 | INFO | request_id=22645128-adf0-4529-b9af-37381937e6c8 method=GET endpoint=/analytics/channel-risk status=200 latency_ms=3.05
+2026-12-09 16:12:23,761 | INFO | request_id=1541a550-e466-4c95-977a-1480bc38d230 method=GET endpoint=/analytics/financial-exposure status=200 latency_ms=3.00
+2026-12-09 16:12:23,766 | INFO | request_id=6d5abec8-bc89-415d-8f79-981161a5e53e method=GET endpoint=/analytics/temporal-risk status=200 latency_ms=3.20
+2026-12-09 16:12:23,771 | INFO | request_id=f990708a-298e-4d5f-bc2e-b727dfd2396e method=GET endpoint=/analytics/risk-segments status=200 latency_ms=3.18
+2026-12-09 16:12:24,081 | INFO | request_id=738d56ed-b2c6-46b5-a91d-a8e5ea98f3a3 method=GET endpoint=/analytics/summary status=200 latency_ms=7.08
+2026-12-09 16:12:36,063 | INFO | request_id=4d479a72-4d90-4a09-af07-5e3df7ddd654 method=GET endpoint=/health status=200 latency_ms=2.19
+2026-12-09 16:12:36,074 | INFO | request_id=7169e9fa-e539-4a0c-b4e1-f92d8c1dec02 method=GET endpoint=/analytics/summary status=200 latency_ms=6.47
+2026-12-09 16:12:36,080 | INFO | request_id=cde936a9-15a8-4c61-92f2-baca00a72250 method=GET endpoint=/predictions status=200 latency_ms=3.87
+2026-12-09 16:12:36,090 | INFO | request_id=6a5d282f-9972-4b1f-9538-05a29f2e1fcf method=GET endpoint=/transactions status=200 latency_ms=6.64
+2026-12-09 16:12:36,094 | INFO | request_id=77d139a0-e0fd-45e4-9cac-9c37aa146e58 method=GET endpoint=/model/info status=200 latency_ms=0.92
+2026-12-09 16:12:52,702 | INFO | request_id=21c73bea-519b-4e86-add5-2e8a8b2771da method=GET endpoint=/health status=200 latency_ms=5.01
+2026-12-09 16:12:52,716 | INFO | request_id=f9702426-29be-47c6-9982-0e0611d41595 method=GET endpoint=/analytics/financial-exposure status=200 latency_ms=5.84
+2026-12-09 16:13:12,939 | INFO | request_id=1be4f8be-9cc1-477f-a702-157ab83f2b2a method=GET endpoint=/health status=200 latency_ms=4.40
+2026-12-09 16:13:12,953 | INFO | request_id=39c55923-38cd-46de-86cd-def3f8294041 method=GET endpoint=/analytics/merchant-risk status=200 latency_ms=5.96
+2026-12-09 16:13:24,212 | INFO | request_id=7aab2c3b-9438-440b-be64-ad9b3cf9f37e method=GET endpoint=/health status=200 latency_ms=4.07
+2026-12-09 16:13:24,224 | INFO | request_id=cfc50a46-8f5d-43d4-8b41-8747d6623093 method=GET endpoint=/analytics/channel-risk status=200 latency_ms=6.17
+2026-12-09 16:13:24,906 | INFO | request_id=ae82ba0b-bbcb-49d4-bb85-3637f9143e28 method=GET endpoint=/health status=200 latency_ms=3.75
+2026-12-09 16:13:24,920 | INFO | request_id=338a0401-e4f9-4769-827f-2f0d4f401e81 method=GET endpoint=/analytics/temporal-risk status=200 latency_ms=7.05
+2026-12-09 16:13:26,834 | INFO | request_id=8cffda6b-fad9-4404-a5d9-69f688611744 method=GET endpoint=/health status=200 latency_ms=4.45
+2026-12-09 16:13:26,853 | INFO | request_id=4e0bfb06-8156-4360-92ed-c4794ab88149 method=GET endpoint=/analytics/risk-segments status=200 latency_ms=7.22
+2026-12-09 16:13:58,207 | INFO | request_id=89aaaba6-9ad7-4d7b-a9f2-3987e7fd3f27 method=GET endpoint=/health status=200 latency_ms=4.08
+2026-12-09 16:13:58,326 | INFO | request_id=cf362208-33a5-4c43-abb9-d7a81984950a method=GET endpoint=/health status=200 latency_ms=2.19
+2026-12-09 16:13:58,333 | INFO | request_id=907563ce-407f-4651-95ad-89212e933700 method=GET endpoint=/analytics/risk-segments status=200 latency_ms=3.27
+2026-12-09 16:14:02,948 | INFO | request_id=9142a6af-687b-4f21-93ef-696051abaa53 method=GET endpoint=/health status=200 latency_ms=4.23
+2026-12-09 16:14:02,955 | INFO | request_id=e889b7c0-b66b-4626-944a-e324fdb54b8d method=GET endpoint=/model/info status=200 latency_ms=1.04
+2026-12-09 16:14:04,415 | INFO | request_id=4e3d4b1d-c771-4776-bfc2-1a05b29fade9 method=GET endpoint=/health status=200 latency_ms=4.10
+2026-12-09 16:14:04,429 | INFO | request_id=fb557523-c550-4d6e-ae29-85131947a31d method=GET endpoint=/analytics/financial-exposure status=200 latency_ms=6.50
+2026-12-09 16:14:10,351 | INFO | request_id=a8d5d8be-f657-45c6-9b57-4e21b4a60e56 method=GET endpoint=/health status=200 latency_ms=4.51
+2026-12-09 16:14:10,369 | INFO | request_id=0a98aadd-28cb-4a83-8608-43a9d0d23b85 method=GET endpoint=/analytics/risk-segments status=200 latency_ms=8.08
+2026-12-09 16:14:13,605 | INFO | request_id=ab2c56da-c0b4-4f25-8043-3c4652ccafa9 method=GET endpoint=/health status=200 latency_ms=3.62
+2026-12-09 16:14:13,619 | INFO | request_id=d46811ba-745c-435c-a5d6-a67e221243a3 method=GET endpoint=/analytics/temporal-risk status=200 latency_ms=6.94
+2026-12-09 16:14:17,805 | INFO | request_id=94626bfa-4b60-4813-8ef1-107355190cd8 method=GET endpoint=/health status=200 latency_ms=4.47
+2026-12-09 16:14:17,819 | INFO | request_id=1004a46e-a688-4b7b-8b2c-6e6697e7ffea method=GET endpoint=/analytics/temporal-risk status=200 latency_ms=6.90
+2026-12-09 16:14:18,528 | INFO | request_id=cfe5b05f-cb2f-4d29-8273-c111648d6a01 method=GET endpoint=/health status=200 latency_ms=4.50
+2026-12-09 16:14:18,537 | INFO | request_id=9abbda0b-dcbe-4a06-b1e5-189f0694c8f6 method=GET endpoint=/analytics/temporal-risk status=200 latency_ms=4.13
+2026-12-09 16:14:19,953 | INFO | request_id=52561046-ab67-47fe-9399-50355d5f85b7 method=GET endpoint=/health status=200 latency_ms=4.43
+2026-12-09 16:14:19,970 | INFO | request_id=9a76dcda-d9ed-4f0e-a284-da6ae9369533 method=GET endpoint=/analytics/temporal-risk status=200 latency_ms=8.05
+2026-12-09 16:14:36,863 | INFO | request_id=bdb924c3-5d6d-48dd-acb3-903611b096c4 method=GET endpoint=/health status=200 latency_ms=4.38
+2026-12-09 16:14:36,881 | INFO | request_id=d70c60f8-e6d3-403f-8749-1be4bed51466 method=GET endpoint=/analytics/risk-segments status=200 latency_ms=7.09
+2026-12-09 16:14:43,060 | INFO | request_id=cd6060dc-4745-4440-a712-78f0cdd02b8b method=GET endpoint=/health status=200 latency_ms=4.16
+2026-12-09 16:14:43,075 | INFO | request_id=a985b190-91c0-4ddf-b6d1-2e6343f3c880 method=GET endpoint=/analytics/risk-segments status=200 latency_ms=6.61
+2026-12-09 16:17:06,613 | INFO | Fraud detection API stopped
+2026-12-09 16:17:10,503 | INFO | Starting fraud detection API
+2026-12-09 16:17:11,224 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 16:17:11,224 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 16:17:18,879 | INFO | request_id=5e4d9527-2d65-49a3-bc66-3b2c00872307 method=GET endpoint=/health status=200 latency_ms=41.34
+2026-12-09 16:17:26,767 | INFO | request_id=f5f0ba52-3bf2-48cd-9740-d77693a8cc44 method=GET endpoint=/analytics/global-shap status=200 latency_ms=68.75
+2026-12-09 16:17:53,711 | INFO | request_id=976bf089-9dcf-4ed2-81d5-c181fd4cf7c3 method=GET endpoint=/analytics/summary status=200 latency_ms=9.65
+2026-12-09 16:17:53,749 | INFO | request_id=7886b0ed-8c5d-4aff-a90e-5e7180a1954e method=GET endpoint=/analytics/global-shap status=200 latency_ms=35.49
+2026-12-09 16:17:53,753 | WARNING | request_id=6a1b8921-e072-4636-9edf-fad9056e38f7 validation_errors=1
+2026-12-09 16:17:53,753 | WARNING | request_id=6a1b8921-e072-4636-9edf-fad9056e38f7 method=GET endpoint=/analytics/global-shap status=422 latency_ms=1.19
+2026-12-09 16:17:53,756 | WARNING | request_id=b877632e-3d77-43cd-9469-e128163539e2 validation_errors=1
+2026-12-09 16:17:53,756 | WARNING | request_id=b877632e-3d77-43cd-9469-e128163539e2 method=GET endpoint=/analytics/global-shap status=422 latency_ms=1.19
+2026-12-09 16:17:53,763 | INFO | request_id=fe2ab35f-5b91-43cd-af60-e9b3dd572799 method=GET endpoint=/analytics/summary status=200 latency_ms=5.25
+2026-12-09 16:18:12,657 | INFO | request_id=c600b7d6-c607-412b-9531-5284b463359b method=GET endpoint=/health status=200 latency_ms=2.58
+2026-12-09 16:18:12,668 | INFO | request_id=6f824fd3-3144-456c-99c8-12249b99f16e method=GET endpoint=/analytics/summary status=200 latency_ms=6.55
+2026-12-09 16:18:12,677 | INFO | request_id=aa7e3bc2-19bd-4bd7-9c2c-9544e8212143 method=GET endpoint=/predictions status=200 latency_ms=6.33
+2026-12-09 16:18:12,687 | INFO | request_id=f4c68f35-1332-4a95-bd69-b2d0056c3ab4 method=GET endpoint=/transactions status=200 latency_ms=7.32
+2026-12-09 16:18:12,691 | INFO | request_id=99be8ae2-e728-4694-8d08-c7521c33f5ff method=GET endpoint=/model/info status=200 latency_ms=0.73
+2026-12-09 16:18:25,902 | INFO | request_id=b1be9fb8-ff56-433d-a387-86bcc7619abc method=GET endpoint=/health status=200 latency_ms=4.42
+2026-12-09 16:18:25,910 | INFO | request_id=62f1dc6e-498c-4d63-a3c6-73a405c809c5 method=GET endpoint=/model/info status=200 latency_ms=1.49
+2026-12-09 16:18:26,553 | INFO | request_id=7d567426-3a37-4448-915e-23d7810ba6ef method=GET endpoint=/health status=200 latency_ms=4.42
+2026-12-09 16:18:26,569 | INFO | request_id=e02e4b9a-dd14-4204-bf23-33912d520394 method=GET endpoint=/analytics/financial-exposure status=200 latency_ms=8.92
+2026-12-09 16:18:27,411 | INFO | request_id=f41af9f9-615b-44e7-9470-1ff877a967fc method=GET endpoint=/health status=200 latency_ms=4.03
+2026-12-09 16:18:27,430 | INFO | request_id=eac2c6b8-8a18-41dd-b1c2-efaacbef2964 method=GET endpoint=/analytics/summary status=200 latency_ms=11.57
+2026-12-09 16:18:27,520 | INFO | request_id=c2ab28d6-4dd3-4b90-982b-00eae8df0781 method=GET endpoint=/alerts/queue status=200 latency_ms=8.67
+2026-12-09 16:18:27,541 | INFO | request_id=8093da69-4bc5-40bb-9737-b256841f9fa3 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=7.91
+2026-12-09 16:18:28,546 | INFO | request_id=6ba598fd-c5e0-46c6-b552-29cacec56b1a method=GET endpoint=/health status=200 latency_ms=4.27
+2026-12-09 16:18:28,566 | INFO | request_id=0c4cbba6-c815-401c-8583-2ca95cb9a7ac method=GET endpoint=/analytics/summary status=200 latency_ms=12.50
+2026-12-09 16:18:28,587 | INFO | request_id=fcb62055-cb90-4872-a29e-99791609ccd3 method=GET endpoint=/transactions status=200 latency_ms=8.79
+2026-12-09 16:18:29,254 | INFO | request_id=0c27eeec-4de5-49fb-a3ef-4f1b67ba9695 method=GET endpoint=/health status=200 latency_ms=4.22
+2026-12-09 16:18:29,907 | INFO | request_id=04242381-ea58-4053-8e9f-f92ef7144b55 method=GET endpoint=/health status=200 latency_ms=3.89
+2026-12-09 16:18:34,877 | INFO | request_id=bc9a4a97-054a-41a5-a59e-6b39d8dad5e8 method=GET endpoint=/health status=200 latency_ms=4.32
+2026-12-09 16:18:34,898 | INFO | request_id=dcb4ad3d-dfeb-4b4a-a743-28b7972d8bfb method=GET endpoint=/analytics/summary status=200 latency_ms=12.53
+2026-12-09 16:18:34,913 | INFO | request_id=c1be9d21-f880-4739-82ae-514f3b76d211 method=GET endpoint=/predictions status=200 latency_ms=9.43
+2026-12-09 16:18:34,929 | INFO | request_id=e596df1e-2d5e-4a0e-aebb-8cbf7766341a method=GET endpoint=/transactions status=200 latency_ms=11.11
+2026-12-09 16:18:34,936 | INFO | request_id=7e7ce668-665b-4591-8f6b-56f42f594c9a method=GET endpoint=/model/info status=200 latency_ms=1.39
+2026-12-09 16:22:15,036 | INFO | request_id=37020aa4-8375-408d-89fa-45f117c4d045 method=GET endpoint=/health status=200 latency_ms=4.13
+2026-12-09 16:22:15,663 | INFO | request_id=2b166ef8-1d53-488b-a9ce-bef3fd055bd4 method=GET endpoint=/health status=200 latency_ms=3.99
+2026-12-09 16:23:47,128 | INFO | request_id=c59c9be8-6084-415e-8540-cc7dde8ec9dc method=GET endpoint=/health status=200 latency_ms=2.34
+2026-12-09 16:23:47,185 | INFO | request_id=3a5ce9ce-25b5-47b8-8c84-829642254e42 transaction_id=77 prediction_id=77 alert_id=None
+2026-12-09 16:23:47,185 | INFO | request_id=3a5ce9ce-25b5-47b8-8c84-829642254e42 method=POST endpoint=/predict status=200 latency_ms=44.57
+2026-12-09 16:25:22,606 | INFO | request_id=0d977dce-9758-4f1d-b198-4f87055927e3 method=GET endpoint=/health status=200 latency_ms=4.03
+2026-12-09 16:25:22,691 | INFO | request_id=63a8078b-f430-4b3f-b104-9c586889b4ba transaction_id=78 prediction_id=78 alert_id=None
+2026-12-09 16:25:22,691 | INFO | request_id=63a8078b-f430-4b3f-b104-9c586889b4ba method=POST endpoint=/predict status=200 latency_ms=62.71
+2026-12-09 16:25:27,605 | INFO | request_id=e355c654-5165-4678-b563-39401c58d684 method=GET endpoint=/health status=200 latency_ms=4.03
+2026-12-09 16:25:27,678 | INFO | request_id=fd6f554d-6245-4bed-b961-5f3134a60995 transaction_id=79 prediction_id=79 alert_id=41
+2026-12-09 16:25:27,678 | INFO | request_id=fd6f554d-6245-4bed-b961-5f3134a60995 method=POST endpoint=/predict status=200 latency_ms=45.59
+2026-12-09 16:25:32,766 | INFO | request_id=1338f964-d121-4abd-8463-f750b94e1bc5 method=GET endpoint=/health status=200 latency_ms=4.62
+2026-12-09 16:25:32,835 | INFO | request_id=1623abc5-cdc7-435e-be63-afc69f7d3a7c transaction_id=80 prediction_id=80 alert_id=42
+2026-12-09 16:25:32,836 | INFO | request_id=1623abc5-cdc7-435e-be63-afc69f7d3a7c method=POST endpoint=/predict status=200 latency_ms=48.14
+2026-12-09 16:25:35,757 | INFO | request_id=22a904e5-b3ca-47cb-a1f4-57d9229be0b0 method=GET endpoint=/health status=200 latency_ms=4.16
+2026-12-09 16:25:35,842 | INFO | request_id=8fde3358-06f3-4198-9e47-87409706b363 transaction_id=81 prediction_id=81 alert_id=43
+2026-12-09 16:25:35,843 | INFO | request_id=8fde3358-06f3-4198-9e47-87409706b363 method=POST endpoint=/predict status=200 latency_ms=60.21
+2026-12-09 16:26:02,725 | INFO | request_id=fd360b3d-0ea5-402c-9025-a4bea012ad38 method=GET endpoint=/health status=200 latency_ms=2.21
+2026-12-09 16:26:02,757 | INFO | request_id=8a340069-b30b-4eef-bc73-14ff5f16118a transaction_id=82 prediction_id=82 alert_id=44
+2026-12-09 16:26:02,758 | INFO | request_id=8a340069-b30b-4eef-bc73-14ff5f16118a method=POST endpoint=/predict status=200 latency_ms=22.54
+2026-12-09 16:26:10,615 | INFO | request_id=8aa8076e-4f4c-4180-9a5f-94ae9dbbef34 method=GET endpoint=/health status=200 latency_ms=4.49
+2026-12-09 16:26:10,694 | INFO | request_id=981f8380-6a6b-4dd6-9329-f61255f409e8 transaction_id=83 prediction_id=83 alert_id=None
+2026-12-09 16:26:10,695 | INFO | request_id=981f8380-6a6b-4dd6-9329-f61255f409e8 method=POST endpoint=/predict status=200 latency_ms=57.33
+2026-12-09 16:26:14,297 | INFO | request_id=25b22711-2b23-444c-8f96-2c6deef1929a method=GET endpoint=/health status=200 latency_ms=3.84
+2026-12-09 16:26:14,372 | INFO | request_id=3e8c3065-cf8c-4c27-863e-50ff4fa9423d transaction_id=84 prediction_id=84 alert_id=None
+2026-12-09 16:26:14,374 | INFO | request_id=3e8c3065-cf8c-4c27-863e-50ff4fa9423d method=POST endpoint=/predict status=200 latency_ms=50.77
+2026-12-09 16:26:18,637 | INFO | request_id=bdef5d1b-845e-4506-a4e6-cf8e71ac1681 method=GET endpoint=/health status=200 latency_ms=4.86
+2026-12-09 16:26:18,707 | INFO | request_id=dd7df381-25f5-4ff0-8a9c-6365b0911c90 transaction_id=85 prediction_id=85 alert_id=None
+2026-12-09 16:26:18,709 | INFO | request_id=dd7df381-25f5-4ff0-8a9c-6365b0911c90 method=POST endpoint=/predict status=200 latency_ms=48.28
+2026-12-09 16:26:25,637 | INFO | request_id=2ed8ba8e-749c-49a7-acd3-5f2ddb420a49 method=GET endpoint=/health status=200 latency_ms=3.61
+2026-12-09 16:26:25,703 | INFO | request_id=350e0353-5213-4720-b0b2-7b7160dd7ee9 transaction_id=86 prediction_id=86 alert_id=None
+2026-12-09 16:26:25,704 | INFO | request_id=350e0353-5213-4720-b0b2-7b7160dd7ee9 method=POST endpoint=/predict status=200 latency_ms=44.53
+2026-12-09 16:26:37,395 | INFO | request_id=de97261b-6d1c-447f-9566-2ef144958ad5 method=GET endpoint=/health status=200 latency_ms=3.43
+2026-12-09 16:26:37,463 | INFO | request_id=ec099793-8a2f-4844-84c1-e990b7575b0a transaction_id=87 prediction_id=87 alert_id=None
+2026-12-09 16:26:37,464 | INFO | request_id=ec099793-8a2f-4844-84c1-e990b7575b0a method=POST endpoint=/predict status=200 latency_ms=46.42
+2026-12-09 16:27:42,901 | INFO | request_id=f645bf6f-dd1a-49b1-8e24-88df2b421df0 method=GET endpoint=/analytics/global-shap status=200 latency_ms=30.72
+2026-12-09 16:29:38,974 | INFO | request_id=a9e40907-7e89-4528-ade6-adb57e06d688 method=GET endpoint=/analytics/summary status=200 latency_ms=6.95
+2026-12-09 16:29:39,027 | INFO | request_id=f24e30be-f914-4415-9a4f-b1d470e938ed method=GET endpoint=/analytics/global-shap status=200 latency_ms=50.23
+2026-12-09 16:29:39,427 | INFO | request_id=df867796-1e32-4098-b8ea-96bc2da45cd0 method=GET endpoint=/analytics/summary status=200 latency_ms=6.21
+2026-12-09 16:31:02,776 | INFO | request_id=a3b03928-4066-4de3-9aca-4aee88fe2c68 method=GET endpoint=/analytics/summary status=200 latency_ms=9.38
+2026-12-09 16:31:08,313 | INFO | request_id=86d3f664-6a2e-4a61-8873-68cf3f9f17a7 method=GET endpoint=/analytics/summary status=200 latency_ms=4.26
+2026-12-09 16:31:25,612 | INFO | request_id=3cc7dabf-ad2e-4924-aad3-85f1e504f708 method=GET endpoint=/health status=200 latency_ms=2.20
+2026-12-09 16:31:25,624 | INFO | request_id=68d36b66-071a-4eeb-9ce1-bf51624514d4 method=GET endpoint=/analytics/summary status=200 latency_ms=6.13
+2026-12-09 16:31:25,631 | INFO | request_id=fc6b0774-602c-4623-8981-104863d2d069 method=GET endpoint=/predictions status=200 latency_ms=4.35
+2026-12-09 16:31:25,641 | INFO | request_id=544dc604-7fcf-44dd-bcf2-6d3bca022aa1 method=GET endpoint=/transactions status=200 latency_ms=7.36
+2026-12-09 16:31:25,670 | INFO | request_id=342999ac-4768-43a8-b3ce-f6100deb9e45 method=GET endpoint=/model/info status=200 latency_ms=0.74
+2026-12-09 16:31:30,122 | INFO | request_id=fe04ac2d-0414-4e87-a8b3-f1bfd6e23185 method=GET endpoint=/health status=200 latency_ms=4.32
+2026-12-09 16:31:31,735 | INFO | request_id=d35fb201-da82-44e5-933e-7321843adee1 method=GET endpoint=/health status=200 latency_ms=4.08
+2026-12-09 16:31:49,714 | INFO | request_id=5d72eae0-f34c-4d6b-bb1d-434c054850f4 method=GET endpoint=/health status=200 latency_ms=4.41
+2026-12-09 16:31:49,728 | INFO | request_id=6460e5ca-289b-45a3-be2b-582707b75231 method=GET endpoint=/analytics/financial-exposure status=200 latency_ms=6.51
+2026-12-09 16:31:52,060 | INFO | request_id=c7209e62-24e8-4a9b-acfb-b62835c18d57 method=GET endpoint=/health status=200 latency_ms=4.46
+2026-12-09 16:31:55,121 | INFO | request_id=efb98608-c854-4dd0-9a32-f735b16ee046 method=GET endpoint=/health status=200 latency_ms=4.30
+2026-12-09 16:31:55,218 | INFO | request_id=9a7cb3ef-354a-405d-bd4a-03d71d31ad83 method=GET endpoint=/analytics/global-shap status=200 latency_ms=86.96
+2026-12-09 16:31:59,377 | INFO | request_id=62978464-b2b2-4039-b12f-d964058dd52d method=GET endpoint=/health status=200 latency_ms=3.76
+2026-12-09 16:32:00,051 | INFO | request_id=011fd32b-43f3-434f-b17d-1b2583f6e572 method=GET endpoint=/health status=200 latency_ms=4.78
+2026-12-09 16:32:01,151 | INFO | request_id=ce06c8fc-41ad-4e18-a5eb-cab1d80ccc6c method=GET endpoint=/health status=200 latency_ms=3.62
+2026-12-09 16:32:27,937 | INFO | request_id=9626455b-da41-48c4-9549-8d537ee54bdd method=GET endpoint=/health status=200 latency_ms=3.99
+2026-12-09 16:32:47,700 | INFO | request_id=3005b55d-3e83-4aa0-9a4e-7f6c7bd6f22f method=GET endpoint=/health status=200 latency_ms=4.36
+2026-12-09 16:32:47,921 | INFO | request_id=dd9d8c67-ae85-45b7-a280-427d4c88664f method=GET endpoint=/health status=200 latency_ms=2.00
+2026-12-09 16:33:01,046 | INFO | request_id=d6e326ff-ba75-475f-81d9-bda27719b25d method=GET endpoint=/health status=200 latency_ms=4.11
+2026-12-09 16:33:01,298 | INFO | request_id=e4e500a0-c68f-4c0d-bf9f-cb6db09a8846 method=GET endpoint=/health status=200 latency_ms=4.34
+2026-12-09 16:33:01,495 | INFO | request_id=185efa2b-76f6-4553-9790-4cd5ab55c2b9 method=GET endpoint=/health status=200 latency_ms=4.33
+2026-12-09 16:33:02,063 | INFO | request_id=1dbf0d58-1f34-423e-82aa-66507d3c73a2 method=GET endpoint=/health status=200 latency_ms=3.92
+2026-12-09 16:33:02,332 | INFO | request_id=9088f389-8b00-479f-87c0-fc7b84897223 method=GET endpoint=/health status=200 latency_ms=4.00
+2026-12-09 16:33:03,334 | INFO | request_id=c98fe31f-7125-4596-b3ad-a44755dcdd65 method=GET endpoint=/health status=200 latency_ms=3.65
+2026-12-09 16:33:03,560 | INFO | request_id=a1a189f4-e8ad-4e2a-afbb-d21ce1bea8fb method=GET endpoint=/health status=200 latency_ms=3.93
+2026-12-09 16:33:03,762 | INFO | request_id=461c67b1-0165-4ac3-abc6-276e5583d19f method=GET endpoint=/health status=200 latency_ms=2.03
+2026-12-09 16:33:03,955 | INFO | request_id=152c801f-ea12-4b27-8747-0bf2b2f38a61 method=GET endpoint=/health status=200 latency_ms=2.00
+2026-12-09 16:33:04,143 | INFO | request_id=3284c621-4d72-44ec-bfab-5acb0eaa03c3 method=GET endpoint=/health status=200 latency_ms=4.29
+2026-12-09 16:33:04,331 | INFO | request_id=018dc678-5da8-4fd0-b8b8-174395a74f45 method=GET endpoint=/health status=200 latency_ms=4.10
+2026-12-09 16:33:04,735 | INFO | request_id=6aab8b33-1faa-42ad-ba20-ec795ff0390a method=GET endpoint=/health status=200 latency_ms=2.42
+2026-12-09 16:33:04,938 | INFO | request_id=67625ed9-eb3c-4c3c-9a4f-6adf5b27c88d method=GET endpoint=/health status=200 latency_ms=3.88
+2026-12-09 16:33:05,158 | INFO | request_id=64642e9f-52fa-4ecd-9d2a-d504038e04e3 method=GET endpoint=/health status=200 latency_ms=4.00
+2026-12-09 16:33:05,341 | INFO | request_id=8358bf21-5f35-4461-9783-073280349e76 method=GET endpoint=/health status=200 latency_ms=4.02
+2026-12-09 16:33:05,522 | INFO | request_id=eebd4152-bd82-4567-bdd6-e1e043f7eb52 method=GET endpoint=/health status=200 latency_ms=4.11
+2026-12-09 16:33:05,759 | INFO | request_id=10a152dc-90ae-4cb4-aa6f-c915a1570679 method=GET endpoint=/health status=200 latency_ms=3.75
+2026-12-09 16:33:06,157 | INFO | request_id=f1c5e14e-e4c1-46ab-848d-61a7487601a8 method=GET endpoint=/health status=200 latency_ms=3.73
+2026-12-09 16:33:06,350 | INFO | request_id=b7f7f85f-edd4-4fa9-af88-fea76329c301 method=GET endpoint=/health status=200 latency_ms=4.76
+2026-12-09 16:33:06,551 | INFO | request_id=ba8d8b2a-7762-4cb9-b915-e930cbf2939f method=GET endpoint=/health status=200 latency_ms=4.24
+2026-12-09 16:33:06,739 | INFO | request_id=76ca4b06-0949-429e-b307-415ceb412893 method=GET endpoint=/health status=200 latency_ms=3.83
+2026-12-09 16:33:06,960 | INFO | request_id=2c8d9ffb-cfba-4bb8-8804-fc51eeefe503 method=GET endpoint=/health status=200 latency_ms=3.67
+2026-12-09 16:33:07,168 | INFO | request_id=b91e1474-10a4-494c-b759-8f642f1d15f4 method=GET endpoint=/health status=200 latency_ms=3.63
+2026-12-09 16:33:07,421 | INFO | request_id=2452065f-4be9-4772-8b7e-28084daee352 method=GET endpoint=/health status=200 latency_ms=4.25
+2026-12-09 16:33:08,446 | INFO | request_id=670c3e49-fbcd-423e-9837-8618997610e8 method=GET endpoint=/health status=200 latency_ms=4.36
+2026-12-09 16:33:08,650 | INFO | request_id=1ab21c8f-be79-47c0-b311-ca9b491bfc6b method=GET endpoint=/health status=200 latency_ms=2.73
+2026-12-09 16:33:08,844 | INFO | request_id=a001ccb3-1735-4a5f-9aa2-2de5ac41fbab method=GET endpoint=/health status=200 latency_ms=2.32
+2026-12-09 16:33:09,046 | INFO | request_id=28f5e4bd-399c-4e25-bb21-f45d65ffa02a method=GET endpoint=/health status=200 latency_ms=3.88
+2026-12-09 16:33:09,279 | INFO | request_id=0b2376f6-2f5a-4873-b7a8-353b7d99b43a method=GET endpoint=/health status=200 latency_ms=4.33
+2026-12-09 16:33:09,505 | INFO | request_id=05ae4a99-f8b1-4174-93ac-10f00526822f method=GET endpoint=/health status=200 latency_ms=4.27
+2026-12-09 16:33:09,698 | INFO | request_id=da51ca9a-c68c-40a0-af82-01756768b803 method=GET endpoint=/health status=200 latency_ms=1.83
+2026-12-09 16:33:10,801 | INFO | request_id=545003f7-cfd7-44e1-a0ab-f7040bed3f96 method=GET endpoint=/health status=200 latency_ms=2.12
+2026-12-09 16:33:10,856 | INFO | request_id=b86db346-9c06-41f2-863a-55551862ae73 method=GET endpoint=/analytics/global-shap status=200 latency_ms=51.36
+2026-12-09 16:33:18,265 | INFO | request_id=602d1187-9ce3-4200-890b-bac6d9d4049d method=GET endpoint=/health status=200 latency_ms=2.12
+2026-12-09 16:33:22,465 | INFO | request_id=fb129d08-ec1a-41d2-a283-826b38451b6e method=GET endpoint=/health status=200 latency_ms=3.64
+2026-12-09 16:33:22,712 | INFO | request_id=33037940-eb90-4de4-a764-edb164d1810a method=GET endpoint=/health status=200 latency_ms=2.55
+2026-12-09 16:40:19,308 | INFO | Fraud detection API stopped
+2026-12-09 16:40:27,191 | INFO | Starting fraud detection API
+2026-12-09 16:40:27,278 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 16:40:27,278 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 16:40:39,339 | INFO | request_id=a2538d8a-e300-4b2a-b785-82bd49aa5de3 method=GET endpoint=/health status=200 latency_ms=26.76
+2026-12-09 16:40:47,309 | INFO | request_id=763e5ee1-1ee4-49f9-bd0b-ff230b2b343c method=GET endpoint=/monitoring/health status=200 latency_ms=21.21
+2026-12-09 16:40:58,148 | INFO | request_id=57c3db48-f2b6-489b-a581-258968238aba method=GET endpoint=/monitoring/reference status=200 latency_ms=2.73
+2026-12-09 16:41:05,520 | INFO | request_id=662a0972-3830-4912-8e6b-2528dca0b42b method=GET endpoint=/monitoring/drift status=200 latency_ms=131.54
+2026-12-09 16:41:46,824 | INFO | request_id=5e4d1574-6105-4455-9807-db62fb59d21a method=GET endpoint=/analytics/summary status=200 latency_ms=8.91
+2026-12-09 16:41:46,827 | INFO | request_id=4f4da505-ece1-4187-864f-8de5be195406 method=GET endpoint=/monitoring/health status=200 latency_ms=0.86
+2026-12-09 16:41:46,830 | INFO | request_id=7f6bea5c-0e9e-467e-b36a-edea6cda0570 method=GET endpoint=/monitoring/reference status=200 latency_ms=0.87
+2026-12-09 16:41:46,980 | INFO | request_id=42c553ad-fa72-4eaa-b50d-23e9d4a002e7 method=GET endpoint=/monitoring/drift status=200 latency_ms=102.17
+2026-12-09 16:41:47,065 | INFO | request_id=be411121-f111-4341-9d53-a2fdf7971db1 method=GET endpoint=/monitoring/drift status=200 latency_ms=81.77
+2026-12-09 16:41:47,068 | WARNING | request_id=165b502d-048d-4f1f-bfb1-dcf3656f0d68 validation_errors=1
+2026-12-09 16:41:47,069 | WARNING | request_id=165b502d-048d-4f1f-bfb1-dcf3656f0d68 method=GET endpoint=/monitoring/drift status=422 latency_ms=1.21
+2026-12-09 16:41:47,072 | WARNING | request_id=736c95ef-286a-42df-a13a-c0bed0fc1746 validation_errors=1
+2026-12-09 16:41:47,072 | WARNING | request_id=736c95ef-286a-42df-a13a-c0bed0fc1746 method=GET endpoint=/monitoring/drift status=422 latency_ms=0.98
+2026-12-09 16:41:47,076 | INFO | request_id=66f440f7-a28a-405a-ae45-7c7aeb851991 method=GET endpoint=/health status=200 latency_ms=2.11
+2026-12-09 16:41:47,084 | INFO | request_id=1f3904ab-34da-4fff-ac33-ef10590dd7cb method=GET endpoint=/analytics/summary status=200 latency_ms=5.66
+2026-12-09 16:42:06,847 | INFO | request_id=a23b371c-2032-452e-bd65-6a3c3485cec0 method=GET endpoint=/health status=200 latency_ms=2.84
+2026-12-09 16:42:06,858 | INFO | request_id=1098c3fb-f4e8-47bb-8d3b-b3bda9d1395c method=GET endpoint=/analytics/summary status=200 latency_ms=6.04
+2026-12-09 16:42:06,867 | INFO | request_id=ec49eb8d-cf61-4812-9685-8e08a0710541 method=GET endpoint=/predictions status=200 latency_ms=6.46
+2026-12-09 16:42:06,877 | INFO | request_id=37e28753-0325-445c-ad28-28b67712ec6e method=GET endpoint=/transactions status=200 latency_ms=7.00
+2026-12-09 16:42:06,880 | INFO | request_id=1139c951-4673-4624-8617-40907af5f492 method=GET endpoint=/model/info status=200 latency_ms=0.70
+2026-12-09 16:42:35,701 | INFO | request_id=91e0a36e-2f42-4fe8-911f-49bff82d3d7f method=GET endpoint=/health status=200 latency_ms=3.86
+2026-12-09 16:42:35,710 | INFO | request_id=e70e73a2-f9e1-4419-8997-16910a037ceb method=GET endpoint=/model/info status=200 latency_ms=1.65
+2026-12-09 16:42:38,657 | INFO | request_id=612bff90-1862-4ef2-a6c6-dd0a6109a5fa method=GET endpoint=/health status=200 latency_ms=2.04
+2026-12-09 16:42:38,665 | INFO | request_id=ef6f8fe9-6fbf-4c0c-9455-fa6590b4724f method=GET endpoint=/analytics/financial-exposure status=200 latency_ms=3.81
+2026-12-09 16:42:41,313 | INFO | request_id=740fa72b-f5de-430c-b81d-f4a35d7a9f17 method=GET endpoint=/health status=200 latency_ms=2.20
+2026-12-09 16:42:41,323 | INFO | request_id=66597c5c-1636-4e73-976b-989ed50347f3 method=GET endpoint=/analytics/summary status=200 latency_ms=6.12
+2026-12-09 16:42:41,425 | INFO | request_id=d656fcaa-0720-4458-9dfc-cbcef55ad3ad method=GET endpoint=/alerts/queue status=200 latency_ms=19.09
+2026-12-09 16:42:41,455 | INFO | request_id=2e02d4c4-47ef-4855-b4c2-41b6d59a2c09 method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=6.05
+2026-12-09 16:42:42,731 | INFO | request_id=f0bc4cdd-1cce-4243-806a-530557f8674f method=GET endpoint=/health status=200 latency_ms=2.11
+2026-12-09 16:42:42,741 | INFO | request_id=98f982f4-a831-4c43-ad54-6d70a2f24194 method=GET endpoint=/analytics/summary status=200 latency_ms=6.22
+2026-12-09 16:42:42,751 | INFO | request_id=033c8780-0706-4f3f-9c12-d390c7a83941 method=GET endpoint=/transactions status=200 latency_ms=4.46
+2026-12-09 16:42:43,862 | INFO | request_id=649b3c1d-5645-4c22-aa06-04bcfe19a6f9 method=GET endpoint=/health status=200 latency_ms=2.09
+2026-12-09 16:42:46,079 | INFO | request_id=35160184-bc77-4633-a421-7119a8c43374 method=GET endpoint=/health status=200 latency_ms=4.18
+2026-12-09 16:42:47,815 | INFO | request_id=69b8054c-9a64-447f-a54e-6f6f06d2d98f method=GET endpoint=/health status=200 latency_ms=3.68
+2026-12-09 16:42:47,836 | INFO | request_id=78194fdd-ac70-42d5-9e82-470bcb74eba4 method=GET endpoint=/analytics/summary status=200 latency_ms=12.16
+2026-12-09 16:42:47,855 | INFO | request_id=8b3daa32-38ef-401a-80d0-4ee577e20a75 method=GET endpoint=/transactions status=200 latency_ms=9.26
+2026-12-09 16:42:50,205 | INFO | request_id=9a6b8ccb-8aca-4819-97e8-3ad61ed5f6ec method=GET endpoint=/health status=200 latency_ms=3.40
+2026-12-09 16:42:50,222 | INFO | request_id=481c7072-ac57-437e-b186-4e623207bbdb method=GET endpoint=/analytics/summary status=200 latency_ms=10.77
+2026-12-09 16:42:50,350 | INFO | request_id=e5554736-7382-4117-b71a-1fda9b84900c method=GET endpoint=/alerts/queue status=200 latency_ms=8.85
+2026-12-09 16:42:50,379 | INFO | request_id=59e24bb5-0fe0-4f0e-8af4-cbc482a1807c method=GET endpoint=/alerts/{alert_id}/details status=200 latency_ms=6.23
+2026-12-09 16:43:24,479 | INFO | request_id=de1fe734-cc7f-4b24-b1bb-8a3058af7dea method=GET endpoint=/monitoring/health status=200 latency_ms=1.12
+2026-12-09 16:43:24,483 | INFO | request_id=b39d1e9f-890e-430b-95fd-3c9453d3daba method=GET endpoint=/monitoring/reference status=200 latency_ms=1.11
+2026-12-09 16:43:24,633 | INFO | request_id=74fb0a08-f9cc-4631-8fc8-186d3f0d1891 method=GET endpoint=/monitoring/drift status=200 latency_ms=147.66
+2026-12-09 16:46:39,355 | INFO | request_id=b756752e-e30f-4de6-bd47-f53ff2dadb5a method=GET endpoint=/analytics/summary status=200 latency_ms=5.85
+2026-12-09 16:46:39,358 | INFO | request_id=74827215-3fdf-4495-ae40-0ecdb8a9e574 method=GET endpoint=/monitoring/health status=200 latency_ms=1.10
+2026-12-09 16:46:39,361 | INFO | request_id=64336dc3-4a38-4584-b166-6e9f00af2b16 method=GET endpoint=/monitoring/reference status=200 latency_ms=1.02
+2026-12-09 16:46:39,464 | INFO | request_id=3748c7aa-d282-4128-9a32-eb8a878cf578 method=GET endpoint=/monitoring/drift status=200 latency_ms=100.92
+2026-12-09 16:46:39,620 | INFO | request_id=1cd8b205-b6cc-4b74-9b87-8ea546bed1ce method=GET endpoint=/analytics/summary status=200 latency_ms=5.77
+2026-12-09 16:46:49,266 | INFO | request_id=930cd959-cad1-42d9-a613-e26c1d554822 method=GET endpoint=/health status=200 latency_ms=4.12
+2026-12-09 16:47:21,282 | INFO | request_id=1d60e973-fc0a-4a5f-adaf-891ab16c979c method=GET endpoint=/health status=200 latency_ms=4.27
+2026-12-09 16:47:21,305 | INFO | request_id=ee4ad93c-d17f-4551-ad23-533da8367a13 method=GET endpoint=/analytics/summary status=200 latency_ms=13.95
+2026-12-09 16:47:21,320 | INFO | request_id=75ffda6d-99b9-47af-b36d-944de13dd177 method=GET endpoint=/predictions status=200 latency_ms=9.64
+2026-12-09 16:47:21,337 | INFO | request_id=27491bec-1bd7-4699-b21c-6f7e43c34b90 method=GET endpoint=/transactions status=200 latency_ms=11.19
+2026-12-09 16:47:21,344 | INFO | request_id=95faafd6-3425-45ce-913f-215f6a7b456c method=GET endpoint=/model/info status=200 latency_ms=1.27
+2026-12-09 16:47:23,341 | INFO | request_id=83e76b10-caa9-44b3-a4c4-5e8dc65c22e9 method=GET endpoint=/health status=200 latency_ms=4.12
+2026-12-09 16:47:23,351 | INFO | request_id=4abf6f82-b8b4-4d72-80cb-5121a23058d3 method=GET endpoint=/monitoring/health status=200 latency_ms=2.44
+2026-12-09 16:47:26,062 | INFO | request_id=debc3783-da98-4010-bc63-ff1b1ef5905b method=GET endpoint=/health status=200 latency_ms=4.26
+2026-12-09 16:47:26,070 | INFO | request_id=04219e92-87f2-4e25-b8b0-7ab0f51442c3 method=GET endpoint=/monitoring/health status=200 latency_ms=2.30
+2026-12-09 16:47:26,371 | INFO | request_id=bb301d4b-a92a-42b5-ae37-60d83c8b050c method=GET endpoint=/monitoring/drift status=200 latency_ms=293.03
+2026-12-09 16:47:38,987 | INFO | request_id=93bcda4e-430d-4650-a6c6-dbe44f7304d6 method=GET endpoint=/health status=200 latency_ms=3.86
+2026-12-09 16:47:38,997 | INFO | request_id=431f18a0-df9a-4ea2-a105-74bd55ec069b method=GET endpoint=/monitoring/health status=200 latency_ms=2.68
+2026-12-09 16:47:39,395 | INFO | request_id=5836aa64-5853-43b5-8fde-46491aaa9c27 method=GET endpoint=/health status=200 latency_ms=4.41
+2026-12-09 16:47:39,404 | INFO | request_id=a38f12b8-80e9-43f8-831f-43a68f60473a method=GET endpoint=/monitoring/health status=200 latency_ms=2.42
+2026-12-09 16:48:07,786 | INFO | request_id=8f16d7e5-1b33-46f3-9a33-09d4c58122d4 method=GET endpoint=/health status=200 latency_ms=4.19
+2026-12-09 16:48:07,795 | INFO | request_id=1badc0a0-3460-4d3c-9b6f-fb57783e5b1d method=GET endpoint=/monitoring/health status=200 latency_ms=2.20
+2026-12-09 16:48:08,040 | INFO | request_id=c694d900-bd8d-40f9-a98c-1566a13bedef method=GET endpoint=/monitoring/drift status=200 latency_ms=237.43
+2026-12-09 18:42:02,609 | INFO | request_id=ae4879d8-b30d-427f-a7ce-7f007ae14b24 method=GET endpoint=/health status=200 latency_ms=1.35
+2026-12-09 18:42:02,615 | INFO | request_id=78ea32d0-fdcf-4aa1-a57d-ff5bb7b9de79 method=GET endpoint=/analytics/summary status=200 latency_ms=3.51
+2026-12-09 18:42:02,620 | INFO | request_id=597ebde6-e60d-46db-9b57-8113b2e364b9 method=GET endpoint=/predictions status=200 latency_ms=3.02
+2026-12-09 18:42:02,625 | INFO | request_id=9f1d2919-ea92-44c4-befe-c7d0dbd4a8e2 method=GET endpoint=/transactions status=200 latency_ms=2.70
+2026-12-09 18:42:02,627 | INFO | request_id=65ab1c08-b76a-4bff-b88c-95c551191d6b method=GET endpoint=/model/info status=200 latency_ms=0.30
+2026-12-09 18:42:05,421 | INFO | request_id=39858345-4e15-4682-9923-e29dc0392322 method=GET endpoint=/health status=200 latency_ms=3.96
+2026-12-09 18:42:05,484 | INFO | request_id=57e38e45-5224-43d4-a6af-afc2fa5ad927 method=GET endpoint=/health status=200 latency_ms=1.58
+2026-12-09 18:42:05,490 | INFO | request_id=e508a855-ec19-411f-81a5-38716f5d7ed3 method=GET endpoint=/analytics/summary status=200 latency_ms=3.11
+2026-12-09 18:42:05,494 | INFO | request_id=305a1785-9397-4bbc-b44e-a12c6e5c9e9d method=GET endpoint=/predictions status=200 latency_ms=3.05
+2026-12-09 18:42:05,501 | INFO | request_id=98871cb2-a0f7-4939-8a76-b4fccad29d74 method=GET endpoint=/transactions status=200 latency_ms=4.35
+2026-12-09 18:42:05,503 | INFO | request_id=16efc831-fa8c-497c-b49b-61319fbf6160 method=GET endpoint=/model/info status=200 latency_ms=0.39
+2026-12-09 18:42:11,223 | INFO | request_id=c9c2f631-f4b7-42c7-8548-2a25e46ce746 method=GET endpoint=/health status=200 latency_ms=1.61
+2026-12-09 18:42:11,915 | INFO | request_id=b64f20c8-2055-4a87-98d7-e8a34a31e0aa method=GET endpoint=/health status=200 latency_ms=2.97
+2026-12-09 18:42:13,404 | INFO | request_id=146100e1-d8f3-4e9e-93fb-c0456dcd0005 method=GET endpoint=/health status=200 latency_ms=2.20
+2026-12-09 18:42:14,189 | INFO | request_id=6c02b7a1-284b-42e6-9b80-d4018de8381f method=GET endpoint=/health status=200 latency_ms=2.82
+2026-12-09 18:42:14,195 | INFO | request_id=029de9ba-344f-4892-b7b2-75d9417fbf5a method=GET endpoint=/analytics/summary status=200 latency_ms=3.51
+2026-12-09 18:42:14,200 | INFO | request_id=81140e22-f17d-49d0-bdf8-78cf69e0dcc8 method=GET endpoint=/predictions status=200 latency_ms=2.61
+2026-12-09 18:42:14,209 | INFO | request_id=490145d5-f467-4265-886f-0b9b907a0a6a method=GET endpoint=/transactions status=200 latency_ms=6.92
+2026-12-09 18:42:14,214 | INFO | request_id=203c841e-fed5-4489-be3d-b00890c4c25d method=GET endpoint=/model/info status=200 latency_ms=1.11
+2026-12-09 18:42:20,770 | INFO | request_id=4da505fe-963c-48ea-82bb-5e75d3db2385 method=GET endpoint=/health status=200 latency_ms=3.17
+2026-12-09 18:42:21,486 | INFO | request_id=d4b51edb-0468-42d6-969c-3eaa92fc63fb method=GET endpoint=/health status=200 latency_ms=1.96
+2026-12-09 18:42:37,804 | INFO | request_id=56d30f13-ecda-46a5-9a0c-01af669561dc method=GET endpoint=/health status=200 latency_ms=1.04
+2026-12-09 18:42:45,029 | INFO | request_id=6ac04830-d5b4-48f5-afb2-808b497f4216 method=GET endpoint=/health status=200 latency_ms=3.35
+2026-12-09 18:46:20,436 | INFO | request_id=78e136ae-4025-4af2-9468-71f959742f81 method=GET endpoint=/analytics/summary status=200 latency_ms=3.37
+2026-12-09 18:46:24,671 | INFO | request_id=20dfab9e-c72b-4398-ad62-ed6e52a3c37f method=GET endpoint=/analytics/summary status=200 latency_ms=2.83
+2026-12-09 18:58:10,280 | INFO | request_id=e591c1dc-466d-47a7-856f-d4e223d069bc method=GET endpoint=/health status=200 latency_ms=5.21
+2026-12-09 19:03:50,536 | INFO | request_id=a6ea4282-2343-4eba-b659-8194f61f8701 method=GET endpoint=/health status=200 latency_ms=2.10
+2026-12-09 19:07:00,661 | INFO | request_id=c2f57206-cb5d-40f9-bf24-d86958ca1a31 method=GET endpoint=/health status=200 latency_ms=4.02
+2026-12-09 19:08:23,423 | INFO | request_id=8c29e000-208c-4234-b324-b243f62ea639 method=GET endpoint=/health status=200 latency_ms=1.54
+2026-12-09 19:08:48,528 | INFO | Starting fraud detection API
+2026-12-09 19:08:48,564 | INFO | Model loaded: LightGBM - Baseline
+2026-12-09 19:08:48,564 | INFO | Model threshold: 0.02152978606492568
+2026-12-09 19:08:48,564 | INFO | Fraud detection API stopped
+2026-12-09 19:22:33,019 | INFO | request_id=3650c075-3bd9-44d6-9394-a23a4919c3d2 method=GET endpoint=/health status=200 latency_ms=1.49
+2026-12-10 00:29:42,649 | INFO | request_id=5ab6ebbb-c743-4cbb-af3e-5e1da370e699 method=GET endpoint=/health status=200 latency_ms=5.02
+2026-12-10 00:29:42,760 | INFO | request_id=7d6c3faa-e5ee-4801-8016-90d0d4b91a32 method=GET endpoint=/analytics/summary status=200 latency_ms=106.19
+2026-12-10 00:29:42,863 | INFO | request_id=1ddfd0ba-0f6a-478a-b039-bd037f7385b8 method=GET endpoint=/predictions status=200 latency_ms=100.25
+2026-12-10 00:29:42,900 | INFO | request_id=67429eb2-4d20-4d7c-8d44-563c18264211 method=GET endpoint=/transactions status=200 latency_ms=31.51
+2026-12-10 00:29:42,908 | INFO | request_id=6bead9ac-11fb-4dca-b04b-ea903f2157f1 method=GET endpoint=/model/info status=200 latency_ms=3.00
+2026-12-10 00:29:47,235 | INFO | request_id=13343c60-d9d0-4e3b-8dc8-e6a014ffc948 method=GET endpoint=/health status=200 latency_ms=2.05
+2026-12-10 00:31:22,133 | INFO | request_id=7769e56d-2040-4882-a5f7-397c846c6db9 method=GET endpoint=/analytics/summary status=200 latency_ms=9.08
+2026-12-10 00:31:30,253 | INFO | request_id=518e426a-fc82-46d0-be4a-6010ddf3a76e method=GET endpoint=/analytics/summary status=200 latency_ms=5.65
+2026-12-10 00:32:12,866 | INFO | request_id=afc5701b-cc43-42c3-b7e0-d564ba5aec00 method=GET endpoint=/analytics/summary status=200 latency_ms=3.30
+2026-12-10 00:33:33,572 | INFO | request_id=ace52bad-f375-4ecb-a4d8-4624f16de295 method=GET endpoint=/analytics/summary status=200 latency_ms=3.38
+2026-12-10 00:35:24,577 | INFO | request_id=7ce81d2d-ae53-477d-9156-a69307510bc5 method=GET endpoint=/analytics/summary status=200 latency_ms=5.36
+2026-12-10 00:41:00,808 | INFO | request_id=e5e68a0f-30b2-42bc-ba6c-693e0e316087 method=GET endpoint=/analytics/summary status=200 latency_ms=13.36
+2026-12-10 00:43:02,737 | INFO | request_id=103a6e4e-0f49-4eab-ae8b-b61dc817e219 method=GET endpoint=/analytics/summary status=200 latency_ms=3.58
+2026-12-10 13:20:19,045 | INFO | request_id=06375c06-9b15-4e7c-81e7-bb08ccd9015c method=GET endpoint=/health status=200 latency_ms=2.41
+2026-12-10 13:20:19,056 | INFO | request_id=7e3c6003-c982-49ff-a8fc-8abdd7286ed7 method=GET endpoint=/analytics/summary status=200 latency_ms=3.53
+2026-12-10 13:20:19,062 | INFO | request_id=e89ac9ce-4b3b-463c-bacc-11da417001ef method=GET endpoint=/predictions status=200 latency_ms=3.82
+2026-12-10 13:20:19,070 | INFO | request_id=c1faccd1-7520-445d-bbb9-7aa5b32c9186 method=GET endpoint=/transactions status=200 latency_ms=5.30
+2026-12-10 13:20:19,072 | INFO | request_id=a5ddbdc0-1845-4cab-aa7e-d071d9b81d4c method=GET endpoint=/model/info status=200 latency_ms=0.38

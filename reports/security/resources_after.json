@@ -1,0 +1,366 @@
+{
+  "sample_count": 10,
+  "interval_seconds": 2.0,
+  "summary": {
+    "fraud-compose-api": {
+      "average_memory_mib": 182.81,
+      "peak_memory_mib": 184.1,
+      "average_cpu_percent": 2.36,
+      "peak_cpu_percent": 21.72,
+      "peak_pids": 6
+    },
+    "fraud-compose-dashboard": {
+      "average_memory_mib": 147.9,
+      "peak_memory_mib": 148.1,
+      "average_cpu_percent": 0.64,
+      "peak_cpu_percent": 0.74,
+      "peak_pids": 30
+    },
+    "fraud-compose-db": {
+      "average_memory_mib": 31.51,
+      "peak_memory_mib": 32.3,
+      "average_cpu_percent": 0.0,
+      "peak_cpu_percent": 0.01,
+      "peak_pids": 10
+    },
+    "fraud-compose-mlflow": {
+      "average_memory_mib": 419.72,
+      "peak_memory_mib": 421.0,
+      "average_cpu_percent": 2.31,
+      "peak_cpu_percent": 21.08,
+      "peak_pids": 18
+    }
+  },
+  "samples": [
+    {
+      "timestamp": "2026-12-10T08:10:10.873255+00:00",
+      "containers": {
+        "fraud-compose-api": {
+          "cpu_percent": 0.23,
+          "memory_mib": 182.6,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 1.2,
+          "pids": 6
+        },
+        "fraud-compose-dashboard": {
+          "cpu_percent": 0.73,
+          "memory_mib": 147.9,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.98,
+          "pids": 30
+        },
+        "fraud-compose-db": {
+          "cpu_percent": 0.01,
+          "memory_mib": 31.77,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.21,
+          "pids": 10
+        },
+        "fraud-compose-mlflow": {
+          "cpu_percent": 0.22,
+          "memory_mib": 419.5,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 2.77,
+          "pids": 18
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:10:14.916056+00:00",
+      "containers": {
+        "fraud-compose-api": {
+          "cpu_percent": 21.72,
+          "memory_mib": 184.1,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 1.21,
+          "pids": 6
+        },
+        "fraud-compose-dashboard": {
+          "cpu_percent": 0.57,
+          "memory_mib": 147.9,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.98,
+          "pids": 30
+        },
+        "fraud-compose-db": {
+          "cpu_percent": 0.0,
+          "memory_mib": 31.63,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.21,
+          "pids": 10
+        },
+        "fraud-compose-mlflow": {
+          "cpu_percent": 0.16,
+          "memory_mib": 419.5,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 2.77,
+          "pids": 18
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:10:18.959717+00:00",
+      "containers": {
+        "fraud-compose-api": {
+          "cpu_percent": 0.18,
+          "memory_mib": 182.6,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 1.2,
+          "pids": 6
+        },
+        "fraud-compose-dashboard": {
+          "cpu_percent": 0.66,
+          "memory_mib": 148.1,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.98,
+          "pids": 30
+        },
+        "fraud-compose-db": {
+          "cpu_percent": 0.0,
+          "memory_mib": 31.95,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.21,
+          "pids": 10
+        },
+        "fraud-compose-mlflow": {
+          "cpu_percent": 0.22,
+          "memory_mib": 419.5,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 2.77,
+          "pids": 18
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:10:23.009406+00:00",
+      "containers": {
+        "fraud-compose-api": {
+          "cpu_percent": 0.17,
+          "memory_mib": 182.6,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 1.2,
+          "pids": 6
+        },
+        "fraud-compose-dashboard": {
+          "cpu_percent": 0.46,
+          "memory_mib": 147.9,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.98,
+          "pids": 30
+        },
+        "fraud-compose-db": {
+          "cpu_percent": 0.0,
+          "memory_mib": 31.18,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.21,
+          "pids": 10
+        },
+        "fraud-compose-mlflow": {
+          "cpu_percent": 0.25,
+          "memory_mib": 419.5,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 2.77,
+          "pids": 18
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:10:27.050786+00:00",
+      "containers": {
+        "fraud-compose-api": {
+          "cpu_percent": 0.26,
+          "memory_mib": 182.6,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 1.2,
+          "pids": 6
+        },
+        "fraud-compose-dashboard": {
+          "cpu_percent": 0.72,
+          "memory_mib": 147.9,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.98,
+          "pids": 30
+        },
+        "fraud-compose-db": {
+          "cpu_percent": 0.0,
+          "memory_mib": 31.18,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.21,
+          "pids": 10
+        },
+        "fraud-compose-mlflow": {
+          "cpu_percent": 0.27,
+          "memory_mib": 419.5,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 2.77,
+          "pids": 18
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:10:31.103950+00:00",
+      "containers": {
+        "fraud-compose-api": {
+          "cpu_percent": 0.18,
+          "memory_mib": 182.6,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 1.2,
+          "pids": 6
+        },
+        "fraud-compose-dashboard": {
+          "cpu_percent": 0.55,
+          "memory_mib": 147.9,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.98,
+          "pids": 30
+        },
+        "fraud-compose-db": {
+          "cpu_percent": 0.01,
+          "memory_mib": 31.18,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.21,
+          "pids": 10
+        },
+        "fraud-compose-mlflow": {
+          "cpu_percent": 0.22,
+          "memory_mib": 419.5,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 2.77,
+          "pids": 18
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:10:35.148245+00:00",
+      "containers": {
+        "fraud-compose-api": {
+          "cpu_percent": 0.18,
+          "memory_mib": 182.6,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 1.2,
+          "pids": 6
+        },
+        "fraud-compose-dashboard": {
+          "cpu_percent": 0.64,
+          "memory_mib": 147.9,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.98,
+          "pids": 30
+        },
+        "fraud-compose-db": {
+          "cpu_percent": 0.0,
+          "memory_mib": 31.18,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.21,
+          "pids": 10
+        },
+        "fraud-compose-mlflow": {
+          "cpu_percent": 21.08,
+          "memory_mib": 421.0,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 2.78,
+          "pids": 18
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:10:39.200135+00:00",
+      "containers": {
+        "fraud-compose-api": {
+          "cpu_percent": 0.21,
+          "memory_mib": 182.6,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 1.2,
+          "pids": 6
+        },
+        "fraud-compose-dashboard": {
+          "cpu_percent": 0.67,
+          "memory_mib": 147.9,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.98,
+          "pids": 30
+        },
+        "fraud-compose-db": {
+          "cpu_percent": 0.0,
+          "memory_mib": 32.3,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.21,
+          "pids": 10
+        },
+        "fraud-compose-mlflow": {
+          "cpu_percent": 0.23,
+          "memory_mib": 420.0,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 2.77,
+          "pids": 18
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:10:43.249970+00:00",
+      "containers": {
+        "fraud-compose-api": {
+          "cpu_percent": 0.23,
+          "memory_mib": 182.6,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 1.2,
+          "pids": 6
+        },
+        "fraud-compose-dashboard": {
+          "cpu_percent": 0.74,
+          "memory_mib": 147.8,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.98,
+          "pids": 30
+        },
+        "fraud-compose-db": {
+          "cpu_percent": 0.0,
+          "memory_mib": 31.59,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.21,
+          "pids": 10
+        },
+        "fraud-compose-mlflow": {
+          "cpu_percent": 0.24,
+          "memory_mib": 419.6,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 2.77,
+          "pids": 18
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-10T08:10:47.300893+00:00",
+      "containers": {
+        "fraud-compose-api": {
+          "cpu_percent": 0.23,
+          "memory_mib": 183.2,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 1.21,
+          "pids": 6
+        },
+        "fraud-compose-dashboard": {
+          "cpu_percent": 0.69,
+          "memory_mib": 147.8,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.98,
+          "pids": 30
+        },
+        "fraud-compose-db": {
+          "cpu_percent": 0.0,
+          "memory_mib": 31.18,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 0.21,
+          "pids": 10
+        },
+        "fraud-compose-mlflow": {
+          "cpu_percent": 0.25,
+          "memory_mib": 419.6,
+          "memory_limit_mib": 15155.2,
+          "memory_percent": 2.77,
+          "pids": 18
+        }
+      }
+    }
+  ]
+}

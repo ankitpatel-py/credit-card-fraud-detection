@@ -1,0 +1,290 @@
+{
+  "created_at": "2026-12-10T08:06:35.057030+00:00",
+  "services": {
+    "api": {
+      "apparmor_profile": "docker-default",
+      "cap_add": [],
+      "cap_drop": [
+        "ALL"
+      ],
+      "checks": {
+        "all_capabilities_dropped": true,
+        "healthy": true,
+        "localhost_only": true,
+        "model_artifacts_read_only": true,
+        "no_docker_socket_mount": true,
+        "no_host_ipc": true,
+        "no_host_network": true,
+        "no_host_pid_namespace": true,
+        "no_new_privileges": true,
+        "non_root_main_process": true,
+        "not_privileged": true,
+        "not_seccomp_unconfined": true
+      },
+      "configured_user": "appuser",
+      "container_name": "fraud-compose-api",
+      "cpu_limit": 0.0,
+      "exec_uid": 10001,
+      "health": "healthy",
+      "image": "fraud-api:1.0.0",
+      "image_id": "sha256:e466fc0a81b458a5eaecb01163936a08bf310bebf401cd93c41ac0242c81ec72",
+      "ipc_mode": "private",
+      "logging": {
+        "Config": {
+          "max-file": "3",
+          "max-size": "10m"
+        },
+        "Type": "json-file"
+      },
+      "main_process_uid": 10001,
+      "memory_limit_bytes": 0,
+      "memory_reservation_bytes": 0,
+      "memory_swap_bytes": 0,
+      "mounts": [
+        {
+          "destination": "/app/models/final_fraud_model.joblib",
+          "name": null,
+          "read_write": false,
+          "type": "bind"
+        },
+        {
+          "destination": "/app/data/monitoring/reference_distribution.joblib",
+          "name": null,
+          "read_write": false,
+          "type": "bind"
+        }
+      ],
+      "network_mode": "fraud-persistent-network",
+      "oom_killed": false,
+      "pid_mode": "",
+      "pids_limit": null,
+      "privileged": false,
+      "published_ports": {
+        "8001/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "8003"
+          }
+        ]
+      },
+      "read_only_rootfs": false,
+      "restart_count": 0,
+      "running": true,
+      "security_options": [
+        "no-new-privileges:true"
+      ]
+    },
+    "dashboard": {
+      "apparmor_profile": "docker-default",
+      "cap_add": [],
+      "cap_drop": [
+        "ALL"
+      ],
+      "checks": {
+        "all_capabilities_dropped": true,
+        "healthy": true,
+        "localhost_only": true,
+        "no_docker_socket_mount": true,
+        "no_host_ipc": true,
+        "no_host_network": true,
+        "no_host_pid_namespace": true,
+        "no_new_privileges": true,
+        "non_root_main_process": true,
+        "not_privileged": true,
+        "not_seccomp_unconfined": true
+      },
+      "configured_user": "appuser",
+      "container_name": "fraud-compose-dashboard",
+      "cpu_limit": 0.0,
+      "exec_uid": 10001,
+      "health": "healthy",
+      "image": "fraud-dashboard:1.0.0",
+      "image_id": "sha256:7f08b278a0df6ee7a3ca575c44886cc8038d6daa86953eedb8ffadecefca46fa",
+      "ipc_mode": "private",
+      "logging": {
+        "Config": {
+          "max-file": "3",
+          "max-size": "10m"
+        },
+        "Type": "json-file"
+      },
+      "main_process_uid": 10001,
+      "memory_limit_bytes": 0,
+      "memory_reservation_bytes": 0,
+      "memory_swap_bytes": 0,
+      "mounts": [],
+      "network_mode": "fraud-persistent-network",
+      "oom_killed": false,
+      "pid_mode": "",
+      "pids_limit": null,
+      "privileged": false,
+      "published_ports": {
+        "8501/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "8503"
+          }
+        ]
+      },
+      "read_only_rootfs": false,
+      "restart_count": 0,
+      "running": true,
+      "security_options": [
+        "no-new-privileges:true"
+      ]
+    },
+    "db": {
+      "apparmor_profile": "docker-default",
+      "cap_add": [],
+      "cap_drop": [],
+      "checks": {
+        "healthy": true,
+        "no_docker_socket_mount": true,
+        "no_host_ipc": true,
+        "no_host_network": true,
+        "no_host_pid_namespace": true,
+        "no_published_database_port": true,
+        "non_root_main_process": true,
+        "not_privileged": true,
+        "not_seccomp_unconfined": true
+      },
+      "configured_user": "",
+      "container_name": "fraud-compose-db",
+      "cpu_limit": 0.0,
+      "exec_uid": 0,
+      "health": "healthy",
+      "image": "fraud-postgres:18.7-local",
+      "image_id": "sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328",
+      "ipc_mode": "private",
+      "logging": {
+        "Config": {
+          "max-file": "3",
+          "max-size": "10m"
+        },
+        "Type": "json-file"
+      },
+      "main_process_uid": 999,
+      "memory_limit_bytes": 0,
+      "memory_reservation_bytes": 0,
+      "memory_swap_bytes": 0,
+      "mounts": [
+        {
+          "destination": "/var/lib/postgresql",
+          "name": "fraud-postgres-data",
+          "read_write": true,
+          "type": "volume"
+        }
+      ],
+      "network_mode": "fraud-persistent-network",
+      "oom_killed": false,
+      "pid_mode": "",
+      "pids_limit": null,
+      "privileged": false,
+      "published_ports": {},
+      "read_only_rootfs": false,
+      "restart_count": 0,
+      "running": true,
+      "security_options": []
+    },
+    "mlflow": {
+      "apparmor_profile": "docker-default",
+      "cap_add": [],
+      "cap_drop": [
+        "ALL"
+      ],
+      "checks": {
+        "all_capabilities_dropped": true,
+        "healthy": true,
+        "localhost_only": true,
+        "no_docker_socket_mount": true,
+        "no_host_ipc": true,
+        "no_host_network": true,
+        "no_host_pid_namespace": true,
+        "no_new_privileges": true,
+        "non_root_main_process": true,
+        "not_privileged": true,
+        "not_seccomp_unconfined": true
+      },
+      "configured_user": "10001:10001",
+      "container_name": "fraud-compose-mlflow",
+      "cpu_limit": 0.0,
+      "exec_uid": 10001,
+      "health": "healthy",
+      "image": "fraud-mlflow:1.0.0",
+      "image_id": "sha256:2deedcc1425c60a1c159faeb318dd975bfb90fc89a760a68ad564d72df0fff4b",
+      "ipc_mode": "private",
+      "logging": {
+        "Config": {
+          "max-file": "3",
+          "max-size": "10m"
+        },
+        "Type": "json-file"
+      },
+      "main_process_uid": 10001,
+      "memory_limit_bytes": 0,
+      "memory_reservation_bytes": 0,
+      "memory_swap_bytes": 0,
+      "mounts": [
+        {
+          "destination": "/mlflow/artifacts",
+          "name": "fraud-mlflow-artifacts",
+          "read_write": true,
+          "type": "volume"
+        },
+        {
+          "destination": "/mlflow/db",
+          "name": "fraud-mlflow-db",
+          "read_write": true,
+          "type": "volume"
+        }
+      ],
+      "network_mode": "fraud-persistent-network",
+      "oom_killed": false,
+      "pid_mode": "",
+      "pids_limit": null,
+      "privileged": false,
+      "published_ports": {
+        "5000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "5001"
+          }
+        ]
+      },
+      "read_only_rootfs": false,
+      "restart_count": 0,
+      "running": true,
+      "security_options": [
+        "no-new-privileges:true"
+      ]
+    }
+  },
+  "summary": {
+    "failed": 0,
+    "passed": 46,
+    "total": 46
+  },
+  "volumes": {
+    "fraud-mlflow-artifacts": {
+      "exclusive_access": true,
+      "expected_user": "fraud-compose-mlflow",
+      "running_users": [
+        "fraud-compose-mlflow"
+      ]
+    },
+    "fraud-mlflow-db": {
+      "exclusive_access": true,
+      "expected_user": "fraud-compose-mlflow",
+      "running_users": [
+        "fraud-compose-mlflow"
+      ]
+    },
+    "fraud-postgres-data": {
+      "exclusive_access": true,
+      "expected_user": "fraud-compose-db",
+      "running_users": [
+        "fraud-compose-db"
+      ]
+    }
+  }
+}
